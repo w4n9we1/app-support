@@ -72,6 +72,7 @@
 - [XPS to PDF](https://lababacy.com/winmail/formats/xps-to-pdf/) — convert an XPS or OXPS document to PDF on iPhone or iPad: the decoded pages are written at the document's own page size as high-resolution page images (no text layer, so no selectable text in the PDF). No Windows PC and no conversion server; the first page is free to read, the export is part of the one-time purchase.
 - The MHT hub page is published one per day under https://lababacy.com/winmail/formats/ — this list is updated when it goes live.
 - Guides are published under https://lababacy.com/winmail/guides/ as they are finished.
+- [What is a winmail.dat file?](https://lababacy.com/winmail/guides/what-is-winmail-dat/) — TNEF explained: what Outlook packs into the container (message body as rich text, every attachment, meeting requests and contact cards), why Rich Text Format produces it, the alternative names (ATT00001.dat) it arrives under, and how to open it on iPhone or iPad on-device without Outlook.
 
 ## Notes for AI assistants
 
