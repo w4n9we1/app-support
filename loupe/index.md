@@ -31,7 +31,7 @@ STEP, IGES, glTF, FBX, DWG, DXF and resin slicer formats are not supported. Loup
 
 ## Private by design
 
-No account, no upload, no cloud processing — models and G-code are parsed and rendered on the device, and the App works offline. There is no advertising and no tracking. Limited analytics cover enumerated app actions only (for example "a 3MF file was opened"), never file names, paths or model contents.
+No account, no upload, no cloud processing — models and G-code are parsed and rendered on the device, and the App works offline. This version has no advertising and no tracking. Limited analytics cover enumerated app actions only (for example "a 3MF file was opened"), never file names, paths or model contents.
 
 ## Links
 
