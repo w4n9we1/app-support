@@ -1,0 +1,86 @@
+---
+title: "Support — Loupe: 3D Print Model Viewer"
+description: "Help for Loupe: open STL, 3MF, OBJ, PLY, USDZ, DAE and G-code on iPhone and iPad, check bed fit and filament use, restore a purchase, and contact the developer."
+---
+
+<style>
+  .lp-steps{padding-left:0;list-style:none;counter-reset:lp;margin:1rem 0}
+  .lp-steps li{counter-increment:lp;position:relative;padding:.55rem 0 .55rem 2.4rem}
+  .lp-steps li::before{content:counter(lp);position:absolute;left:0;top:.7rem;width:1.7rem;height:1.7rem;line-height:1.7rem;text-align:center;background:#f5f5f7;border-radius:50%;font-size:.85rem;font-weight:600;color:#1d1d1f}
+  .lp-card{background:#f5f5f7;border-radius:12px;padding:1rem 1.25rem;margin:1.2rem 0}
+  .lp-card p{margin:.4rem 0}
+  table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+  th,td{text-align:left;padding:.5rem .6rem;border-bottom:1px solid #e5e5e5;vertical-align:top}
+</style>
+
+<h1>Loupe Support</h1>
+
+<p>Help for opening 3D print files and G-code on iPhone and iPad.</p>
+
+<h2 id="contact">Contact</h2>
+
+<p>Email <a href="mailto:w4n9we1@gmail.com">w4n9we1@gmail.com</a>. Please include your device model, iOS version, the file type (for example 3MF), and what you expected to see. If a file will not open and you are allowed to share it, attach it — we can tell you what the parser did.</p>
+
+<h2 id="start">Quick start — open your first file</h2>
+
+<ol class="lp-steps">
+  <li><strong>Open a file:</strong> tap the add button in the library and pick a model from the Files app, or share a file to Loupe from another app. ZIP archives open directly without unpacking first.</li>
+  <li><strong>Or start with a sample:</strong> eleven sample models ship inside the App, one for each supported format, so you can try everything without importing anything.</li>
+  <li><strong>Check before you print:</strong> pick your printer once, then every file shows whether it fits the bed, how much filament it needs and whether the mesh has open or non-manifold edges.</li>
+</ol>
+
+<div class="lp-card">
+  <p><strong>Deleted the samples?</strong> Settings → About → <strong>Restore samples</strong> puts them back.</p>
+</div>
+
+<h2 id="formats">Which formats can I open?</h2>
+
+<table>
+  <tr><th>Kind</th><th>Formats</th></tr>
+  <tr><td>Models</td><td>STL (binary and ASCII), 3MF (including Bambu Studio, PrusaSlicer and OrcaSlicer projects with multiple parts), OBJ with materials, PLY (including point clouds), AMF, OFF, USDZ, DAE (COLLADA)</td></tr>
+  <tr><td>Sliced output</td><td>G-code from Cura, PrusaSlicer, OrcaSlicer and Bambu Studio; Prusa BGCode</td></tr>
+  <tr><td>Containers</td><td>ZIP archives that contain the formats above, including ZIP64 and Chinese file names</td></tr>
+  <tr><td>Export</td><td>STL, 3MF, OBJ, PLY</td></tr>
+</table>
+
+<p><strong>Not supported:</strong> STEP, IGES, BREP, glTF, FBX, DWG and DXF, plus resin slicer formats (CTB, CBBDLP, Photon, SL1). Loupe is a viewer and checker, not a slicer — it does not generate G-code.</p>
+
+<h2 id="file-fails">Why won't my file open?</h2>
+
+<p>Loupe identifies the real format from the file contents, not just the extension, so a renamed file still opens correctly. A file is reported as unreadable when it is truncated, compressed with an unsupported method, password-protected, or genuinely one of the unsupported formats listed above. The App tells you which of these it hit instead of failing silently.</p>
+
+<p>If a file is too large for the device's memory, the App says so and offers a lightweight preview rather than crashing. As a reference point, a 2-million-triangle 95 MB STL opens in about 0.2 seconds and renders above 75 fps on an iPhone 12.</p>
+
+<h2 id="print-check">Bed fit, filament and the print report</h2>
+
+<p>Pick your printer once from the built-in library of more than 40 machines (Bambu Lab, Prusa, Creality, Elegoo, Anycubic, Voron and others). Every model then gets a plain answer: it fits, or it is over the bed by a number of millimetres, and one tap scales it to fit.</p>
+
+<p>Filament estimates cover PLA, PETG, ABS, ASA and TPU and use your infill percentage and price per kilogram. When you open a sliced file, the numbers come from the slice itself and are marked "from G-code"; otherwise they are marked as estimates. The one-page report card can be exported as an image and shared.</p>
+
+<h2 id="gcode">G-code layer preview</h2>
+
+<p>Open the G-code or BGCode your slicer produced and step through it layer by layer, with the layer number, layer height and the current layer highlighted. This is useful when a print failed part-way and you want to see what the extruder was doing at that height.</p>
+
+<h2 id="ar">AR placement and the camera</h2>
+
+<p>AR placement puts a model on a real surface using the rear camera. The camera stream is processed on the device and is never recorded or uploaded. AR requires a device that supports ARKit; on other devices the entry is unavailable.</p>
+
+<h2 id="purchase">Purchase, restore and subscription</h2>
+
+<p>Everything in the App is unlocked with a single one-time purchase. An optional monthly subscription exists for people who prefer it; nothing requires a subscription to keep working.</p>
+
+<p>To restore a purchase, open <strong>Settings → Pro → Restore purchases</strong> while signed in with the same Apple ID you used to buy. Purchases are handled by Apple and managed through RevenueCat.</p>
+
+<p>To cancel a subscription, use your Apple ID subscription settings. Deleting the App does not cancel a subscription.</p>
+
+<h2 id="privacy">Is my data sent anywhere?</h2>
+
+<p>No. Models and G-code are parsed and rendered on your device, there is no account and no upload. The App contains no advertising and no tracking. Limited analytics cover enumerated app actions only — never file names, paths or model contents. See the <a href="../privacy/">Privacy Policy</a> for the exact list.</p>
+
+<h2 id="requirements">Requirements</h2>
+
+<p>iPhone and iPad with iOS or iPadOS 17.0 or later. AR placement additionally requires an ARKit-capable device.</p>
+
+<p>Still stuck? Email <a href="mailto:w4n9we1@gmail.com">w4n9we1@gmail.com</a> — include the file type and what you see on screen.</p>
+
+<p>See also: <a href="../privacy/">Privacy Policy</a> · <a href="/">All Lababacy apps</a></p>

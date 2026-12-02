@@ -21,6 +21,12 @@ Open winmail.dat (TNEF), MSG, EML, MHT, XPS, MBOX, PST, OST and OLM files right 
 
 Open Microsoft Publisher .pub files on iPhone and iPad — original layout preserved, decoded entirely on-device. Viewing is free; export, batch conversion and printing unlock with a one-time lifetime purchase (an optional monthly subscription is also available).
 
+### [Loupe: 3D Print Model Viewer](./loupe/)
+
+Open STL, 3MF, OBJ, PLY, USDZ, DAE and G-code on iPhone and iPad — see whether a model fits your printer's bed, how much filament it needs and whether the mesh will slice, before you print. No ads, no uploads, files never leave the device.
+
+Coming soon to the App Store · [Support](./loupe/support/) · [Privacy](./loupe/privacy/)
+
 <!-- App Store URL goes live on release day -->
 
 ### [Database Viewer: SQLite & DBF](./databaseviewer/)

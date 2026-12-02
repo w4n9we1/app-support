@@ -7,6 +7,7 @@
 - [Database Viewer: SQLite & DBF](https://lababacy.com/databaseviewer/): Open MDB/ACCDB (Microsoft Access), SQLite, XLSX, XLSM, ODS, DBF, CSV, TSV and SQL dump files on Android and iPhone. Native C engine, health check before you open, nothing uploaded. Free to start with a generous free preview; Pro is a one-time purchase.
 - [Access Database Viewer: MDB AI](https://lababacy.com/access_db_viewer/): Open and inspect Microsoft Access (MDB/ACCDB) databases on iPhone, on-device.
 - [Winmail Reader - DAT, MSG, EML](https://lababacy.com/winmail/): Open winmail.dat (TNEF), MSG, OFT, EML, MHT, XPS, MBOX, PST, OST and OLM files on iPhone and iPad, decoded on-device. Free to look inside (first screen of a message, attachment list, archive folder tree with a preview of its first messages); a one-time purchase unlocks full reading, attachment extraction, full archive browsing, exports and search (an optional monthly subscription is also available). No account, no uploads.
+- [Loupe: 3D Print Model Viewer](https://lababacy.com/loupe/): Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE and G-code on iPhone and iPad, parsed and rendered on-device. Check bed fit, filament use and mesh health before printing, with G-code layer preview and no ads.
 - [Publisher File Viewer](https://lababacy.com/pubview/): Open Microsoft Publisher .pub files on iPhone and iPad with the original layout preserved.
 - [Shift: Contact Export & Backup](https://lababacy.com/shift/): Export contacts to VCF, CSV, XLSX or an encrypted local backup.
 - [VoxMail - Speak to Text Email](https://lababacy.com/voxmail/): Record a voice note, transcribe it on-device, and send it as a finished email.
@@ -23,6 +24,8 @@
 - [Database Viewer Support](https://lababacy.com/databaseviewer/support/)
 - [Database Viewer Privacy Policy](https://lababacy.com/databaseviewer/privacy/)
 - [Database Viewer Terms of Use](https://lababacy.com/databaseviewer/terms/)
+- [Loupe Support](https://lababacy.com/loupe/support/)
+- [Loupe Privacy Policy](https://lababacy.com/loupe/privacy/)
 - [Winmail Reader Support](https://lababacy.com/winmail/support/)
 - [Winmail Reader Privacy Policy](https://lababacy.com/winmail/privacy/)
 - [Winmail Reader Terms of Use](https://lababacy.com/winmail/terms/)
