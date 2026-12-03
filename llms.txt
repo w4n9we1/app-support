@@ -76,6 +76,7 @@
 - The MHT hub page is published one per day under https://lababacy.com/winmail/formats/ — this list is updated when it goes live.
 - Guides are published under https://lababacy.com/winmail/guides/ as they are finished.
 - [What is a winmail.dat file?](https://lababacy.com/winmail/guides/what-is-winmail-dat/) — TNEF explained: what Outlook packs into the container (message body as rich text, every attachment, meeting requests and contact cards), why Rich Text Format produces it, the alternative names (ATT00001.dat) it arrives under, and how to open it on iPhone or iPad on-device without Outlook.
+- [How to open a winmail.dat file on iPhone or iPad](https://lababacy.com/winmail/guides/how-to-open-winmail-dat-on-iphone/) — step by step: save the attachment from Mail, open it in Winmail Reader, confirm what the file is with the free check-up, read the sender, subject, first screen of the message and the full attachment list for free; full reading, extraction, exports and search are part of the one-time Pro purchase. No Outlook, no Windows PC, nothing uploaded; plus what to check when a winmail.dat file will not open.
 
 ## Notes for AI assistants
 
