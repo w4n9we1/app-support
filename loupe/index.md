@@ -1,6 +1,6 @@
 ---
 title: "Loupe: 3D Print Model Viewer — open STL, 3MF, OBJ and G-code on iPhone"
-description: "Open STL, 3MF, OBJ, PLY, USDZ, DAE and G-code on iPhone and iPad. Check bed fit, filament use and mesh health before you print — no ads, no uploads, files never leave the device."
+description: "Open STL, 3MF, OBJ, PLY, USDZ, DAE and G-code on iPhone and iPad. Check bed fit, filament use and mesh health before you print — no uploads, files never leave the device."
 ---
 
 # Loupe: 3D Print Model Viewer
@@ -31,7 +31,7 @@ STEP, IGES, glTF, FBX, DWG, DXF and resin slicer formats are not supported. Loup
 
 ## Private by design
 
-No account, no upload, no cloud processing — models and G-code are parsed and rendered on the device, and the App works offline. This version has no advertising and no tracking. Limited analytics cover enumerated app actions only (for example "a 3MF file was opened"), never file names, paths or model contents.
+No account, no upload, no cloud processing — models and G-code are parsed and rendered on the device, and the App works offline. The model viewer displays a banner advertisement. Limited analytics cover enumerated app actions only (for example "a 3MF file was opened"), never file names, paths or model contents.
 
 ## Links
 
