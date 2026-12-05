@@ -26,8 +26,6 @@ The free version may display banner advertising through Google AdMob and may sho
 
 Versions using Firebase Analytics record limited usage information, such as app opens, file formats, feature usage, paywall interactions and purchase outcomes. Firebase may process an app-instance identifier, device and app information, and approximate location. Analytics events do not include file names, table names, SQL text, file paths, or database contents. See [Google’s Privacy Policy](https://policies.google.com/privacy) for details about Google’s processing.
 
-Earlier versions used PostHog for analytics and masked session replay. Versions using Firebase Analytics no longer use PostHog or record session replays. Information previously collected by PostHog remains subject to its [privacy policy](https://posthog.com/privacy) and retention practices.
-
 Where required, including in the EEA, the UK and Switzerland, the App presents privacy choices through UMP. You may change your choices using the privacy options in the App. On iOS, you can also manage tracking permission in system Settings. Declining consent does not prevent use of the App’s features.
 
 ## 4. AI query requests (future feature reference)
@@ -59,7 +57,7 @@ The current Android workflow does not require a user account.
 
 ## 7. Sharing and retention
 
-We do not sell your personal information. Local files, reports, cached copies, and exports remain on your device until you delete them, clear the App’s data, or uninstall the App. Information handled by Google, PostHog, RevenueCat, or the AI relay is subject to those providers’ retention practices and policies.
+We do not sell your personal information. Local files, reports, cached copies, and exports remain on your device until you delete them, clear the App’s data, or uninstall the App. Information handled by Google, RevenueCat, or the AI relay is subject to those providers’ retention practices and policies.
 
 You control any file or report that you explicitly export or share with another app or service.
 
