@@ -6,7 +6,7 @@ redirect_from:
 
 **Product:** Database Viewer: MDB & ACCDB (AccessViewer)  
 **Effective Date:** August 19, 2026  
-**Last Updated:** November 4, 2026
+**Last Updated:** December 5, 2026
 
 This Privacy Policy explains how Database Viewer (AccessViewer, the “App”) handles information in the iOS and Android versions published by W4N9WE1.
 
@@ -24,11 +24,11 @@ The current Android release does not expose an AI Query entry point. The impleme
 
 The free version may display banner advertising through Google AdMob and may show an occasional interstitial ad. Interstitial ads are rate-limited and are not required to open or browse a database. Google may process device, advertising, diagnostic, and approximate location information as described in [Google’s Privacy Policy](https://policies.google.com/privacy). Where required, the App uses Google’s User Messaging Platform (UMP) to request consent and provide advertising privacy options, and Pro users do not see ads.
 
-The App also uses PostHog to record limited, pseudonymous usage analytics: app opens, screen views, feature-usage events (such as opening a database file or reaching a preview limit), paywall interactions, and purchase-result events. Events are linked to a random, device-scoped identifier that is not connected to your name, email, or database contents, and no file names, table names, SQL text, or database contents are ever included in analytics events. Where the App presents a paywall or records a purchase, RevenueCat may share subscription status with PostHog under the same pseudonymous identifier so that purchase and usage analytics stay consistent.
+Versions using Firebase Analytics record limited usage information, such as app opens, file formats, feature usage, paywall interactions and purchase outcomes. Firebase may process an app-instance identifier, device and app information, and approximate location. Analytics events do not include file names, table names, SQL text, file paths, or database contents. See [Google’s Privacy Policy](https://policies.google.com/privacy) for details about Google’s processing.
 
-PostHog also records optional, masked session replays to diagnose usability problems and crashes. Replays render screens as masked wireframes: text and images are replaced with placeholders before they leave the device, so replays do not contain readable screen content. Data handled by PostHog is stored on PostHog’s cloud in the United States. See [PostHog’s Privacy Policy](https://posthog.com/privacy).
+Earlier versions used PostHog for analytics and masked session replay. Versions using Firebase Analytics no longer use PostHog or record session replays. Information previously collected by PostHog remains subject to its [privacy policy](https://posthog.com/privacy) and retention practices.
 
-Where required by applicable law (for example, in the EEA and the UK), the App asks for your consent before enabling personalized advertising, analytics, and session replay, and you can decline without losing any App functionality. You may also opt out later through the App’s privacy-options UI or by contacting us at the address below; previously collected pseudonymous analytics remain subject to PostHog’s retention practices.
+Where required, including in the EEA, the UK and Switzerland, the App presents privacy choices through UMP. You may change your choices using the privacy options in the App. On iOS, you can also manage tracking permission in system Settings. Declining consent does not prevent use of the App’s features.
 
 ## 4. AI query requests (future feature reference)
 
@@ -53,7 +53,7 @@ The App may process technical information required to operate the App, such as d
 
 The App uses Google Firebase Crashlytics to collect crash and error reports. Crash reports may include device model and manufacturer, operating-system and app versions, stack traces, and related technical identifiers, and are used to diagnose and fix crashes.
 
-The App uses PostHog for product analytics as described in Section 3 (usage events, screen views, masked session replay, and purchase-result events, tied to a random device-scoped identifier). Google processes Crashlytics information as described in [Google’s Privacy Policy](https://policies.google.com/privacy), and PostHog processes analytics information as described in [PostHog’s Privacy Policy](https://posthog.com/privacy).
+The App uses Firebase Analytics for usage analytics as described in Section 3. Google processes Analytics and Crashlytics information as described in [Google’s Privacy Policy](https://policies.google.com/privacy).
 
 The current Android workflow does not require a user account.
 
