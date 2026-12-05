@@ -53,6 +53,8 @@ The App uses Google Firebase Crashlytics to collect crash and error reports. Cra
 
 The App uses Firebase Analytics for usage analytics as described in Section 3. Google processes Analytics and Crashlytics information as described in [Google’s Privacy Policy](https://policies.google.com/privacy).
 
+When you submit feedback through the App, we receive the message you enter and any reply email address you choose to provide. The submission can also include diagnostic details, such as your device and operating system, app version, language, purchase status, recent actions, and the name, format, size, and table count of the currently open file when available. This information is sent through our email relay to help us respond and troubleshoot. Please avoid including confidential information in feedback. If you contact us using your email app, you can review and edit the diagnostic text before sending it.
+
 The current Android workflow does not require a user account.
 
 ## 7. Sharing and retention
