@@ -104,7 +104,7 @@ Winmail Reader opens the original read-only and decodes it on the device: no acc
   "author": { "@type": "Organization", "name": "Lababacy" },
   "publisher": { "@type": "Organization", "name": "Lababacy" },
   "mainEntityOfPage": "https://lababacy.com/winmail/guides/what-is-winmail-dat/",
-  "about": { "@type": "SoftwareApplication", "name": "Winmail Reader - DAT, MSG, EML", "sameAs": ["https://apps.apple.com/app/winmail-reader-dat-msg-eml/id6823454038"] }
+  "about": { "@type": "SoftwareApplication", "name": "Winmail Reader - DAT, MSG, EML", "alternateName": "Winmail.dat Opener", "sameAs": ["https://apps.apple.com/app/winmail-reader-dat-msg-eml/id6823454038"] }
 }
 </script>
 

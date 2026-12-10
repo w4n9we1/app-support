@@ -107,7 +107,7 @@ Decoding happens on the device: no account, no uploads, and the original file is
   "author": { "@type": "Organization", "name": "Lababacy" },
   "publisher": { "@type": "Organization", "name": "Lababacy" },
   "mainEntityOfPage": "https://lababacy.com/winmail/guides/why-outlook-sends-winmail-dat/",
-  "about": { "@type": "SoftwareApplication", "name": "Winmail Reader - DAT, MSG, EML", "sameAs": ["https://apps.apple.com/app/winmail-reader-dat-msg-eml/id6823454038"] }
+  "about": { "@type": "SoftwareApplication", "name": "Winmail Reader - DAT, MSG, EML", "alternateName": "Winmail.dat Opener", "sameAs": ["https://apps.apple.com/app/winmail-reader-dat-msg-eml/id6823454038"] }
 }
 </script>
 

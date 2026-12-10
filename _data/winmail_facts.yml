@@ -18,6 +18,11 @@
 
 app_name: "Winmail Reader - DAT, MSG, EML"
 short_name: "Winmail Reader"
+# 商店 listing 名：2026-12 起的 1.3 版本提交后生效（30 locale 同批）。
+# 2026-12-10 用户裁定：站点对外名保持 Winmail Reader 不改，两处通过结构化数据的
+# alternateName 互指，避免同一 App 出现两个互斥实体名。
+store_listing_name: "Winmail.dat Opener - MSG, EML"
+store_listing_short_name: "Winmail.dat Opener"
 developer: "Lababacy"
 
 platforms:

@@ -97,7 +97,7 @@ A file that fails the check-up is usually truncated or was never a complete mess
   "author": { "@type": "Organization", "name": "Lababacy" },
   "publisher": { "@type": "Organization", "name": "Lababacy" },
   "mainEntityOfPage": "https://lababacy.com/winmail/guides/how-to-open-winmail-dat-on-iphone/",
-  "about": { "@type": "SoftwareApplication", "name": "Winmail Reader - DAT, MSG, EML", "sameAs": ["https://apps.apple.com/app/winmail-reader-dat-msg-eml/id6823454038"] }
+  "about": { "@type": "SoftwareApplication", "name": "Winmail Reader - DAT, MSG, EML", "alternateName": "Winmail.dat Opener", "sameAs": ["https://apps.apple.com/app/winmail-reader-dat-msg-eml/id6823454038"] }
 }
 </script>
 
