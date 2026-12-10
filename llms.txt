@@ -57,6 +57,7 @@
 - [Convert MDB to SQLite](https://lababacy.com/guides/convert-mdb-to-sqlite/) — all tables of an Access database land in one .sqlite file, converted on-device with cancellable progress.
 - [MDB file won't open?](https://lababacy.com/guides/mdb-file-wont-open/) — common causes of a file that refuses to load, and the free on-device health check that diagnoses it.
 - [Microsoft Access alternatives on mobile](https://lababacy.com/guides/microsoft-access-alternatives-mobile/) — remote desktop, online converters and on-device viewers compared, with a five-point checklist.
+- [How to open a SQLite database on Android](https://lababacy.com/guides/open-sqlite-database-android/) — a .sqlite, .sqlite3 or .db file on an Android phone: which copies you can reach without root, Android's own file picker, the health check that identifies the format from the contents, then tables, schema and SQL on-device.
 
 ## Winmail Reader — formats & guides
 
