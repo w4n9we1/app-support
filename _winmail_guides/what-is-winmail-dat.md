@@ -5,6 +5,8 @@ description: "What a winmail.dat (TNEF) file is, what Outlook puts inside it, wh
 canonical: "https://lababacy.com/winmail/guides/what-is-winmail-dat/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-02"
+seo:
+  type: WebPage
 ---
 
 <p class="answer">A winmail.dat file is a TNEF package that Microsoft Outlook sends when a message uses Rich Text Format: the message body, the real attachments and any calendar invitations travel inside one opaque file that other mail apps cannot open. On iPhone or iPad, Winmail Reader decodes it on-device — no Outlook, no uploads, no account.</p>

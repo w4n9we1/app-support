@@ -5,6 +5,8 @@ description: "Open an Outlook MSG or OFT file on iPhone or iPad without Microsof
 canonical: "https://lababacy.com/winmail/guides/how-to-open-msg-files-on-iphone/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-09"
+seo:
+  type: WebPage
 ---
 
 <p class="answer">A MSG file is a single email message saved as a file by Microsoft Outlook on Windows. On iPhone or iPad, save it to Files or share it to Winmail Reader and the message is decoded on the device: sender, subject, date and the first screen with its attachment list are free; full reading and exports are Pro.</p>

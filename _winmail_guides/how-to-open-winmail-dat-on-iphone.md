@@ -5,6 +5,8 @@ description: "Step-by-step: save a winmail.dat attachment from Mail, open it in 
 canonical: "https://lababacy.com/winmail/guides/how-to-open-winmail-dat-on-iphone/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-03"
+seo:
+  type: WebPage
 ---
 
 <p class="answer">On iPhone or iPad, save the winmail.dat attachment from Mail, open it in Winmail Reader, and the TNEF container is decoded on the device: the sender, subject and first screen of the message appear free, together with the full attachment list. No Outlook, no Windows PC, nothing uploaded.</p>

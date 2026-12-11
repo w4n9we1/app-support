@@ -5,6 +5,8 @@ description: "Get the files out of an Outlook winmail.dat (TNEF) container on iP
 canonical: "https://lababacy.com/winmail/guides/how-to-extract-attachments-from-winmail-dat/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-07"
+seo:
+  type: WebPage
 ---
 
 <p class="answer">On iPhone or iPad, save the winmail.dat attachment from Mail, open it in Winmail Reader, and the TNEF package is decoded on the device. The attachment list with original file names and sizes is free to see; previewing and extracting the files, one at a time or all at once, comes with the one-time Pro purchase. Nothing is uploaded.</p>

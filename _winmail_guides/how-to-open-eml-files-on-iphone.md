@@ -5,6 +5,8 @@ description: "Open an EML or EMLX message on iPhone without a mail account or Ou
 canonical: "https://lababacy.com/winmail/guides/how-to-open-eml-files-on-iphone/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-10"
+seo:
+  type: WebPage
 ---
 
 <p class="answer">An EML file is one email message saved as plain MIME text: headers first, then the body and every attachment encoded inside the same file. On iPhone or iPad, save it to Files or share it to Winmail Reader and the message is decoded on the device — no mail account, no Outlook, nothing uploaded.</p>

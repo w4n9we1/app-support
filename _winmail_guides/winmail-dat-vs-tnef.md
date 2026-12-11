@@ -5,6 +5,8 @@ description: "winmail.dat and TNEF are the same Outlook container under two name
 canonical: "https://lababacy.com/winmail/guides/winmail-dat-vs-tnef/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-08"
+seo:
+  type: WebPage
 ---
 
 <p class="answer">TNEF and winmail.dat are not two file types: TNEF is the packaging format Microsoft Outlook uses when it sends a rich-text message, and winmail.dat is the name that package usually arrives under. The format is defined by Microsoft, the name is only a label — so the same package can reach you as winmail.dat, message.tnef or ATT00001.dat.</p>

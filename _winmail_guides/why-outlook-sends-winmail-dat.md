@@ -5,6 +5,8 @@ description: "Why Microsoft Outlook attaches a winmail.dat (TNEF) file instead o
 canonical: "https://lababacy.com/winmail/guides/why-outlook-sends-winmail-dat/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-04"
+seo:
+  type: WebPage
 ---
 
 <p class="answer">A winmail.dat file appears when Outlook sends a message in Rich Text Format to a recipient outside its Exchange organisation: the body, the attachments and any invitations are wrapped into one TNEF container that other mail apps cannot read. The setting is on the sender's side; on iPhone or iPad the file can still be opened on-device.</p>
