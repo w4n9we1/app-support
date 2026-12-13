@@ -17,6 +17,7 @@
 - [NoNag: Block Open in App](https://lababacy.com/nonag/): A Safari extension that dismisses "Open in App" banners and redirect pop-ups.
 - [WallDone: Visual To-Do List](https://lababacy.com/walldone/): A calm, visual to-do list of finished tasks on your wall.
 - [SoloSide: Custody Log](https://lababacy.com/soloside/): A one-sided custody log for iPhone — 30-second handoffs with six statuses, parenting-time counts, about sixty custody factors, and a sealed PDF export with a hash fingerprint. On-device, no account, no co-parent app required.
+- [Unzip: RAR, 7Z & ZIP File Opener](https://lababacy.com/unzip/): Open ZIP, ZIPX, RAR5, 7Z, TAR, GZIP, BZIP2, XZ, ISO, CAB, LHA/LZH, CBZ and CBR archives on iPhone and iPad, including encrypted and split archives — extracted, compressed and repaired on-device, no account, no uploads. Archives up to 500 MB open free; Pro adds split volumes, selective extraction, larger archives, media playback, AES-256 creation, filename-encoding repair, damaged-archive recovery, converters (images to PDF, HEIC to JPG, video to MP3, PDF merge/split) and no ads.
 
 ## Support & Legal
 
@@ -33,6 +34,9 @@
 - [SoloSide Support](https://lababacy.com/soloside/support/)
 - [SoloSide Privacy Policy](https://lababacy.com/soloside/privacy/)
 - [SoloSide Terms of Use](https://lababacy.com/soloside/terms/)
+- [Unzip Support](https://lababacy.com/unzip/support/)
+- [Unzip Privacy Policy](https://lababacy.com/unzip/privacy/)
+- [Unzip Terms of Use](https://lababacy.com/unzip/terms/)
 
 ## Database Viewer — formats & guides
 

@@ -91,6 +91,12 @@ Pro adds an attorney export package: a read-only folder of records, attachments 
 
 <!-- App Store URL goes live on release day -->
 
+### [Unzip: RAR, 7Z & ZIP File Opener](./unzip/)
+
+Open ZIP, ZIPX, RAR (including RAR5), 7Z, TAR, GZIP, BZIP2, XZ, ISO, CAB, LHA/LZH, CBZ and CBR on iPhone and iPad — including password-protected and split archives, extracted on your device with no account and no uploads. Ordinary archives up to 500 MB always open free; encrypted archives open free too, one interstitial ad per extraction. Pro adds split volumes, selective extraction, archives over 500 MB, media playback, AES-256 archive creation, filename-encoding repair, damaged-archive recovery, the converters (images to PDF, HEIC to JPG, video to MP3, PDF merge and split) and no ads. When an archive refuses to open, the app previews the repaired file names or the recoverable contents before you pay for anything.
+
+<!-- App Store URL goes live on release day -->
+
 ## Support & Contact
 
 Questions, feedback, or help for any app: see the [Support Center](./support/) or email [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com)
