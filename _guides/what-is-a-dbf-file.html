@@ -1,0 +1,265 @@
+---
+layout: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Is a DBF File? The dBASE Table Format Explained</title>
+  <meta name="description" content="A DBF file is one dBASE table: a header naming every field and its type, then fixed-length records. What it holds, where it still turns up, how to open one.">
+  <link rel="canonical" href="https://lababacy.com/guides/what-is-a-dbf-file/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#101010">
+  <meta name="google-site-verification" content="fIchiwUalnR7z8xlggamAsWspJIeeoIpsgYFJZDrxEg" />
+  <meta name="msvalidate.01" content="B5AB48CD24E7247AD3CA30E5170B5F8A" />
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://lababacy.com/guides/what-is-a-dbf-file/">
+  <meta property="og:title" content="What Is a DBF File? The dBASE Table Format Explained">
+  <meta property="og:description" content="A DBF file is one dBASE table: a header naming every field and its type, then fixed-length records. What it holds, where it still turns up, how to open one.">
+  <meta property="og:image" content="https://lababacy.com/assets_og/og-databaseviewer.png">
+  <meta property="og:site_name" content="Lababacy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Is a DBF File? The dBASE Table Format Explained">
+  <meta name="twitter:description" content="A DBF file is one dBASE table: a header naming every field and its type, then fixed-length records. What it holds, where it still turns up, how to open one.">
+  <meta name="twitter:image" content="https://lababacy.com/assets_og/og-databaseviewer.png">
+  <link rel="icon" type="image/png" href="/databaseviewer/assets/icon-512.png">
+  <link rel="apple-touch-icon" href="/databaseviewer/assets/icon-512.png">
+
+  <!-- JSON-LD 1/4: BlogPosting (this guide article). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Is a DBF File? The dBASE Table Format Explained",
+    "description": "A DBF file is one dBASE table: a header naming every field and its type, then fixed-length records. What it holds, where it still turns up, how to open one.",
+    "image": "https://lababacy.com/assets_og/og-databaseviewer.png",
+    "author": { "@type": "Organization", "name": "Lababacy" },
+    "publisher": { "@type": "Organization", "name": "Lababacy" },
+    "datePublished": "2026-12-14",
+    "dateModified": "2026-12-14",
+    "mainEntityOfPage": "https://lababacy.com/guides/what-is-a-dbf-file/",
+    "url": "https://lababacy.com/guides/what-is-a-dbf-file/"
+  }
+  </script>
+  <!-- JSON-LD 2/4: SoftwareApplication (entity binding page <-> app), same block as every other page.
+       offers carries "one-time purchase" wording only — never a dollar figure. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Database Viewer: SQLite & DBF",
+    "operatingSystem": "Android, iOS",
+    "applicationCategory": "Utilities",
+    "author": { "@type": "Organization", "name": "Lababacy" },
+    "url": "https://lababacy.com/databaseviewer/",
+    "sameAs": [
+      "https://apps.apple.com/app/database-viewer-sqlite-dbf/id6811615295",
+      "https://play.google.com/store/apps/details?id=com.lababacy.accessviewer"
+    ],
+    "description": "Open MDB, ACCDB, SQLite, XLSX, DBF, CSV and more on your phone — natively, on-device, with no account and no uploads. Free to start, one-time Pro unlock.",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "description": "Free to start with a generous free preview. Pro is a single one-time purchase."
+    }
+  }
+  </script>
+  <!-- JSON-LD 3/4: FAQPage — mainEntity mirrors the visible FAQ below exactly (6 items). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What does DBF stand for?", "acceptedAnswer": { "@type": "Answer", "text": "DBF is usually read as an abbreviation of dBASE File, or simply data base file. The format dates from dBASE II, the program that put database software on personal computers in the early 1980s, and the same extension stayed with dBASE III and IV, with FoxBASE and FoxPro, and with Visual FoxPro. In practice a .dbf file is a single dBASE-family table." } },
+      { "@type": "Question", "name": "Is a DBF file the same as an Excel file?", "acceptedAnswer": { "@type": "Answer", "text": "No. A DBF holds exactly one table of rows and columns and nothing else, while an XLSX workbook can carry many sheets, formulas, formatting and charts. The two formats were written by different software for different jobs, and a DBF has no concept of a workbook around a table." } },
+      { "@type": "Question", "name": "Can Excel still open a DBF file?", "acceptedAnswer": { "@type": "Answer", "text": "Excel has been stepping away from the format for years — it stopped saving workbooks as DBF with Excel 2007, and opening one has been retired from recent releases too — so the spreadsheet route narrows every year: an older desktop copy may still display the table, but the file stays on that machine. A dedicated DBF reader on the phone is the more dependable path." } },
+      { "@type": "Question", "name": "How do I open a DBF file without dBASE or FoxPro?", "acceptedAnswer": { "@type": "Answer", "text": "Use Database Viewer on Android or iPhone: install it, open the .dbf from the system file picker, read the health report, then browse the table. Opening, the health check and browsing with a generous free preview come with the free tier; export is part of Pro, a single one-time purchase. No dBASE, FoxPro or Excel installation, no account, and nothing is uploaded." } },
+      { "@type": "Question", "name": "Why does the text in a DBF file look garbled?", "acceptedAnswer": { "@type": "Answer", "text": "Because DBF predates Unicode. Each file declares a code page in its header, and a file written with a non-Latin code page shows nonsense when the reader assumes a different one. Database Viewer's health report names the encoding it detected before the table is shown, which explains garbled characters instead of leaving you guessing." } },
+      { "@type": "Question", "name": "Can I open the .dbf that comes with a shapefile?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A shapefile is a set of files travelling together, and its .dbf is the attribute table — one row per map feature, with the fields describing it. Open that .dbf like any other table and the attributes become searchable and sortable on the phone, even though the geometry itself is not drawn." } }
+    ]
+  }
+  </script>
+  <!-- JSON-LD 4/4: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lababacy.com/guides/" },
+      { "@type": "ListItem", "position": 3, "name": "What Is a DBF File?", "item": "https://lababacy.com/guides/what-is-a-dbf-file/" }
+    ]
+  }
+  </script>
+
+  <style>
+    :root{--bg:#101010;--panel:#1b1b1d;--panel-2:#232326;--hairline:rgba(244,244,248,.10);--ink:#F2F1F4;--muted:#A6A3AE;--accent:#AA98FF;--accent-hover:#BCAEFF}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    ::selection{background:rgba(170,152,255,.32)}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+    .nav{padding:1rem 0;border-bottom:1px solid var(--hairline)}
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:700;letter-spacing:-.01em;color:var(--ink);font-size:1rem;white-space:nowrap}
+    .brand img{display:block;border-radius:7px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:bold;white-space:nowrap;transition:filter .15s,border-color .15s}
+    .btn-accent{background:var(--accent);color:#101010;padding:.7rem 1.3rem;font-size:.95rem}
+    .btn-accent:hover{background:var(--accent-hover)}
+    .btn-ghost{border:1px solid var(--hairline);color:var(--ink);padding:.7rem 1.3rem;font-size:.95rem}
+    .btn-ghost:hover{border-color:rgba(244,244,248,.32)}
+    .btn-sm{padding:.45rem .95rem;font-size:.88rem}
+    .crumbs{color:var(--muted);font-size:.85rem;margin:1.8rem 0 1rem}
+    .crumbs a{color:var(--muted);text-decoration:none}
+    .crumbs a:hover{color:var(--ink)}
+    .crumbs .here{color:var(--ink);font-weight:bold}
+    h1{font-weight:700;font-size:clamp(2rem,5vw,2.8rem);line-height:1.1;letter-spacing:-.025em;margin:0 0 1.1rem}
+    .answer{background:var(--panel);border-left:3px solid var(--accent);border-radius:8px;padding:1rem 1.2rem;font-size:1.05rem;font-weight:500;margin:0 0 1.5rem}
+    .cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin:0 0 1.5rem}
+    .strip{margin:2.6rem 0 0;background:var(--panel);border:1px solid var(--hairline);border-radius:12px;padding:1.2rem 1.3rem}
+    .strip-label{margin:0 0 .8rem;color:var(--muted);font-size:.88rem}
+    .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+    .chips li{background:var(--panel-2);border:1px solid var(--hairline);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--muted)}
+    .chips li.on{border-color:var(--accent);color:var(--ink)}
+    h2{font-weight:700;font-size:clamp(1.45rem,3.4vw,1.9rem);line-height:1.18;letter-spacing:-.02em;margin:3.2rem 0 .9rem}
+    p{margin:.9rem 0}
+    p a{color:var(--accent);text-decoration:none;font-weight:550}
+    p a:hover{color:var(--accent-hover)}
+    .steps{margin:1.1rem 0 0;padding-left:1.35rem}
+    .steps li{margin:.85rem 0;padding-left:.35rem}
+    .steps li::marker{color:var(--accent);font-weight:700}
+    .faq{margin-top:1.3rem}
+    .faq details{border-top:1px solid var(--hairline)}
+    .faq details:last-of-type{border-bottom:1px solid var(--hairline)}
+    .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:1.2rem;padding:1.05rem .2rem;font-weight:bold;font-size:1rem}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--accent);flex:none;font-weight:500}
+    .faq details[open] summary::after{content:"–"}
+    .faq details p{margin:0;padding:0 2.4rem 1.2rem .2rem;color:var(--muted);max-width:44rem}
+    @media (max-width:37.5rem){.faq details p{padding-right:.2rem}}
+    .related{margin:1.1rem 0 0;padding:0;list-style:none}
+    .related li{margin:.5rem 0}
+    .related a{color:var(--accent);text-decoration:none;font-weight:550}
+    .related a:hover{color:var(--accent-hover)}
+    .note{color:var(--muted);font-size:.88rem}
+    .fineprint{color:var(--muted);font-size:.88rem;margin:1.1rem 0 0}
+    .site-footer{border-top:1px solid var(--hairline);margin-top:4.5rem;padding:2.2rem 0 2.6rem}
+    .foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0 0 .9rem;padding:0;list-style:none}
+    .foot-links a{color:var(--muted);text-decoration:none;font-size:.9rem}
+    .foot-links a:hover{color:var(--ink)}
+    .copyright{color:var(--muted);font-size:.85rem;margin:0}
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/databaseviewer/">
+      <img src="/databaseviewer/assets/icon-512.png" width="28" height="28" alt="">
+      Database Viewer
+    </a>
+    <a class="btn btn-accent btn-sm" href="#get">Get the app</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span class="here">What Is a DBF File?</span></nav>
+
+  <h1>What Is a DBF File?</h1>
+
+  <p class="answer">A DBF file is a single database table in the dBASE format: a header that names each field and its type, followed by fixed-length records, all in one file. dBASE and FoxPro wrote it, legacy systems still do, and every Esri shapefile carries one as its attribute table.</p>
+
+  <div class="cta-row">
+    <a class="btn btn-accent" href="https://apps.apple.com/app/database-viewer-sqlite-dbf/id6811615295" rel="noopener">Download on the App Store</a>
+    <a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.lababacy.accessviewer&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dseo" rel="noopener">Get it on Google Play</a>
+  </div>
+
+  <div class="strip">
+    <p class="strip-label">Database Viewer reads DBF along with these nine other formats, all on-device:</p>
+    <ul class="chips">
+      <li>MDB</li>
+      <li>ACCDB</li>
+      <li>SQLite</li>
+      <li>CSV</li>
+      <li>TSV</li>
+      <li>XLSX</li>
+      <li>XLSM</li>
+      <li>ODS</li>
+      <li class="on">DBF</li>
+      <li>SQL dump</li>
+    </ul>
+  </div>
+
+  <h2>What is a DBF file?</h2>
+  <p>A DBF file is one table and nothing more. It opens with a short header that describes the records below it, continues with a descriptor for each field — its name, the type of value it holds, how many characters wide it is — then the records themselves, packed one after another at a fixed length. Every record begins with a single byte that marks whether the row is still in use, which is how dBASE-family software implements deletion: the row is flagged, not rewritten.</p>
+  <p>Two consequences follow from that layout, and both surprise people arriving from modern database tools. First, one file means one table, so a DBF carries no relationships, no queries and no views — the things an Access database bundles into the same container simply have nowhere to live. Second, field names are historically short, because early dBASE allowed ten characters, and a character field has long been capped at a couple of hundred characters — 254 in dBASE III and IV — so longer text was pushed into a companion file. Reading a DBF is therefore a matter of understanding a very old, very tidy convention.</p>
+
+  <h2>Where DBF files still come from</h2>
+  <p>The format began with dBASE II in the early 1980s and matured through dBASE III and dBASE IV, and for a decade it was simply how business data sat on a personal computer. The FoxBASE and FoxPro family built on the same container, and Visual FoxPro kept writing .dbf until Microsoft wound the product down, so a "DBF file" and a "FoxPro table" are effectively the same thing in most offices that still have them.</p>
+  <p>That history explains why the format refuses to disappear. Point-of-sale and billing systems, membership registers, municipal records and countless small line-of-business programs written in the dBASE era are still running, and many of them write a fresh .dbf every working day. Archives compound it: exports, backups and hand-me-down folders full of .dbf files that outlived both the software and the people who made them. And the GIS world contributes a steady stream of its own — the shapefile, still the standard way map data travels between systems, stores its attributes in a plain DBF.</p>
+
+  <h2>What sits inside, beyond the rows</h2>
+  <p>Four things are worth knowing before a DBF lands in your hands. The <strong>field types</strong> are character, numeric, date, logical and memo, with FoxPro and Visual FoxPro adding a few more such as currency, datetime and integer; a reader that mishandles one of them shows blanks or zeros where values should be. The <strong>code page</strong> is declared in the file header, because DBF predates Unicode — a file written in a Central European or East Asian code page looks like gibberish to a reader that assumes Western text. The <strong>memo file</strong> is a separate companion, .dbt for classic dBASE and .fpt for the FoxPro line, holding the long text that did not fit in the record; the table reads fine without it, but those long cells stay empty. And the <strong>index files</strong> — .idx, .cdx or .mdx beside the table — decide sort order for the original program only, never for the data itself.</p>
+
+  <h2>Why DBF files are awkward to open now</h2>
+  <p>The convenient paths have been closing for years. Excel wrote DBF for a long time and then let the format go: saving as DBF disappeared from its options with Excel 2007, and opening one has been quietly retired from recent releases too, so the spreadsheet route is a dead end more often every year. Google Sheets and Numbers do not import the format at all. Desktop suites such as LibreOffice Calc can still read a dBASE table, but the file has to be on a computer, which is rarely where the person who needs it is standing.</p>
+  <p>The tools built around the format have thinned out as well: the original dBASE line is a niche product, and Visual FoxPro has been retired. What remains is a format that is still everywhere, with almost none of the software that used to open it — which is exactly the gap a phone-side reader fills. The <a href="/formats/dbf-viewer/">DBF viewer guide</a> covers the app's side of it; this page covers the format.</p>
+
+  <h2>How to open a DBF file on Android or iPhone</h2>
+  <p>Four steps in one app, and the file never leaves the phone:</p>
+  <ol class="steps">
+    <li><strong>Install Database Viewer</strong> from Google Play (Android 8.0 and up) or the App Store (iOS 17.0 or later). Installing it costs nothing, and so does opening DBF files — the free tier is where a file gets checked and read.</li>
+    <li><strong>Pick the .dbf file</strong> with the Open file button. Android shows its system picker, so Downloads, Drive or any connected storage is a tap away; on iPhone the Files app also reaches iCloud Drive and folders other services keep. The .dbf that sits in a shapefile folder arrives by the same route.</li>
+    <li><strong>Read the health report</strong> before the table appears. It confirms the file is in fact a dBASE table, names the text encoding the records were written in — the code page question answered instead of guessed at — and points out any damaged region, with advice only and no modification of the file.</li>
+    <li><strong>Browse, search and sort</strong> the table on the phone. When the data has to move, tap Export and pick Table data to write it out as CSV or save it as an XLSX workbook — the <a href="/formats/mdb-to-csv/">MDB to CSV guide</a> walks through those export options — with the system save dialog deciding where the new file lands. Export is part of Pro, a single one-time purchase; opening, the health report and browsing with a generous free preview are free. Text fields are written as plain text, and contents that live in companion memo files may not be included.</li>
+  </ol>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What does DBF stand for?</summary><p>DBF is usually read as an abbreviation of dBASE File, or simply data base file. The format dates from dBASE II, the program that put database software on personal computers in the early 1980s, and the same extension stayed with dBASE III and IV, with FoxBASE and FoxPro, and with Visual FoxPro. In practice a .dbf file is a single dBASE-family table.</p></details>
+    <details><summary>Is a DBF file the same as an Excel file?</summary><p>No. A DBF holds exactly one table of rows and columns and nothing else, while an XLSX workbook can carry many sheets, formulas, formatting and charts. The two formats were written by different software for different jobs, and a DBF has no concept of a workbook around a table.</p></details>
+    <details><summary>Can Excel still open a DBF file?</summary><p>Excel has been stepping away from the format for years — it stopped saving workbooks as DBF with Excel 2007, and opening one has been retired from recent releases too — so the spreadsheet route narrows every year: an older desktop copy may still display the table, but the file stays on that machine. A dedicated DBF reader on the phone is the more dependable path.</p></details>
+    <details><summary>How do I open a DBF file without dBASE or FoxPro?</summary><p>Use Database Viewer on Android or iPhone: install it, open the .dbf from the system file picker, read the health report, then browse the table. Opening, the health check and browsing with a generous free preview come with the free tier; export is part of Pro, a single one-time purchase. No dBASE, FoxPro or Excel installation, no account, and nothing is uploaded.</p></details>
+    <details><summary>Why does the text in a DBF file look garbled?</summary><p>Because DBF predates Unicode. Each file declares a code page in its header, and a file written with a non-Latin code page shows nonsense when the reader assumes a different one. Database Viewer's health report names the encoding it detected before the table is shown, which explains garbled characters instead of leaving you guessing.</p></details>
+    <details><summary>Can I open the .dbf that comes with a shapefile?</summary><p>Yes. A shapefile is a set of files travelling together, and its .dbf is the attribute table — one row per map feature, with the fields describing it. Open that .dbf like any other table and the attributes become searchable and sortable on the phone, even though the geometry itself is not drawn.</p></details>
+  </div>
+
+  <h2>Related pages</h2>
+  <ul class="related">
+    <li><a href="/formats/dbf-viewer/">DBF viewer — opening dBASE tables and shapefile attributes on a phone</a></li>
+    <li><a href="/formats/mdb-to-csv/">MDB to CSV — exporting a table to CSV or an XLSX workbook on-device</a></li>
+    <li><a href="/guides/what-is-an-mdb-file/">What is an MDB file? — the Microsoft Access equivalent, explained</a></li>
+    <li><a href="/guides/mdb-file-wont-open/">A database file won't open? — causes and the on-device health check</a></li>
+    <li><a href="/formats/sqlite-viewer/">SQLite viewer — browsing a modern database file on the phone</a></li>
+    <li><a href="/guides/">All guides — working with database files on your phone</a></li>
+    <li><a href="/databaseviewer/">Database Viewer — open DBF, MDB, ACCDB, SQLite and more on your phone</a></li>
+  </ul>
+
+  <h2 id="get">Get Database Viewer</h2>
+  <div class="cta-row">
+    <a class="btn btn-accent" href="https://apps.apple.com/app/database-viewer-sqlite-dbf/id6811615295" rel="noopener">Download on the App Store</a>
+    <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.lababacy.accessviewer&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dseo" rel="noopener">Get it on Google Play</a>
+  </div>
+  <p class="fineprint">Free to start with a generous free preview — Pro is a one-time purchase.</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <ul class="foot-links">
+      <li><a href="/">All apps</a></li>
+      <li><a href="/databaseviewer/">Database Viewer</a></li>
+      <li><a href="/databaseviewer/privacy/">Privacy Policy</a></li>
+      <li><a href="/databaseviewer/support/">Support</a></li>
+      <li><a href="mailto:w4n9we1@gmail.com">Contact</a></li>
+    </ul>
+    <p class="copyright">© 2026 Lababacy</p>
+  </div>
+</footer>
+
+</body>
+</html>
