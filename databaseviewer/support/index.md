@@ -1,6 +1,7 @@
 ---
 redirect_from:
   - /accessviewer/support/
+  - /access_db_viewer/support/
 ---
 # Database Viewer Support Center
 

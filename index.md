@@ -35,11 +35,11 @@ Open MDB / ACCDB, SQLite, XLSX, ODS, DBF and CSV files on your Android phone or 
 
 [Download on the App Store](https://apps.apple.com/app/database-viewer-sqlite-dbf/id6811615295) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.lababacy.accessviewer)
 
-### [Access Database Viewer: MDB AI](./access_db_viewer/)
+### Access Database Viewer: MDB AI (earlier iPhone app)
 
-Open and inspect Microsoft Access (MDB / ACCDB) databases right on your iPhone. A native C engine keeps large files fast, every file gets a health check before you open it, and nothing is ever uploaded.
+Our earlier iPhone-only Access viewer, still sold on the App Store. For new installs use Database Viewer above — it opens the same MDB / ACCDB files plus SQLite, XLSX, ODS, DBF and CSV on iPhone and Android.
 
-[Download on the App Store](https://apps.apple.com/us/app/id6760214171)
+[App Store listing](https://apps.apple.com/us/app/id6760214171) · [Database Viewer](./databaseviewer/)
 
 ### [Shift: Contact Export & Backup](./shift/)
 
