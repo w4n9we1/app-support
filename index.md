@@ -23,11 +23,9 @@ Open Microsoft Publisher .pub files on iPhone and iPad — original layout prese
 
 ### [Loupe: 3D Print Model Viewer](./loupe/)
 
-Open STL, 3MF, OBJ, PLY, USDZ, DAE and G-code on iPhone and iPad — see whether a model fits your printer's bed, how much filament it needs and whether the mesh will slice, before you print. No ads, no uploads, files never leave the device.
+Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE, G-code and Prusa BGCode on iPhone and iPad — see whether a model fits your printer's bed, how much filament it needs and whether the mesh has errors, before you print. Files never leave the device; the model viewer shows a banner advertisement.
 
-Coming soon to the App Store · [Support](./loupe/support/) · [Privacy](./loupe/privacy/)
-
-<!-- App Store URL goes live on release day -->
+[Download on the App Store](https://apps.apple.com/app/loupe-3d-print-model-viewer/id6841769102) · [Guides](./loupe/guides/) · [Support](./loupe/support/) · [Privacy](./loupe/privacy/)
 
 ### [Database Viewer: SQLite & DBF](./databaseviewer/)
 

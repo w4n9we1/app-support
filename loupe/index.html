@@ -1,0 +1,227 @@
+---
+layout: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loupe: 3D Print Model Viewer — STL, 3MF &amp; G-code on iPhone</title>
+  <meta name="description" content="Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE and G-code on iPhone and iPad — on-device, no uploads. Check bed fit, filament and mesh health before you print.">
+  <link rel="canonical" href="https://lababacy.com/loupe/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#101010">
+  <meta name="google-site-verification" content="fIchiwUalnR7z8xlggamAsWspJIeeoIpsgYFJZDrxEg" />
+  <meta name="msvalidate.01" content="B5AB48CD24E7247AD3CA30E5170B5F8A" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lababacy.com/loupe/">
+  <meta property="og:title" content="Loupe: 3D Print Model Viewer — STL, 3MF &amp; G-code on iPhone">
+  <meta property="og:description" content="Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE and G-code on iPhone and iPad — on-device, no uploads. Check bed fit, filament and mesh health before you print.">
+  <meta property="og:site_name" content="Lababacy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Loupe: 3D Print Model Viewer — STL, 3MF &amp; G-code on iPhone">
+  <meta name="twitter:description" content="Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE and G-code on iPhone and iPad — on-device, no uploads. Check bed fit, filament and mesh health before you print.">
+
+  <!-- JSON-LD 1/3: SoftwareApplication (entity binding page <-> app). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Loupe: 3D Print Model Viewer",
+    "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+    "applicationCategory": "Utilities",
+    "author": { "@type": "Organization", "name": "Lababacy" },
+    "url": "https://lababacy.com/loupe/",
+    "sameAs": ["https://apps.apple.com/app/loupe-3d-print-model-viewer/id6841769102"],
+    "description": "Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE and G-code on iPhone and iPad, parsed and rendered on-device. Check bed fit, filament use and mesh health before printing.",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "description": "Free to download. Pro is a single one-time purchase; an optional monthly subscription is also available."
+    }
+  }
+  </script>
+  <!-- JSON-LD 2/3: FAQPage — mainEntity mirrors the visible FAQ below exactly (6 items). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What is Loupe?", "acceptedAnswer": { "@type": "Answer", "text": "Loupe is a 3D print file viewer and checker for iPhone and iPad. It opens STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE, G-code, Prusa BGCode and ZIP archives on the device, and shows whether a model fits a printer's bed, how much filament it needs and whether the mesh has errors." } },
+      { "@type": "Question", "name": "Is Loupe free?", "acceptedAnswer": { "@type": "Answer", "text": "Loupe is free to download. The free tier covers unlimited imports in every supported format, ZIP archives, large files, view and render modes, choosing your printer and seeing whether a model fits, the G-code layer preview with time and layer count, two-point measurement and sharing the original file. Pro is a single one-time purchase, with an optional monthly subscription also available. Pro adds clearance and over-bed figures, rotation suggestions, the full mesh check, filament details, colour and material options, conversion to six formats, AR placement, X/Y/Z and any-plane sectioning, all part operations, watermark-free stills and reports, and the 360° turntable MP4." } },
+      { "@type": "Question", "name": "Does Loupe show ads?", "acceptedAnswer": { "@type": "Answer", "text": "The model viewer displays a banner advertisement at the bottom of the screen, and Pro users do not see the banner. There are no splash or interstitial ads." } },
+      { "@type": "Question", "name": "Are my 3D files uploaded anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. Models and G-code are parsed and rendered on the device itself, so nothing is uploaded, no account is created and the app works offline. Limited analytics and crash reports record enumerated app actions only, for example that a 3MF file was opened, and never file names, paths or model contents." } },
+      { "@type": "Question", "name": "Does Loupe slice models or create G-code?", "acceptedAnswer": { "@type": "Answer", "text": "No. Loupe is a viewer and checker, not a slicer, and does not generate G-code. It also cannot open STEP, IGES, BREP, glTF, FBX, DWG or DXF files, nor resin slicer formats such as CTB, CBBDLP, Photon or SL1." } },
+      { "@type": "Question", "name": "Which formats can Loupe export?", "acceptedAnswer": { "@type": "Answer", "text": "Conversion is part of Pro, which writes STL, 3MF, OBJ, PLY, GLB and USDZ. Every user can pick the target format and edit the file name, and tapping export prompts the Pro purchase." } }
+    ]
+  }
+  </script>
+  <!-- JSON-LD 3/3: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "All apps", "item": "https://lababacy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Loupe", "item": "https://lababacy.com/loupe/" }
+    ]
+  }
+  </script>
+
+  <style>
+    :root{--bg:#ffffff;--panel:#f5f5f7;--hairline:#e5e5ea;--ink:#1d1d1f;--muted:#6e6e73;--accent:#0066cc;--accent-ink:#ffffff}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:var(--accent)}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+    .nav{padding:1rem 0;border-bottom:1px solid var(--hairline)}
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:700;color:var(--ink);font-size:1.05rem}
+    .btn{display:inline-flex;align-items:center;border-radius:999px;text-decoration:none;font-weight:600;background:var(--accent);color:var(--accent-ink);padding:.55rem 1.1rem;font-size:.95rem}
+    .btn:hover{opacity:.9}
+    .crumbs{color:var(--muted);font-size:.85rem;margin:1.6rem 0 .8rem}
+    .crumbs a{color:var(--muted);text-decoration:none}
+    h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 1rem}
+    .lede{font-size:1.12rem;margin:0 0 1.4rem}
+    .cta{margin:1.4rem 0 2.2rem}
+    h2{font-size:1.35rem;line-height:1.25;margin:2.2rem 0 .8rem}
+    ul{padding-left:1.2rem}
+    li{margin:.35rem 0}
+    table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+    th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--hairline);vertical-align:top}
+    th{font-weight:600}
+    .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0}
+    .card{background:var(--panel);border-radius:12px;padding:1rem 1.15rem}
+    .card h3{font-size:1rem;margin:0 0 .5rem}
+    .card ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+    details{border-top:1px solid var(--hairline);padding:.85rem 0}
+    details:last-of-type{border-bottom:1px solid var(--hairline)}
+    summary{font-weight:600;cursor:pointer}
+    details p{margin:.55rem 0 0;color:var(--ink)}
+    .site-footer{border-top:1px solid var(--hairline);margin-top:3.5rem;padding:1.6rem 0 2.2rem;color:var(--muted);font-size:.88rem}
+    .site-footer a{color:var(--muted);text-decoration:none}
+  </style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/loupe/">Loupe</a>
+    <a class="btn" href="https://apps.apple.com/app/loupe-3d-print-model-viewer/id6841769102" rel="noopener">Download on the App Store</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="crumbs"><a href="/">All apps</a> / Loupe</p>
+
+  <h1>Loupe: 3D Print Model Viewer</h1>
+
+  <p class="lede">Loupe is an iPhone and iPad app that opens 3D print files — STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE, G-code and Prusa BGCode — on the device itself. Before printing, it shows whether a model fits your printer's bed, how much filament it needs and whether the mesh has errors. Nothing is uploaded.</p>
+
+  <p class="cta"><a class="btn" href="https://apps.apple.com/app/loupe-3d-print-model-viewer/id6841769102" rel="noopener">Download on the App Store</a></p>
+
+  <h2>Check the print before it starts</h2>
+  <ul>
+    <li><strong>Bed fit</strong> — pick your printer once from a built-in library of more than 40 machines (Bambu Lab, Prusa, Creality, Elegoo, Anycubic, Voron and others). The free tier tells you whether a model fits the bed; Pro adds the clearance left, the over-bed amount and rotation suggestions.</li>
+    <li><strong>Filament details</strong> — grams, metres and cost for PLA, PETG, ABS, ASA and TPU are part of Pro. Numbers taken from a sliced file are marked "from G-code" instead of guessed.</li>
+    <li><strong>Mesh check</strong> — the full check for open edges and non-manifold edges is part of Pro, listed in plain language and included in the printable report.</li>
+    <li><strong>G-code layer preview</strong> — step through what Cura, PrusaSlicer, OrcaSlicer, Bambu Studio or Prusa BGCode produced, layer by layer, with print time and layer count. Free to use.</li>
+    <li><strong>View and measure</strong> — solid, wireframe, point and transparent views, orthographic or perspective, and two-point measurement. Free to use.</li>
+    <li><strong>Large files</strong> — a 2-million-triangle, 95 MB STL parses in about 0.2 seconds and renders above 75 fps on an iPhone 12. Files too large for the device (over 200 MB or over 4 million triangles) get a clear message and a lightweight preview instead of a crash.</li>
+  </ul>
+
+  <h2>Formats</h2>
+  <table>
+    <tr><th>Kind</th><th>Formats</th></tr>
+    <tr><td>Models</td><td>STL (binary and ASCII), 3MF (including Bambu Studio, PrusaSlicer and OrcaSlicer projects with multiple parts), OBJ with materials (MTL), PLY (including point clouds), AMF, OFF, USDZ, DAE (COLLADA)</td></tr>
+    <tr><td>Sliced output</td><td>G-code from Cura, PrusaSlicer, OrcaSlicer and Bambu Studio; Prusa BGCode</td></tr>
+    <tr><td>Containers</td><td>ZIP archives that hold the formats above, including ZIP64 and Chinese file names</td></tr>
+    <tr><td>Export (Pro)</td><td>STL, 3MF, OBJ, PLY, GLB, USDZ</td></tr>
+  </table>
+  <p><strong>Not supported:</strong> STEP, IGES, BREP, glTF, FBX, DWG, DXF and resin slicer formats (CTB, CBBDLP, Photon, SL1). Loupe is a viewer and checker, not a slicer — it does not generate G-code.</p>
+
+  <h2>Free and Pro</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Free to download</h3>
+      <ul>
+        <li>Unlimited imports in every supported format, plus ZIP archives and large files</li>
+        <li>View and render modes, ground grid</li>
+        <li>Choose your printer and see whether a model fits the bed</li>
+        <li>G-code layer preview with time and layer count</li>
+        <li>Two-point measurement and Z-axis sectioning</li>
+        <li>View the part list and operate the first part (show or hide, isolate, colour, rename, single-part export)</li>
+        <li>Share the original file</li>
+        <li>Still images, report cards and PDF reports carrying the Loupe mark</li>
+        <li>Preview the 360° turntable</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Pro — one-time purchase</h3>
+      <ul>
+        <li>Clearance left, over-bed amount and rotation suggestions</li>
+        <li>Full mesh check and filament details, including from G-code</li>
+        <li>Colour and material options, custom backgrounds</li>
+        <li>Convert a model to STL, 3MF, OBJ, PLY, GLB or USDZ</li>
+        <li>AR placement, X/Y/Z and any-plane sectioning</li>
+        <li>Operations on every part in a multi-part model</li>
+        <li>Turn the Loupe mark off on stills and reports</li>
+        <li>Generate and share the 360° turntable MP4</li>
+      </ul>
+      <p style="font-size:.88rem;color:var(--muted);margin:.6rem 0 0">An optional monthly subscription is also available, priced as shown in the app.</p>
+    </div>
+  </div>
+
+  <h2>Privacy, files and ads</h2>
+  <p>Models and G-code are parsed and rendered on the device itself. Your files never leave the device: nothing is uploaded, no account is created, and the app works offline. The model viewer displays a banner advertisement at the bottom of the screen; Pro users do not see the banner. Limited analytics and crash reports (Firebase Analytics and Crashlytics) record enumerated app actions only — for example that a 3MF file was opened — and never file names, paths or model contents. See the <a href="/loupe/privacy/">privacy policy</a> for details.</p>
+
+  <h2>Questions</h2>
+
+  <details>
+    <summary>What is Loupe?</summary>
+    <p>Loupe is a 3D print file viewer and checker for iPhone and iPad. It opens STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE, G-code, Prusa BGCode and ZIP archives on the device, and shows whether a model fits a printer's bed, how much filament it needs and whether the mesh has errors.</p>
+  </details>
+
+  <details>
+    <summary>Is Loupe free?</summary>
+    <p>Loupe is free to download. The free tier covers unlimited imports in every supported format, ZIP archives, large files, view and render modes, choosing your printer and seeing whether a model fits, the G-code layer preview with time and layer count, two-point measurement and sharing the original file. Pro is a single one-time purchase, with an optional monthly subscription also available. Pro adds clearance and over-bed figures, rotation suggestions, the full mesh check, filament details, colour and material options, conversion to six formats, AR placement, X/Y/Z and any-plane sectioning, all part operations, watermark-free stills and reports, and the 360° turntable MP4.</p>
+  </details>
+
+  <details>
+    <summary>Does Loupe show ads?</summary>
+    <p>The model viewer displays a banner advertisement at the bottom of the screen, and Pro users do not see the banner. There are no splash or interstitial ads.</p>
+  </details>
+
+  <details>
+    <summary>Are my 3D files uploaded anywhere?</summary>
+    <p>No. Models and G-code are parsed and rendered on the device itself, so nothing is uploaded, no account is created and the app works offline. Limited analytics and crash reports record enumerated app actions only, for example that a 3MF file was opened, and never file names, paths or model contents.</p>
+  </details>
+
+  <details>
+    <summary>Does Loupe slice models or create G-code?</summary>
+    <p>No. Loupe is a viewer and checker, not a slicer, and does not generate G-code. It also cannot open STEP, IGES, BREP, glTF, FBX, DWG or DXF files, nor resin slicer formats such as CTB, CBBDLP, Photon or SL1.</p>
+  </details>
+
+  <details>
+    <summary>Which formats can Loupe export?</summary>
+    <p>Conversion is part of Pro, which writes STL, 3MF, OBJ, PLY, GLB and USDZ. Every user can pick the target format and edit the file name, and tapping export prompts the Pro purchase.</p>
+  </details>
+
+  <h2>Guides and support</h2>
+  <p>Step-by-step guides for opening and checking 3D print files on iPhone and iPad live in the <a href="/loupe/guides/">Loupe guides index</a>. For help with a file, a purchase or the app itself, see <a href="/loupe/support/">Loupe support</a>; the <a href="/loupe/privacy/">privacy policy</a> explains what the app does and does not collect.</p>
+
+  <p class="cta"><a class="btn" href="https://apps.apple.com/app/loupe-3d-print-model-viewer/id6841769102" rel="noopener">Download on the App Store</a></p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="/">All apps</a> · <a href="/loupe/guides/">Guides</a> · <a href="/loupe/support/">Support</a> · <a href="/loupe/privacy/">Privacy</a> · <a href="mailto:w4n9we1@gmail.com">Contact</a></p>
+    <p>© Lababacy</p>
+  </div>
+</footer>
+
+</body>
+</html>

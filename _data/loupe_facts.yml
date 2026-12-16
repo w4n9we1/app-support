@@ -1,0 +1,124 @@
+# =============================================================================
+# loupe_facts.yml — SINGLE SOURCE OF TRUTH for Loupe: 3D Print Model Viewer.
+#
+# Every public page (/loupe/ landing, /loupe/guides/* articles) must take its
+# claims from this card so AI engines never see conflicting statements across
+# pages. Sources: app-truth.md (product facts), product/pro-entitlements.md
+# (free / Pro split), docs/website_seo_geo_plan_loupe_20261215.md §5-§7.
+#
+# Hard rules:
+#   - iOS / iPadOS only. There is no Android app and no desktop app.
+#   - Never write a dollar amount. Price wording is "one-time purchase" with
+#     "an optional monthly subscription is also available".
+#   - Never describe the app as "no ads" / "ad-free": the model viewer shows
+#     a banner advertisement (Pro users do not see it).
+#   - Loupe is a viewer and checker, not a slicer: never promise G-code
+#     generation or slicing.
+#   - Unsupported formats must be listed honestly (STEP, IGES, BREP, glTF,
+#     FBX, DWG, DXF, resin slicer formats).
+#   - Performance numbers: measured values only (iPhone 12, Release build).
+#   - Privacy wording: files never leave the device, no account, no uploads.
+#     Never "zero data collected" (Firebase Analytics / Crashlytics exist).
+# =============================================================================
+
+app_name: "Loupe: 3D Print Model Viewer"
+short_name: "Loupe"
+developer: "Lababacy"
+
+platforms:
+  ios: "iOS 17.0+ / iPadOS 17.0+"
+  android: ""   # intentionally empty — no Android app
+
+stores:
+  app_store: "https://apps.apple.com/app/loupe-3d-print-model-viewer/id6841769102"
+  google_play: ""
+
+# Supported formats. Keep this wording consistent across every page.
+formats:
+  models:
+    - { id: stl,  label: "STL",  desc: "Binary and ASCII" }
+    - { id: 3mf,  label: "3MF",  desc: "Bambu Studio, PrusaSlicer and OrcaSlicer projects, including multi-part" }
+    - { id: obj,  label: "OBJ",  desc: "With materials (MTL)" }
+    - { id: ply,  label: "PLY",  desc: "Meshes and point clouds" }
+    - { id: amf,  label: "AMF",  desc: "Additive Manufacturing File" }
+    - { id: off,  label: "OFF",  desc: "Object File Format" }
+    - { id: usdz, label: "USDZ", desc: "Zipped Universal Scene Description" }
+    - { id: dae,  label: "DAE",  desc: "COLLADA" }
+  sliced:
+    - { id: gcode,  label: "G-code",       desc: "Cura, PrusaSlicer, OrcaSlicer and Bambu Studio" }
+    - { id: bgcode, label: "Prusa BGCode", desc: "Prusa binary G-code" }
+  containers:
+    - { id: zip, label: "ZIP", desc: "Archives that contain the formats above, including ZIP64 and Chinese file names" }
+  # Model conversion (Pro, six formats).
+  export:
+    - STL
+    - 3MF
+    - OBJ
+    - PLY
+    - GLB
+    - USDZ
+  unsupported:
+    - STEP
+    - IGES
+    - BREP
+    - glTF
+    - FBX
+    - DWG
+    - DXF
+    - resin slicer formats (CTB, CBBDLP, Photon, SL1)
+
+# Core claims — qualitative, version-proof wording.
+claims:
+  privacy: >-
+    Models and G-code are parsed and rendered on the device itself. Files never
+    leave the device: no upload, no account, no cloud processing, and the app
+    works offline. Limited analytics and crash reports (Firebase Analytics and
+    Crashlytics) record enumerated app actions only — never file names, paths
+    or model contents.
+  advertising: >-
+    The model viewer displays a banner advertisement at the bottom of the
+    screen; Pro users do not see the banner. There are no splash or
+    interstitial ads. Never write "no ads" or "ad-free".
+  free_tier: >-
+    Free to download: unlimited imports in every supported format, ZIP
+    archives, large files, view and render modes (including the ground grid),
+    choosing your printer and seeing whether a model fits, the G-code layer
+    preview with time and layer count, two-point measurement, Z-axis
+    sectioning (position, flip and reset), viewing the part list and operating
+    the first part (show or hide, isolate, colour, rename, single-part export),
+    and sharing the original file. Free still images, report cards and PDF
+    reports carry the Loupe mark; the 360-degree turntable can be previewed,
+    and sharing it prompts Pro.
+  pro: >-
+    Pro — a single one-time purchase (an optional monthly subscription is also
+    available) — adds clearance and over-bed figures, rotation suggestions, the
+    full mesh check, filament details (including from G-code), colour and
+    material options and custom backgrounds (including light and dark
+    backgrounds), conversion to six formats (STL, 3MF, OBJ, PLY, GLB, USDZ), AR
+    placement, X/Y/Z and any-plane sectioning, operations on every part,
+    watermark-free stills and reports, and the 360-degree turntable MP4.
+  price: >-
+    Free to download. Pro is a single one-time purchase; an optional monthly
+    subscription is also available. Priced as shown in the app — never write a
+    dollar amount.
+  bed_fit: >-
+    Pick your printer once from a built-in library of more than 40 machines
+    (Bambu Lab, Prusa, Creality, Elegoo, Anycubic, Voron and others). The free
+    tier shows whether a model fits the bed; Pro adds the clearance left, the
+    over-bed amount and rotation suggestions.
+  performance: >-
+    Measured on an iPhone 12 (Release build): a 2-million-triangle, 95 MB STL
+    parses in about 0.2 seconds and renders above 75 fps; a 50 MB, 1000-layer
+    G-code parses in 181 ms. Files too large for the device (over 200 MB or
+    over 4 million triangles) get a clear message and a lightweight preview
+    instead of a crash.
+  slicer_boundary: >-
+    Loupe is a viewer and checker, not a slicer: it does not generate G-code
+    and never promises slicing.
+
+links:
+  product: "https://lababacy.com/loupe/"
+  guides: "https://lababacy.com/loupe/guides/"
+  support: "https://lababacy.com/loupe/support/"
+  privacy_policy: "https://lababacy.com/loupe/privacy/"
+  support_email: "w4n9we1@gmail.com"

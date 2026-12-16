@@ -12,6 +12,9 @@ collections:
   winmail_guides:
     output: true
     permalink: /winmail/guides/:name/
+  loupe_guides:
+    output: true
+    permalink: /loupe/guides/:name/
 defaults:
   - scope:
       path: ""
@@ -27,3 +30,8 @@ defaults:
       type: "winmail_guides"
     values:
       layout: "winmail"
+  - scope:
+      path: ""
+      type: "loupe_guides"
+    values:
+      layout: false
