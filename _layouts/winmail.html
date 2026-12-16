@@ -56,13 +56,14 @@
     .copyright{color:var(--muted);font-size:.85rem;margin:0}
     @media (max-width:37.5rem){details p{padding-right:.2rem}}
   </style>
+  {% include cwa.html %}
 </head>
 <body>
 
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="/winmail/"><img src="/winmail/assets/icon-180.png" width="28" height="28" alt="">Winmail Reader</a>
-    <a class="btn" href="https://apps.apple.com/app/winmail-reader-dat-msg-eml/id6823454038" rel="noopener">Get the app</a>
+    <a class="btn" href="/go/appstore/winmail-guides/" rel="noopener">Get the app</a>
   </div>
 </header>
 
@@ -72,7 +73,7 @@
     <h1>{{ page.title }}</h1>
     {{ content }}
     <div class="cta-row">
-      <a class="btn btn-lg" href="https://apps.apple.com/app/winmail-reader-dat-msg-eml/id6823454038" rel="noopener">Download on the App Store</a>
+      <a class="btn btn-lg" href="/go/appstore/winmail-guides/" rel="noopener">Download on the App Store</a>
     </div>
     <p style="color:var(--muted);font-size:.88rem;margin-top:1.1rem">Free to look inside — Pro is a one-time purchase (optional monthly subscription available). iPhone and iPad, iOS 17.0+.</p>
   </div>
@@ -90,6 +91,7 @@
       <li><a href="mailto:w4n9we1@gmail.com">Contact</a></li>
     </ul>
     <p class="copyright">© 2026 Lababacy</p>
+    <p class="copyright" style="opacity:.8">This website uses cookieless, anonymous visitor statistics (Cloudflare Web Analytics).</p>
   </div>
 </footer>
 
