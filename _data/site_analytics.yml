@@ -10,4 +10,4 @@
 # The beacon is injected into every page <head> through _includes/cwa.html,
 # including the /go/<store>/<placement>/ redirect pages (one place to edit).
 # =============================================================================
-cwa_token: "REPLACE_WITH_CWA_TOKEN"
+cwa_token: "213d2cd7f9144fa4988585fe06ba0c88"
