@@ -1,0 +1,13 @@
+# =============================================================================
+# site_analytics.yml — website analytics configuration (lababacy.com)
+#
+# Cloudflare Web Analytics (CWA) is the site's cookieless, anonymous visitor
+# statistics tool (owner decision 2026-12-15, item 340 option 1).
+#
+# TOKEN: replace REPLACE_WITH_CWA_TOKEN with the token from the Cloudflare
+# dashboard: Analytics & Logs -> Web Analytics -> lababacy.com -> the
+# "token" value in the JavaScript snippet (a 32-char hex string).
+# The beacon is injected into every page <head> through _includes/cwa.html,
+# including the /go/<store>/<placement>/ redirect pages (one place to edit).
+# =============================================================================
+cwa_token: "213d2cd7f9144fa4988585fe06ba0c88"

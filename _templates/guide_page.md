@@ -91,7 +91,7 @@ date: "{{DATE_PUBLISHED}}"
 
 Free to start — Pro is a one-time purchase.
 
-[Download on the App Store](https://apps.apple.com/app/database-viewer-sqlite-dbf/id6811615295) · [Get it on Google Play](https://play.google.com/store/apps/details?id=com.lababacy.accessviewer&referrer=utm_source%3Dwebsite%26utm_medium%3Dseo)
+[Download on the App Store](/go/appstore/databaseviewer-guides/) · [Get it on Google Play](/go/play/databaseviewer-guides/)
 
 <!-- JSON-LD: BlogPosting + FAQPage + BreadcrumbList.
      Keep the three scripts separate. dateModified = last substantive update. -->

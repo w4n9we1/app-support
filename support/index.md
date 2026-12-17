@@ -49,6 +49,9 @@ A: Go to the app's **Settings** page and look for a "Restore Purchases" button. 
 **Q: Do you collect my personal data?**
 A: Privacy comes first. Most apps operate fully on-device. For details, review each app's Privacy Policy — linked from its [product page](/).
 
+**Q: Does the website use cookies or analytics?**
+A: No cookies. This website uses cookieless, anonymous visitor statistics (Cloudflare Web Analytics) to see which pages people read and how often visitors go from a page to the App Store or Google Play.
+
 ## Bug Reports & Feature Requests
 
 - **Found a bug?** Email with the subject line "Bug Report: [App Name]".

@@ -1,0 +1,32 @@
+---
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Redirecting to the store…</title>
+  <!-- item 340 /go/ redirect: store=appstore app=nonag page_type=homepage placement=nonag-homepage -->
+  {% include cwa.html %}
+  <script>
+    (function () {
+      var target = "https://apps.apple.com/us/app/id6776643459?pt=128347556&ct=nonag-homepage&mt=8";
+      var done = false;
+      function go() {
+        if (done) return;
+        done = true;
+        window.location.replace(target);
+      }
+      // Let the deferred CWA beacon load and send its pageview before navigating.
+      window.addEventListener("load", function () { setTimeout(go, 200); });
+      setTimeout(go, 1500);
+    })();
+  </script>
+</head>
+<body>
+  <p>Redirecting to <a href="https://apps.apple.com/us/app/id6776643459" rel="noopener">the store</a>…</p>
+</body>
+</html>
