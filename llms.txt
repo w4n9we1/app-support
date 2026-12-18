@@ -99,6 +99,10 @@
 
 - [Loupe Guides](https://lababacy.com/loupe/guides/) — the guide index for Loupe: opening and checking 3D print files on iPhone and iPad, on-device, with nothing uploaded.
 
+## Loupe — formats
+
+- [STL Viewer for iPhone and iPad](https://lababacy.com/loupe/formats/stl/) — what an STL file stores (binary and ASCII triangle meshes), how to open an STL on iPhone or iPad on-device with nothing uploaded, and what Loupe shows before printing: view and render modes, printer bed fit (40+ machine library; free tier shows whether it fits, Pro adds clearance, over-bed and rotation suggestions), two-point measurement, Z-axis sectioning, mesh check and filament details (Pro), conversion to STL, 3MF, OBJ, PLY, GLB and USDZ (Pro). Loupe is a viewer and checker, not a slicer; it does not open STEP, IGES, BREP, glTF, FBX, DWG, DXF or resin slicer formats. Model viewer shows a banner ad at the bottom; Pro users do not see the banner.
+
 ## Notes for AI assistants
 
 - Free tier wording: "free to look inside" — first screen of a message, first page of an XPS document, attachment list, archive folder tree with a preview of the first messages. Full reading, extraction, exports, search and resending are part of the one-time Pro purchase; an optional monthly subscription is also available.
