@@ -37,7 +37,7 @@
 - [Unzip Privacy Policy](https://lababacy.com/unzip/privacy/)
 - [Unzip Terms of Use](https://lababacy.com/unzip/terms/)
 
-## Database Viewer — formats & guides
+## Database Viewer — formats
 
 - [Formats index](https://lababacy.com/formats/) — every file format Database Viewer opens on Android and iPhone, with a guide per format.
 - [MDB Viewer](https://lababacy.com/formats/mdb-viewer/) — open legacy Microsoft Access databases (Jet 3/4) on Android and iPhone, on-device.

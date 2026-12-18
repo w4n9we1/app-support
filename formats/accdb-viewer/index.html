@@ -150,6 +150,16 @@ layout: null
     .related a{color:var(--accent);text-decoration:none;font-weight:550}
     .related a:hover{color:var(--accent-hover)}
     .note{color:var(--muted);font-size:.88rem}
+    .table-wrap{overflow-x:auto;margin:1.3rem 0 0;border:1px solid var(--hairline);border-radius:12px;background:var(--panel)}
+    .fmt-table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.5;min-width:38rem}
+    .fmt-table caption{caption-side:top;text-align:left;padding:.85rem 1rem;color:var(--muted);font-size:.82rem;border-bottom:1px solid var(--hairline)}
+    .fmt-table th,.fmt-table td{padding:.7rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--hairline)}
+    .fmt-table thead th{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;font-weight:700}
+    .fmt-table tbody th{font-weight:700;white-space:nowrap}
+    .fmt-table tbody tr:last-child th,.fmt-table tbody tr:last-child td{border-bottom:0}
+    .fmt-table tbody tr:nth-child(even){background:var(--panel-2)}
+    .rule{margin:.9rem 0 0;color:var(--muted);font-size:.92rem}
+    .rule strong{color:var(--ink)}
     .fineprint{color:var(--muted);font-size:.88rem;margin:1.1rem 0 0}
     .site-footer{border-top:1px solid var(--hairline);margin-top:4.5rem;padding:2.2rem 0 2.6rem}
     .foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0 0 .9rem;padding:0;list-style:none}
@@ -207,6 +217,23 @@ layout: null
   <h2>ACCDB vs MDB: which one do you have?</h2>
   <p>The two extensions mark two generations of the same product. You will usually be handed an ACCDB when the database was designed in Access 2007 or later, or re-saved by a newer copy of Access. An MDB, on the other hand, points to Access 97 through Access 2003, or to line-of-business software that settled on the Jet format years ago and never migrated — which is why archives and long-running systems still produce MDB files today.</p>
   <p>Reading either one needs no conversion step. Database Viewer handles both generations on the same on-device engine, so an old MDB archive and a current ACCDB can be opened one after the other on the same phone. Working mostly with the older extension? The companion <a href="/formats/mdb-viewer/">MDB viewer guide</a> covers Jet 3 and Jet 4 files in detail.</p>
+
+  <p>How ACCDB compares with the other formats Database Viewer opens on a phone:</p>
+  <div class="table-wrap">
+    <table class="fmt-table">
+      <caption>ACCDB compared with MDB, SQLite and CSV in Database Viewer on Android and iPhone</caption>
+      <thead>
+        <tr><th scope="col">Format</th><th scope="col">What it is</th><th scope="col">Open on phone</th><th scope="col">Convert or export</th><th scope="col">Best for</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">ACCDB (.accdb)</th><td>Microsoft Access 2007+</td><td>Yes — free preview</td><td>CSV, XLSX, SQLite (Pro)</td><td>Current Access databases</td></tr>
+        <tr><th scope="row">MDB (.mdb)</th><td>Microsoft Access (Jet 3 &amp; Jet 4)</td><td>Yes — free preview</td><td>CSV, XLSX, SQLite (Pro)</td><td>Legacy Access archives</td></tr>
+        <tr><th scope="row">SQLite (.sqlite)</th><td>SQLite database files</td><td>Yes — full browse free</td><td>Export (Pro)</td><td>App data and local storage</td></tr>
+        <tr><th scope="row">CSV (.csv)</th><td>Comma-separated text data</td><td>Yes — full browse free</td><td>Export (Pro)</td><td>Plain-text data exchange</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="rule"><strong>Rule of thumb:</strong> a .accdb file means Access 2007 or later — open it on your phone directly; converting it to MDB is not required to read it.</p>
 
   <h2>How to open an ACCDB file on your phone</h2>
   <p>One app covers the entire flow — nothing to install on a computer and nothing to copy across:</p>
