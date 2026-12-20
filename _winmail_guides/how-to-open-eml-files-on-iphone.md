@@ -1,6 +1,6 @@
 ---
 layout: winmail
-title: "How to open EML files on iPhone or iPad — without a mail app"
+title: "Open EML files on iPhone without a mail app"
 description: "Open an EML or EMLX message on iPhone without a mail account or Outlook: save it, decode it on-device, read the sender, subject and first screen for free."
 canonical: "https://lababacy.com/winmail/guides/how-to-open-eml-files-on-iphone/"
 image: "/assets_og/og-winmail.png"
@@ -123,7 +123,7 @@ Three causes cover most cases, and the check-up separates them:
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "How to open EML files on iPhone or iPad — without a mail app",
+  "headline": "Open EML files on iPhone without a mail app",
   "description": "Open an EML or EMLX message on iPhone without a mail account or Outlook: save it, decode it on-device, read the sender, subject and first screen for free.",
   "datePublished": "2026-12-10",
   "dateModified": "2026-12-10",
@@ -174,7 +174,7 @@ Three causes cover most cases, and the check-up separates them:
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
     { "@type": "ListItem", "position": 2, "name": "Winmail Reader", "item": "https://lababacy.com/winmail/" },
     { "@type": "ListItem", "position": 3, "name": "Guides", "item": "https://lababacy.com/winmail/guides/" },
-    { "@type": "ListItem", "position": 4, "name": "How to open EML files on iPhone or iPad — without a mail app", "item": "https://lababacy.com/winmail/guides/how-to-open-eml-files-on-iphone/" }
+    { "@type": "ListItem", "position": 4, "name": "Open EML files on iPhone without a mail app", "item": "https://lababacy.com/winmail/guides/how-to-open-eml-files-on-iphone/" }
   ]
 }
 </script>

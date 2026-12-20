@@ -1,7 +1,7 @@
 ---
 layout: winmail
-title: "Why does Outlook send a winmail.dat file? (and how to stop it)"
-description: "Why Microsoft Outlook attaches a winmail.dat (TNEF) file instead of your documents, what Rich Text Format has to do with it, who can switch it off, and how to open the file on iPhone."
+title: "Why does Outlook send a winmail.dat file?"
+description: "Why Microsoft Outlook attaches a winmail.dat (TNEF) file instead of your documents, what Rich Text Format has to do with it, and how to open it on iPhone."
 canonical: "https://lababacy.com/winmail/guides/why-outlook-sends-winmail-dat/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-04"
@@ -102,7 +102,7 @@ Decoding happens on the device: no account, no uploads, and the original file is
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Why does Outlook send a winmail.dat file? (and how to stop it)",
+  "headline": "Why does Outlook send a winmail.dat file?",
   "description": "Why Microsoft Outlook attaches a winmail.dat (TNEF) file instead of your documents, what Rich Text Format has to do with it, who can switch it off, and how to open the file on iPhone.",
   "datePublished": "2026-12-04",
   "dateModified": "2026-12-04",

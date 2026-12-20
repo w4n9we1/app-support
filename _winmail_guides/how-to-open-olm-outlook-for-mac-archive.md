@@ -1,6 +1,6 @@
 ---
 layout: winmail
-title: "How to open an OLM file on iPhone (Outlook for Mac)"
+title: "Open OLM files on iPhone (Outlook for Mac)"
 description: "An OLM file is the mailbox archive Outlook for Mac exports: a ZIP of XML messages, not a binary database. Open it on iPhone or iPad without Outlook, read-only."
 canonical: "https://lababacy.com/winmail/guides/how-to-open-olm-outlook-for-mac-archive/"
 image: "/assets_og/og-winmail.png"
@@ -120,7 +120,7 @@ Size is rarely the obstacle: the archive is indexed and messages are read on dem
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "How to open an OLM file on iPhone (Outlook for Mac)",
+  "headline": "Open OLM files on iPhone (Outlook for Mac)",
   "description": "An OLM file is the mailbox archive Outlook for Mac exports: a ZIP of XML messages, not a binary database. Open it on iPhone or iPad without Outlook, read-only.",
   "datePublished": "2026-12-13",
   "dateModified": "2026-12-13",
@@ -208,7 +208,7 @@ Size is rarely the obstacle: the archive is indexed and messages are read on dem
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
     { "@type": "ListItem", "position": 2, "name": "Winmail Reader", "item": "https://lababacy.com/winmail/" },
     { "@type": "ListItem", "position": 3, "name": "Guides", "item": "https://lababacy.com/winmail/guides/" },
-    { "@type": "ListItem", "position": 4, "name": "How to open an OLM file on iPhone (Outlook for Mac)", "item": "https://lababacy.com/winmail/guides/how-to-open-olm-outlook-for-mac-archive/" }
+    { "@type": "ListItem", "position": 4, "name": "Open OLM files on iPhone (Outlook for Mac)", "item": "https://lababacy.com/winmail/guides/how-to-open-olm-outlook-for-mac-archive/" }
   ]
 }
 </script>

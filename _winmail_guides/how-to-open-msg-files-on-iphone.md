@@ -1,7 +1,7 @@
 ---
 layout: winmail
-title: "How to open MSG files on iPhone or iPad — without Outlook"
-description: "Open an Outlook MSG or OFT file on iPhone or iPad without Microsoft Outlook: save it, decode it on-device, read the sender, subject and first screen for free. Full reading, extraction and export are Pro."
+title: "Open MSG files on iPhone without Outlook"
+description: "Open an Outlook MSG or OFT file on iPhone without Outlook: save it, decode it on-device, read the first screen free. Full reading, extraction and export are Pro."
 canonical: "https://lababacy.com/winmail/guides/how-to-open-msg-files-on-iphone/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-09"
@@ -122,7 +122,7 @@ Three causes cover most cases, and the check-up separates them:
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "How to open MSG files on iPhone or iPad — without Outlook",
+  "headline": "Open MSG files on iPhone without Outlook",
   "description": "Open an Outlook MSG or OFT file on iPhone or iPad without Microsoft Outlook: save it, decode it on-device, read the sender, subject and first screen for free. Full reading, extraction and export are Pro.",
   "datePublished": "2026-12-09",
   "dateModified": "2026-12-09",
@@ -173,7 +173,7 @@ Three causes cover most cases, and the check-up separates them:
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
     { "@type": "ListItem", "position": 2, "name": "Winmail Reader", "item": "https://lababacy.com/winmail/" },
     { "@type": "ListItem", "position": 3, "name": "Guides", "item": "https://lababacy.com/winmail/guides/" },
-    { "@type": "ListItem", "position": 4, "name": "How to open MSG files on iPhone or iPad — without Outlook", "item": "https://lababacy.com/winmail/guides/how-to-open-msg-files-on-iphone/" }
+    { "@type": "ListItem", "position": 4, "name": "Open MSG files on iPhone without Outlook", "item": "https://lababacy.com/winmail/guides/how-to-open-msg-files-on-iphone/" }
   ]
 }
 </script>

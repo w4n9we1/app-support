@@ -1,6 +1,6 @@
 ---
 layout: winmail
-title: "How to open a PST or OST file on iPhone without Outlook"
+title: "Open PST & OST files on iPhone, no Outlook"
 description: "A PST is Outlook's database on Windows and an OST is its offline mailbox cache. Open either one on iPhone or iPad without Outlook, Exchange or an account."
 canonical: "https://lababacy.com/winmail/guides/how-to-open-pst-and-ost-on-iphone-without-outlook/"
 image: "/assets_og/og-winmail.png"
@@ -118,7 +118,7 @@ Size is rarely the obstacle: archives of several gigabytes are handled, because 
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "How to open a PST or OST file on iPhone without Outlook",
+  "headline": "Open PST & OST files on iPhone, no Outlook",
   "description": "A PST is Outlook's database on Windows and an OST is its offline mailbox cache. Open either one on iPhone or iPad without Outlook, Exchange or an account.",
   "datePublished": "2026-12-12",
   "dateModified": "2026-12-12",
@@ -200,7 +200,7 @@ Size is rarely the obstacle: archives of several gigabytes are handled, because 
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
     { "@type": "ListItem", "position": 2, "name": "Winmail Reader", "item": "https://lababacy.com/winmail/" },
     { "@type": "ListItem", "position": 3, "name": "Guides", "item": "https://lababacy.com/winmail/guides/" },
-    { "@type": "ListItem", "position": 4, "name": "How to open a PST or OST file on iPhone without Outlook", "item": "https://lababacy.com/winmail/guides/how-to-open-pst-and-ost-on-iphone-without-outlook/" }
+    { "@type": "ListItem", "position": 4, "name": "Open PST & OST files on iPhone, no Outlook", "item": "https://lababacy.com/winmail/guides/how-to-open-pst-and-ost-on-iphone-without-outlook/" }
   ]
 }
 </script>

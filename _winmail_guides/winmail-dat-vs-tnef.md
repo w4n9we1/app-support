@@ -1,7 +1,7 @@
 ---
 layout: winmail
 title: "winmail.dat vs TNEF: what's the difference?"
-description: "winmail.dat and TNEF are the same Outlook container under two names. How the format, the file name and the MS-TNEF content type relate — and how to open either on iPhone."
+description: "winmail.dat and TNEF are the same Outlook container under two names: how the format, the file name and the MS-TNEF content type relate, and how to open them."
 canonical: "https://lababacy.com/winmail/guides/winmail-dat-vs-tnef/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-08"

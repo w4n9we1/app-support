@@ -1,7 +1,7 @@
 ---
 layout: winmail
-title: "How to extract attachments from a winmail.dat file on iPhone"
-description: "Get the files out of an Outlook winmail.dat (TNEF) container on iPhone or iPad: the attachment list is free to see, previewing and extracting the originals is part of the one-time Pro purchase. On-device, nothing uploaded."
+title: "Extract attachments from winmail.dat on iPhone"
+description: "Get files out of a winmail.dat (TNEF) container on iPhone or iPad: the attachment list is free to see; preview and extract originals with the one-time Pro purchase."
 canonical: "https://lababacy.com/winmail/guides/how-to-extract-attachments-from-winmail-dat/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-07"
@@ -97,7 +97,7 @@ Winmail Reader reports what it finds; it does not repair damaged files. If an at
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "How to extract attachments from a winmail.dat file on iPhone",
+  "headline": "Extract attachments from winmail.dat on iPhone",
   "description": "Get the files out of an Outlook winmail.dat (TNEF) container on iPhone or iPad: the attachment list is free to see, previewing and extracting the originals is part of the one-time Pro purchase. On-device, nothing uploaded.",
   "datePublished": "2026-12-07",
   "dateModified": "2026-12-07",
@@ -148,7 +148,7 @@ Winmail Reader reports what it finds; it does not repair damaged files. If an at
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
     { "@type": "ListItem", "position": 2, "name": "Winmail Reader", "item": "https://lababacy.com/winmail/" },
     { "@type": "ListItem", "position": 3, "name": "Guides", "item": "https://lababacy.com/winmail/guides/" },
-    { "@type": "ListItem", "position": 4, "name": "How to extract attachments from a winmail.dat file on iPhone", "item": "https://lababacy.com/winmail/guides/how-to-extract-attachments-from-winmail-dat/" }
+    { "@type": "ListItem", "position": 4, "name": "Extract attachments from winmail.dat on iPhone", "item": "https://lababacy.com/winmail/guides/how-to-extract-attachments-from-winmail-dat/" }
   ]
 }
 </script>

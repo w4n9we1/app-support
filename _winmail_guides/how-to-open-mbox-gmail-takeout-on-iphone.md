@@ -1,6 +1,6 @@
 ---
 layout: winmail
-title: "How to open a Gmail Takeout MBOX file on iPhone"
+title: "Open a Gmail Takeout MBOX file on iPhone"
 description: "Google Takeout gives you .mbox files instead of email. Unzip the archive in Files, open each .mbox in Winmail Reader on iPhone or iPad and browse it on-device."
 canonical: "https://lababacy.com/winmail/guides/how-to-open-mbox-gmail-takeout-on-iphone/"
 image: "/assets_og/og-winmail.png"
@@ -115,7 +115,7 @@ Three causes cover most cases, and the check-up separates them:
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "How to open a Gmail Takeout MBOX file on iPhone",
+  "headline": "Open a Gmail Takeout MBOX file on iPhone",
   "description": "Google Takeout gives you .mbox files instead of email. Unzip the archive in Files, open each .mbox in Winmail Reader on iPhone or iPad and browse it on-device.",
   "datePublished": "2026-12-11",
   "dateModified": "2026-12-11",
@@ -197,7 +197,7 @@ Three causes cover most cases, and the check-up separates them:
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
     { "@type": "ListItem", "position": 2, "name": "Winmail Reader", "item": "https://lababacy.com/winmail/" },
     { "@type": "ListItem", "position": 3, "name": "Guides", "item": "https://lababacy.com/winmail/guides/" },
-    { "@type": "ListItem", "position": 4, "name": "How to open a Gmail Takeout MBOX file on iPhone", "item": "https://lababacy.com/winmail/guides/how-to-open-mbox-gmail-takeout-on-iphone/" }
+    { "@type": "ListItem", "position": 4, "name": "Open a Gmail Takeout MBOX file on iPhone", "item": "https://lababacy.com/winmail/guides/how-to-open-mbox-gmail-takeout-on-iphone/" }
   ]
 }
 </script>

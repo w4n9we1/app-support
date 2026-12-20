@@ -1,7 +1,7 @@
 ---
 layout: winmail
-title: "How to open a winmail.dat file on iPhone or iPad"
-description: "Step-by-step: save a winmail.dat attachment from Mail, open it in Winmail Reader, and read the Outlook TNEF message and its attachments on iPhone or iPad without Outlook."
+title: "How to open a winmail.dat file on iPhone"
+description: "Step-by-step: save a winmail.dat attachment from Mail, open it in Winmail Reader, and read the Outlook TNEF message and attachments on iPhone or iPad."
 canonical: "https://lababacy.com/winmail/guides/how-to-open-winmail-dat-on-iphone/"
 image: "/assets_og/og-winmail.png"
 date: "2026-12-03"
@@ -92,7 +92,7 @@ A file that fails the check-up is usually truncated or was never a complete mess
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "How to open a winmail.dat file on iPhone or iPad",
+  "headline": "How to open a winmail.dat file on iPhone",
   "description": "Step-by-step: save a winmail.dat attachment from Mail, open it in Winmail Reader, and read the Outlook TNEF message and its attachments on iPhone or iPad without Outlook.",
   "datePublished": "2026-12-03",
   "dateModified": "2026-12-03",
@@ -107,7 +107,7 @@ A file that fails the check-up is usually truncated or was never a complete mess
 {
   "@context": "https://schema.org",
   "@type": "HowTo",
-  "name": "How to open a winmail.dat file on iPhone or iPad",
+  "name": "How to open a winmail.dat file on iPhone",
   "description": "Save a winmail.dat attachment from Mail and open it in Winmail Reader, where the Outlook TNEF container is decoded on the device.",
   "totalTime": "PT2M",
   "tool": [ { "@type": "HowToTool", "name": "Winmail Reader on iPhone or iPad (iOS 17.0+ / iPadOS 17.0+)" } ],
@@ -143,7 +143,7 @@ A file that fails the check-up is usually truncated or was never a complete mess
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
     { "@type": "ListItem", "position": 2, "name": "Winmail Reader", "item": "https://lababacy.com/winmail/" },
     { "@type": "ListItem", "position": 3, "name": "Guides", "item": "https://lababacy.com/winmail/guides/" },
-    { "@type": "ListItem", "position": 4, "name": "How to open a winmail.dat file on iPhone or iPad", "item": "https://lababacy.com/winmail/guides/how-to-open-winmail-dat-on-iphone/" }
+    { "@type": "ListItem", "position": 4, "name": "How to open a winmail.dat file on iPhone", "item": "https://lababacy.com/winmail/guides/how-to-open-winmail-dat-on-iphone/" }
   ]
 }
 </script>
