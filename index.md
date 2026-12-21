@@ -27,6 +27,12 @@ Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE, G-code and Prusa BGCode on iPhone 
 
 [Download on the App Store](/go/appstore/loupe-homepage/) · [Guides](./loupe/guides/) · [Support](./loupe/support/) · [Privacy](./loupe/privacy/)
 
+### [RingLight: Selfie Light](./ringlight/)
+
+Turn an iPhone screen into a soft, adjustable fill light for selfies — color temperature presets, a custom color picker, countdown and burst shots, mirror mode and a full-screen lamp. Photos stay on the device, with no ads and no account.
+
+[Download on the App Store](/go/appstore/ringlight-landing/) · [Guides](./ringlight/guides/) · [Support](./ringlight/support/)
+
 ### [Database Viewer: SQLite & DBF](./databaseviewer/)
 
 Open MDB / ACCDB, SQLite, XLSX, ODS, DBF and CSV files on your Android phone or iPhone. A native C engine keeps large files fast, every file gets a health check before you open it, and nothing is ever uploaded.

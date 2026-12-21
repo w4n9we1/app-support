@@ -15,6 +15,12 @@ collections:
   loupe_guides:
     output: true
     permalink: /loupe/guides/:name/
+  ringlight_guides:
+    output: true
+    permalink: /ringlight/guides/:name/
+  ringlight_lighting:
+    output: true
+    permalink: /ringlight/lighting/:name/
 defaults:
   - scope:
       path: ""
@@ -33,5 +39,15 @@ defaults:
   - scope:
       path: ""
       type: "loupe_guides"
+    values:
+      layout: false
+  - scope:
+      path: ""
+      type: "ringlight_guides"
+    values:
+      layout: false
+  - scope:
+      path: ""
+      type: "ringlight_lighting"
     values:
       layout: false

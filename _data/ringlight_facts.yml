@@ -1,0 +1,105 @@
+# =============================================================================
+# ringlight_facts.yml — SINGLE SOURCE OF TRUTH for RingLight: Selfie Light.
+#
+# Every public page (/ringlight/ product page, /ringlight/lighting/* and
+# /ringlight/guides/* articles) must take its claims from this card so AI
+# engines never see conflicting statements across pages. Sources: app-truth.md
+# (product facts), docs/website_seo_geo_plan_ringlight_20261220.md §6,
+# App Store listing 1.0 (id 6814347570).
+#
+# Hard rules:
+#   - iPhone only, iOS 17.0+. There is no iPad, Mac, Windows or Android app
+#     (Android is not on any store). Never write Android / iPad / Mac / Windows
+#     client copy.
+#   - Only shipped features are listed below. Never describe video recording,
+#     Live Photo, beauty filters, stickers, motion trigger, subject tracking or
+#     blink detection — none of them are available.
+#   - Never write a dollar amount. Price wording is "one-time purchase" with
+#     "an optional monthly subscription is also available", priced as shown in
+#     the app.
+#   - Effects / performance numbers: none unless measured. No brightness
+#     percentages and no "X times brighter" figures.
+#   - RingLight contains no ads and no watermark. Privacy wording: no account,
+#     photos stay on the device and are only written to the photo library when
+#     the user chooses to save them. Never "zero data collected" (Firebase
+#     Crashlytics and Google Analytics for Firebase exist).
+# =============================================================================
+
+app_name: "RingLight: Selfie Light"
+short_name: "RingLight"
+developer: "Lababacy"
+
+platforms:
+  ios: "iOS 17.0+"   # iPhone only
+  android: ""        # intentionally empty — no Android app
+  ipad: ""           # intentionally empty — iPhone only, no iPad app
+  desktop: ""        # intentionally empty — no Mac or Windows app
+
+stores:
+  app_store: "https://apps.apple.com/app/id6814347570"
+  google_play: ""
+
+# Shipped capabilities (1.0). Keep this wording consistent across every page.
+features:
+  - "Front-camera selfies with the whole screen acting as a colored fill light, and a small preview window for framing"
+  - "Full-screen lamp mode"
+  - "Mirror mode: a true-reflecting makeup mirror with its own fill light; tap to freeze and inspect without saving"
+  - "Countdown (off, 3, 5 or 10 seconds) and burst shots (1, 3, 5 or 10 shots, with 1, 2, 3 or 5 second intervals) — Pro"
+  - "Photos land in an in-app tray first: pick the keepers and only those are saved to the photo library"
+  - "Color temperature and makeup-effect presets, a custom color picker and a dynamic palette"
+  - "Light effects — steady, breathing, strobe and rhythm — and side light in four directions — Pro"
+  - "Mirror toggle that applies to both the preview and the saved photo"
+  - "Brightness and exposure slider controls"
+  - "Aspect ratios 3:4, 9:16 and 1:1"
+  - "Restores the original screen brightness automatically when you leave the app"
+
+# Core claims — qualitative, version-proof wording.
+claims:
+  what_it_is: >-
+    RingLight turns an iPhone screen into a soft, adjustable fill light for
+    selfies: the screen lights the face from the front while a small preview
+    window frames the shot. The same app includes a makeup mirror mode and a
+    full-screen lamp.
+  privacy: >-
+    Photos stay on the device. Captured photos wait in the in-app tray and are
+    only written to the photo library when the user chooses to save them.
+    There is no account and no sign-up. The app uses Firebase Crashlytics for
+    crash reports and Google Analytics for Firebase for limited usage events
+    (app opens and feature counters); photos and photo contents are never
+    included in analytics events.
+  advertising: >-
+    RingLight contains no ads and no watermarks, and there is no account to
+    create. No advertising identifiers are used.
+  free_tier: >-
+    Free to download: the three core modes (Selfie, Mirror and Lamp), the first
+    three color temperature presets, single shots with the countdown off,
+    picking keepers in the tray, saving and basic adjustments.
+  pro: >-
+    Pro — a single one-time purchase (an optional monthly subscription is also
+    available) — adds burst shots and the full 3, 5 and 10 second countdown
+    options, four makeup-effect presets, the dynamic palette, the color picker,
+    the light effects (breathing, strobe and rhythm), side light in four
+    directions and HDR. A new install can try every feature for 10 minutes
+    before deciding.
+  price: >-
+    Free to download. Pro is a single one-time purchase; an optional monthly
+    subscription is also available. Priced as shown in the app — never write a
+    dollar amount.
+  device_boundary: >-
+    iPhone only, iOS 17.0+. There is no Android, iPad, Mac or Windows app.
+  not_included: >-
+    RingLight takes still photos. It does not record video, does not shoot Live
+    Photos, and has no beauty filters, stickers, motion trigger, subject
+    tracking or blink detection.
+  brightness: >-
+    The app raises screen brightness so the fill light is effective, and
+    restores the original brightness automatically when you leave the app.
+
+links:
+  product: "https://lababacy.com/ringlight/"
+  lighting: "https://lababacy.com/ringlight/lighting/"
+  guides: "https://lababacy.com/ringlight/guides/"
+  support: "https://lababacy.com/ringlight/support/"
+  privacy_policy: "https://lababacy.com/ringlight/privacy/"
+  terms: "https://lababacy.com/ringlight/terms/"
+  support_email: "w4n9we1@gmail.com"

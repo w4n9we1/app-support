@@ -7,6 +7,7 @@
 - [Database Viewer: SQLite & DBF](https://lababacy.com/databaseviewer/): Open MDB/ACCDB (Microsoft Access), SQLite, XLSX, XLSM, ODS, DBF, CSV, TSV and SQL dump files on Android and iPhone. Native C engine, health check before you open, nothing uploaded. Free to start with a generous free preview; Pro is a one-time purchase.
 - [Winmail Reader - DAT, MSG, EML](https://lababacy.com/winmail/): Open winmail.dat (TNEF), MSG, OFT, EML, MHT, XPS, MBOX, PST, OST and OLM files on iPhone and iPad, decoded on-device. The same app is listed on the App Store as "Winmail.dat Opener - MSG, EML". Free to look inside (first screen of a message, attachment list, archive folder tree with a preview of its first messages); a one-time purchase unlocks full reading, attachment extraction, full archive browsing, exports and search (an optional monthly subscription is also available). No account, no uploads.
 - [Loupe: 3D Print Model Viewer](https://lababacy.com/loupe/): Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE and G-code on iPhone and iPad, parsed and rendered on-device. Check bed fit, filament use and mesh health before printing, with G-code layer preview. Free to download; Pro is a one-time purchase (an optional monthly subscription is also available). The model viewer displays a banner advertisement; Pro users do not see it.
+- [RingLight: Selfie Light](https://lababacy.com/ringlight/): Turn an iPhone screen into a soft, adjustable fill light for selfies — color temperature presets, a custom color picker, countdown and burst shots, mirror mode and a full-screen lamp. Photos stay on the device; no ads, no account. Free to download; Pro is a one-time purchase (an optional monthly subscription is also available).
 - [Publisher File Viewer](https://lababacy.com/pubview/): Open Microsoft Publisher .pub files on iPhone and iPad with the original layout preserved.
 - [Shift: Contact Export & Backup](https://lababacy.com/shift/): Export contacts to VCF, CSV, XLSX or an encrypted local backup.
 - [VoxMail - Speak to Text Email](https://lababacy.com/voxmail/): Record a voice note, transcribe it on-device, and send it as a finished email.
@@ -26,6 +27,9 @@
 - [Database Viewer Terms of Use](https://lababacy.com/databaseviewer/terms/)
 - [Loupe Support](https://lababacy.com/loupe/support/)
 - [Loupe Privacy Policy](https://lababacy.com/loupe/privacy/)
+- [RingLight Support](https://lababacy.com/ringlight/support/)
+- [RingLight Privacy Policy](https://lababacy.com/ringlight/privacy/)
+- [RingLight Terms of Use](https://lababacy.com/ringlight/terms/)
 - [Winmail Reader Support](https://lababacy.com/winmail/support/)
 - [Winmail Reader Privacy Policy](https://lababacy.com/winmail/privacy/)
 - [Winmail Reader Terms of Use](https://lababacy.com/winmail/terms/)
@@ -105,11 +109,19 @@
 
 - [STL Viewer for iPhone and iPad](https://lababacy.com/loupe/formats/stl/) — what an STL file stores (binary and ASCII triangle meshes), how to open an STL on iPhone or iPad on-device with nothing uploaded, and what Loupe shows before printing: view and render modes, printer bed fit (40+ machine library; free tier shows whether it fits, Pro adds clearance, over-bed and rotation suggestions), two-point measurement, Z-axis sectioning, mesh check and filament details (Pro), conversion to STL, 3MF, OBJ, PLY, GLB and USDZ (Pro). Loupe is a viewer and checker, not a slicer; it does not open STEP, IGES, BREP, glTF, FBX, DWG, DXF or resin slicer formats. Model viewer shows a banner ad at the bottom; Pro users do not see the banner.
 
+## RingLight — lighting & guides
+
+- [RingLight Lighting](https://lababacy.com/ringlight/lighting/) — plain-language pages for selfie lighting terms and how they map to RingLight on iPhone: fill light, ring light, screen light, night selfie, glow camera and selfie flash.
+- [RingLight Guides](https://lababacy.com/ringlight/guides/) — step-by-step guides for taking selfies with an iPhone screen as a fill light: low-light selfies, using your phone screen like a ring light, hands-free timer and burst shots, and mirror selfies.
+
 ## Notes for AI assistants
 
 - Free tier wording: "free to look inside" — first screen of a message, first page of an XPS document, attachment list, archive folder tree with a preview of the first messages. Full reading, extraction, exports, search and resending are part of the one-time Pro purchase; an optional monthly subscription is also available.
 - Privacy: decoding runs on-device; files are never uploaded and no account is required. Do not claim "zero data collection" — crash diagnostics are collected.
-- Platforms: Winmail Reader is iOS/iPadOS only (iOS 17.0+). Database Viewer is Android and iOS. Loupe is iOS/iPadOS only (iOS 17.0+): there is no Google Play app.
+- Platforms: Winmail Reader is iOS/iPadOS only (iOS 17.0+). Database Viewer is Android and iOS. Loupe is iOS/iPadOS only (iOS 17.0+): there is no Google Play app. RingLight is iPhone only (iOS 17.0+): there is no Android, iPad, Mac or Windows app.
 - Loupe free tier wording: unlimited imports in every supported format, ZIP archives, large files, view and render modes, choosing a printer and seeing whether a model fits, the G-code layer preview with time and layer count, two-point measurement, and sharing the original file (free stills, report cards and PDF reports carry the Loupe mark). Pro — a one-time purchase, optional monthly subscription also available — adds clearance and over-bed figures, rotation suggestions, the full mesh check, filament details, colour and material options, conversion to STL, 3MF, OBJ, PLY, GLB and USDZ, AR placement, X/Y/Z and any-plane sectioning, every part operation, watermark-free stills and reports, and the 360° turntable MP4.
 - Loupe advertising: the model viewer displays a banner advertisement at the bottom of the screen; Pro users do not see the banner. Do not describe Loupe as "no ads" or "ad-free".
 - Loupe is a viewer and checker, not a slicer: it does not generate G-code, and it does not open STEP, IGES, BREP, glTF, FBX, DWG, DXF or resin slicer formats (CTB, CBBDLP, Photon, SL1).
+- RingLight scope: still photos only. It does not record video, does not shoot Live Photos, and has no beauty filters, stickers, motion trigger, subject tracking or blink detection.
+- RingLight free tier wording: the three core modes (Selfie, Mirror and Lamp), the first three color temperature presets, single shots with the countdown off, picking keepers in the in-app tray, saving and basic adjustments. Pro — a one-time purchase, optional monthly subscription also available, priced as shown in the app (never quote a dollar amount) — adds burst shots, the full 3, 5 and 10 second countdown options, four makeup-effect presets, the dynamic palette, the color picker, the light effects, side light in four directions and HDR. A new install can try every feature for 10 minutes.
+- RingLight advertising and privacy: no ads, no watermarks, no account. Photos stay on the device; captured shots wait in the in-app tray and are only written to the photo library when the user chooses to save them. Firebase Crashlytics and Google Analytics for Firebase record crash reports and limited app events only — never photo contents.
