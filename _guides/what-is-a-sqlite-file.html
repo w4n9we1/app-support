@@ -1,0 +1,274 @@
+---
+layout: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Is a .sqlite File? SQLite Databases Explained</title>
+  <meta name="description" content="A .sqlite file is a whole SQLite database in one file: tables, indexes and their links, with no server behind it. What is inside, and how to open it on a phone.">
+  <link rel="canonical" href="https://lababacy.com/guides/what-is-a-sqlite-file/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#101010">
+  <meta name="google-site-verification" content="fIchiwUalnR7z8xlggamAsWspJIeeoIpsgYFJZDrxEg" />
+  <meta name="msvalidate.01" content="B5AB48CD24E7247AD3CA30E5170B5F8A" />
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://lababacy.com/guides/what-is-a-sqlite-file/">
+  <meta property="og:title" content="What Is a .sqlite File? SQLite Databases Explained">
+  <meta property="og:description" content="A .sqlite file is a whole SQLite database in one file: tables, indexes and their links, with no server behind it. What is inside, and how to open it on a phone.">
+  <meta property="og:image" content="https://lababacy.com/assets_og/og-databaseviewer.png">
+  <meta property="og:site_name" content="Lababacy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="What Is a .sqlite File? SQLite Databases Explained">
+  <meta name="twitter:description" content="A .sqlite file is a whole SQLite database in one file: tables, indexes and their links, with no server behind it. What is inside, and how to open it on a phone.">
+  <meta name="twitter:image" content="https://lababacy.com/assets_og/og-databaseviewer.png">
+  <link rel="icon" type="image/png" href="/databaseviewer/assets/icon-512.png">
+  <link rel="apple-touch-icon" href="/databaseviewer/assets/icon-512.png">
+
+  <!-- JSON-LD 1/4: BlogPosting (this guide article). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "What Is a .sqlite File? SQLite Databases Explained",
+    "description": "A .sqlite file is a whole SQLite database in one file: tables, indexes and their links, with no server behind it. What is inside, and how to open it on a phone.",
+    "image": "https://lababacy.com/assets_og/og-databaseviewer.png",
+    "author": { "@type": "Organization", "name": "Lababacy" },
+    "publisher": { "@type": "Organization", "name": "Lababacy" },
+    "datePublished": "2026-12-21",
+    "dateModified": "2026-12-21",
+    "mainEntityOfPage": "https://lababacy.com/guides/what-is-a-sqlite-file/",
+    "url": "https://lababacy.com/guides/what-is-a-sqlite-file/"
+  }
+  </script>
+  <!-- JSON-LD 2/4: SoftwareApplication (entity binding page <-> app), same block as every other page.
+       offers carries "one-time purchase" wording only — never a dollar figure. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Database Viewer: SQLite & DBF",
+    "operatingSystem": "Android, iOS",
+    "applicationCategory": "Utilities",
+    "author": { "@type": "Organization", "name": "Lababacy" },
+    "url": "https://lababacy.com/databaseviewer/",
+    "sameAs": [
+      "https://apps.apple.com/app/database-viewer-sqlite-dbf/id6811615295",
+      "https://play.google.com/store/apps/details?id=com.lababacy.accessviewer"
+    ],
+    "description": "Open MDB, ACCDB, SQLite, XLSX, DBF, CSV and more on your phone — natively, on-device, with no account and no uploads. Free to start, one-time Pro unlock.",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "description": "Free to start with a generous free preview. Pro is a single one-time purchase."
+    }
+  }
+  </script>
+  <!-- JSON-LD 3/4: FAQPage — mainEntity mirrors the visible FAQ below exactly (6 items). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What is a .sqlite file?", "acceptedAnswer": { "@type": "Answer", "text": "A .sqlite file is a SQLite database — tables, indexes, views and the relationships between them — stored in one self-contained file. There is no server and nothing to install: the SQLite engine is part of the app that reads the file, and the same file opens on Android, iPhone, Windows, macOS or Linux without conversion." } },
+      { "@type": "Question", "name": "Is a .sqlite file the same as .sqlite3 or .db?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — .sqlite, .sqlite3 and .db are interchangeable names for the same format, because SQLite never fixed an official extension. The reverse is not true: .db has also been used by other database families, so a file's name proves nothing on its own. Database Viewer reads the contents and reports the format the file actually is before it opens." } },
+      { "@type": "Question", "name": "Can Excel or Google Sheets open a .sqlite file?", "acceptedAnswer": { "@type": "Answer", "text": "No. Spreadsheet apps read workbooks and tabular text, not SQLite's binary page layout, so a .sqlite file is not something they can display. The two ways across are to read the database in a SQLite viewer, or to export the table you need as CSV or XLSX — an export in Database Viewer's one-time Pro purchase — and open that in the spreadsheet." } },
+      { "@type": "Question", "name": "Do I have to upload a .sqlite file to open it?", "acceptedAnswer": { "@type": "Answer", "text": "No. Everything happens on the phone: the database file and the SQL you type are handled by the app itself, nothing is sent to a server, and no account is required. The original file opens read-only, so reading it cannot alter the data." } },
+      { "@type": "Question", "name": "How do I run SQL on a .sqlite file on my phone?", "acceptedAnswer": { "@type": "Answer", "text": "Install Database Viewer, open the file, and switch to the SQL editor: statements run against the open database on the device itself, and the free tier lets you try queries with a free preview of the results. Sorting and SQL editing stay free; the one-time Pro purchase lifts the preview cap to the complete result set and adds export and deeper analysis." } },
+      { "@type": "Question", "name": "What if a .sqlite file won't open or looks damaged?", "acceptedAnswer": { "@type": "Answer", "text": "The health check answers that first: it states which format the file really is, whether it is readable, which encoding the text uses and where the damaged regions sit, then suggests a next step. That is a diagnosis with advice rather than a promise of repair — the check reads the file and never modifies it." } }
+    ]
+  }
+  </script>
+  <!-- JSON-LD 4/4: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://lababacy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://lababacy.com/guides/" },
+      { "@type": "ListItem", "position": 3, "name": "What Is a .sqlite File?", "item": "https://lababacy.com/guides/what-is-a-sqlite-file/" }
+    ]
+  }
+  </script>
+
+  <style>
+    :root{--bg:#101010;--panel:#1b1b1d;--panel-2:#232326;--hairline:rgba(244,244,248,.10);--ink:#F2F1F4;--muted:#A6A3AE;--accent:#AA98FF;--accent-hover:#BCAEFF}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    ::selection{background:rgba(170,152,255,.32)}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+    .nav{padding:1rem 0;border-bottom:1px solid var(--hairline)}
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:700;letter-spacing:-.01em;color:var(--ink);font-size:1rem;white-space:nowrap}
+    .brand img{display:block;border-radius:7px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:bold;white-space:nowrap;transition:filter .15s,border-color .15s}
+    .btn-accent{background:var(--accent);color:#101010;padding:.7rem 1.3rem;font-size:.95rem}
+    .btn-accent:hover{background:var(--accent-hover)}
+    .btn-ghost{border:1px solid var(--hairline);color:var(--ink);padding:.7rem 1.3rem;font-size:.95rem}
+    .btn-ghost:hover{border-color:rgba(244,244,248,.32)}
+    .btn-sm{padding:.45rem .95rem;font-size:.88rem}
+    .crumbs{color:var(--muted);font-size:.85rem;margin:1.8rem 0 1rem}
+    .crumbs a{color:var(--muted);text-decoration:none}
+    .crumbs a:hover{color:var(--ink)}
+    .crumbs .here{color:var(--ink);font-weight:bold}
+    h1{font-weight:700;font-size:clamp(2rem,5vw,2.8rem);line-height:1.1;letter-spacing:-.025em;margin:0 0 1.1rem}
+    .answer{background:var(--panel);border-left:3px solid var(--accent);border-radius:8px;padding:1rem 1.2rem;font-size:1.05rem;font-weight:500;margin:0 0 1.5rem}
+    .cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin:0 0 1.5rem}
+    .strip{margin:2.6rem 0 0;background:var(--panel);border:1px solid var(--hairline);border-radius:12px;padding:1.2rem 1.3rem}
+    .strip-label{margin:0 0 .8rem;color:var(--muted);font-size:.88rem}
+    .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+    .chips li{background:var(--panel-2);border:1px solid var(--hairline);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;color:var(--muted)}
+    .chips li.on{border-color:var(--accent);color:var(--ink)}
+    h2{font-weight:700;font-size:clamp(1.45rem,3.4vw,1.9rem);line-height:1.18;letter-spacing:-.02em;margin:3.2rem 0 .9rem}
+    p{margin:.9rem 0}
+    p a{color:var(--accent);text-decoration:none;font-weight:550}
+    p a:hover{color:var(--accent-hover)}
+    code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em;background:var(--panel-2);border:1px solid var(--hairline);border-radius:5px;padding:.08em .35em}
+    .steps{margin:1.1rem 0 0;padding-left:1.35rem}
+    .steps li{margin:.85rem 0;padding-left:.35rem}
+    .steps li::marker{color:var(--accent);font-weight:700}
+    .faq{margin-top:1.3rem}
+    .faq details{border-top:1px solid var(--hairline)}
+    .faq details:last-of-type{border-bottom:1px solid var(--hairline)}
+    .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:1.2rem;padding:1.05rem .2rem;font-weight:bold;font-size:1rem}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--accent);flex:none;font-weight:500}
+    .faq details[open] summary::after{content:"–"}
+    .faq details p{margin:0;padding:0 2.4rem 1.2rem .2rem;color:var(--muted);max-width:44rem}
+    @media (max-width:37.5rem){.faq details p{padding-right:.2rem}}
+    .related{margin:1.1rem 0 0;padding:0;list-style:none}
+    .related li{margin:.5rem 0}
+    .related a{color:var(--accent);text-decoration:none;font-weight:550}
+    .related a:hover{color:var(--accent-hover)}
+    .note{color:var(--muted);font-size:.88rem}
+    .fineprint{color:var(--muted);font-size:.88rem;margin:1.1rem 0 0}
+    .site-footer{border-top:1px solid var(--hairline);margin-top:4.5rem;padding:2.2rem 0 2.6rem}
+    .foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0 0 .9rem;padding:0;list-style:none}
+    .foot-links a{color:var(--muted);text-decoration:none;font-size:.9rem}
+    .foot-links a:hover{color:var(--ink)}
+    .copyright{color:var(--muted);font-size:.85rem;margin:0}
+  </style>
+  {% include cwa.html %}
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/databaseviewer/">
+      <img src="/databaseviewer/assets/icon-512.png" width="28" height="28" alt="">
+      Database Viewer
+    </a>
+    <a class="btn btn-accent btn-sm" href="#get">Get the app</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/guides/">Guides</a> › <span class="here">What Is a .sqlite File?</span></nav>
+
+  <h1>What Is a .sqlite File?</h1>
+
+  <p class="answer">A .sqlite file is a complete SQLite database inside one file: its tables, indexes and the relationships between them, with no server behind it. SQLite's engine is built into the app that reads the file, so the same copy opens on Android, iPhone or a desktop — and one on your phone can be browsed there, on-device.</p>
+
+  <div class="cta-row">
+    <a class="btn btn-accent" href="/go/appstore/databaseviewer-guides/" rel="noopener">Download on the App Store</a>
+    <a class="btn btn-accent" href="/go/play/databaseviewer-guides/" rel="noopener">Get it on Google Play</a>
+  </div>
+
+  <div class="strip">
+    <p class="strip-label">Database Viewer reads SQLite along with these nine other formats, all on-device:</p>
+    <ul class="chips">
+      <li>MDB</li>
+      <li>ACCDB</li>
+      <li class="on">SQLite</li>
+      <li>CSV</li>
+      <li>TSV</li>
+      <li>XLSX</li>
+      <li>XLSM</li>
+      <li>ODS</li>
+      <li>DBF</li>
+      <li>SQL dump</li>
+    </ul>
+  </div>
+
+  <h2>What is a .sqlite file?</h2>
+  <p>A .sqlite file is a relational database in a single ordinary file. Its tables, columns, indexes, views and the links between tables all live inside it, and the file is self-contained: copy it to another device and it opens unchanged — the SQLite file format is the same across 32-bit and 64-bit machines and across big-endian and little-endian processors.</p>
+  <p>What sets SQLite apart from the database servers you may have met is that there is no server. The engine is a compact library linked into whatever application uses it, so the program reading the file is also the program executing the SQL. The SQLite project calls its engine the most widely deployed database in the world, and the claim is easy to believe once you notice it ships inside phone apps, browsers and operating systems.</p>
+
+  <h2>What sits inside a .sqlite file?</h2>
+  <p>Three things are worth knowing before you open one.</p>
+  <p>The <strong>file is a stack of pages</strong>. SQLite stores everything in fixed-size pages: each table and each index is a B-tree of pages, and the file opens with a header whose first bytes read <code>SQLite format 3</code>. That header is what a health check looks for when it identifies a file from its contents instead of its name.</p>
+  <p>The <strong>schema lives inside the database</strong>. Unlike a CSV — which carries no column names and no types, only text — a SQLite file keeps its own catalogue: a table named <code>sqlite_schema</code> (long called <code>sqlite_master</code>) lists every table, index, view and trigger together with the SQL that created it. Opening the file is enough to see the columns, their declared types and how the tables relate to one another.</p>
+  <p><strong>Values carry their own storage class</strong>. SQLite uses five — NULL, INTEGER, REAL, TEXT and BLOB — and a column's declared type guides rather than polices, so a text value can sit in an INTEGER column. The result is an easy-going database: a file written by one program reads cleanly in another, and a table that needs no migration keeps working.</p>
+  <p class="note">While a program is writing to a SQLite database it may keep a journal beside it: a file ending in <code>-journal</code> in the default rollback mode, or <code>-wal</code> and <code>-shm</code> when the database uses write-ahead logging. Those companions are part of the database's working state — the main .sqlite file is the database itself.</p>
+
+  <h2>Why a .sqlite file may be called .sqlite3 or .db</h2>
+  <p>SQLite never fixed an official extension. Software that embeds the engine tends to save its databases as <em>.sqlite</em>, <em>.sqlite3</em> or — often — <em>.db</em>, and the names are interchangeable: a .sqlite3 and a .db written by SQLite differ in nothing but letters. The freedom is convenient for developers and confusing for everyone else, because .db is a generic label other database families have used too.</p>
+  <p>That is why a name settles nothing on its own. Database Viewer does not trust the extension: the health check reads the file's contents, reports what the file actually is, and only then decides how to read it. The <a href="/formats/sqlite-viewer/">SQLite viewer page</a> covers the format from the app's side; this page covers the file itself.</p>
+
+  <h2>What a .sqlite file is not</h2>
+  <p>It is not a spreadsheet. Excel, Google Sheets and Numbers read workbooks and tabular text, not SQLite's binary page layout, so a .sqlite file is nothing they can display. To work with SQLite data in a spreadsheet you either read the database in a SQLite viewer or export the table you need as CSV or XLSX — an export in Database Viewer's one-time Pro purchase — and open that file instead.</p>
+  <p>Nor is it a SQL dump. A dump is a plain-text script of SQL statements that rebuilds a database when it is run; the dump format in SQLite dialect is one of the formats Database Viewer opens, as text rather than as a live database. And an Access database — MDB or ACCDB — is another single-file database from a different engine, covered by the <a href="/guides/what-is-an-mdb-file/">MDB explainer</a>; if you want an Access database as SQLite, the <a href="/guides/convert-mdb-to-sqlite/">MDB to SQLite conversion guide</a> shows the on-device route.</p>
+
+  <h2>How to open a .sqlite file on Android or iPhone</h2>
+  <p>Four steps in one app, and the file never leaves the phone:</p>
+  <ol class="steps">
+    <li><strong>Install Database Viewer</strong> from Google Play (Android 8.0 and up) or the App Store (iOS 17.0 or later). Installing it costs nothing, and so does opening SQLite databases. Beyond SQLite it reads MDB and ACCDB (Microsoft Access), XLSX and XLSM, ODS, DBF, CSV, TSV and SQL dump.</li>
+    <li><strong>Open the file</strong> with the Open file button and point the picker at your .sqlite, .sqlite3 or .db. On Android the system chooser reaches Downloads, Google Drive and connected storage; on iPhone the picker is the Files app, where local folders, iCloud Drive and linked services sit side by side.</li>
+    <li><strong>Read the health report</strong> before any rows appear. It confirms what the file really is from its contents, says whether it is readable, names the encoding the text uses, and points out any damaged region — advice only, because the check reads the file and never changes it.</li>
+    <li><strong>Browse and query</strong> the database on the phone: open tables, inspect the schema with column types, follow the relationship diagram built from the file's foreign keys, and type statements in the SQL editor. Reading stays free — opening, the health report, full table browsing in SQLite, sorting and SQL editing all come with the free tier, including a free preview of query results. Pro, a single one-time purchase, lifts the preview cap and adds export, editing, file diff and deep analysis.</li>
+  </ol>
+  <p>For the platform-specific details — where a .db turns up on each phone and how the picker reaches it — the <a href="/guides/open-sqlite-database-android/">Android walkthrough</a> and the <a href="/formats/sqlite-viewer/">SQLite viewer page</a> go deeper.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is a .sqlite file?</summary><p>A .sqlite file is a SQLite database — tables, indexes, views and the relationships between them — stored in one self-contained file. There is no server and nothing to install: the SQLite engine is part of the app that reads the file, and the same file opens on Android, iPhone, Windows, macOS or Linux without conversion.</p></details>
+    <details><summary>Is a .sqlite file the same as .sqlite3 or .db?</summary><p>Yes — .sqlite, .sqlite3 and .db are interchangeable names for the same format, because SQLite never fixed an official extension. The reverse is not true: .db has also been used by other database families, so a file's name proves nothing on its own. Database Viewer reads the contents and reports the format the file actually is before it opens.</p></details>
+    <details><summary>Can Excel or Google Sheets open a .sqlite file?</summary><p>No. Spreadsheet apps read workbooks and tabular text, not SQLite's binary page layout, so a .sqlite file is not something they can display. The two ways across are to read the database in a SQLite viewer, or to export the table you need as CSV or XLSX — an export in Database Viewer's one-time Pro purchase — and open that in the spreadsheet.</p></details>
+    <details><summary>Do I have to upload a .sqlite file to open it?</summary><p>No. Everything happens on the phone: the database file and the SQL you type are handled by the app itself, nothing is sent to a server, and no account is required. The original file opens read-only, so reading it cannot alter the data.</p></details>
+    <details><summary>How do I run SQL on a .sqlite file on my phone?</summary><p>Install Database Viewer, open the file, and switch to the SQL editor: statements run against the open database on the device itself, and the free tier lets you try queries with a free preview of the results. Sorting and SQL editing stay free; the one-time Pro purchase lifts the preview cap to the complete result set and adds export and deeper analysis.</p></details>
+    <details><summary>What if a .sqlite file won't open or looks damaged?</summary><p>The health check answers that first: it states which format the file really is, whether it is readable, which encoding the text uses and where the damaged regions sit, then suggests a next step. That is a diagnosis with advice rather than a promise of repair — the check reads the file and never modifies it.</p></details>
+  </div>
+
+  <h2>Related pages</h2>
+  <ul class="related">
+    <li><a href="/formats/sqlite-viewer/">SQLite viewer — opening .sqlite, .sqlite3 and .db on Android and iPhone</a></li>
+    <li><a href="/guides/open-sqlite-database-android/">Opening a SQLite database on Android — the step-by-step phone walkthrough</a></li>
+    <li><a href="/guides/convert-mdb-to-sqlite/">Convert MDB to SQLite — an Access database into one .sqlite file, on-device</a></li>
+    <li><a href="/guides/what-is-an-mdb-file/">What is an MDB file? — the Microsoft Access format explained</a></li>
+    <li><a href="/guides/mdb-file-wont-open/">A database file won't open? — causes and the on-device health check</a></li>
+    <li><a href="/guides/">All guides — working with database files on your phone</a></li>
+    <li><a href="/databaseviewer/">Database Viewer — open SQLite, MDB, ACCDB, DBF and more on your phone</a></li>
+  </ul>
+
+  <h2 id="get">Get Database Viewer</h2>
+  <div class="cta-row">
+    <a class="btn btn-accent" href="/go/appstore/databaseviewer-guides/" rel="noopener">Download on the App Store</a>
+    <a class="btn btn-ghost" href="/go/play/databaseviewer-guides/" rel="noopener">Get it on Google Play</a>
+  </div>
+  <p class="fineprint">Free to start with a generous free preview — Pro is a one-time purchase.</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <ul class="foot-links">
+      <li><a href="/">All apps</a></li>
+      <li><a href="/databaseviewer/">Database Viewer</a></li>
+      <li><a href="/databaseviewer/privacy/">Privacy Policy</a></li>
+      <li><a href="/databaseviewer/support/">Support</a></li>
+      <li><a href="mailto:w4n9we1@gmail.com">Contact</a></li>
+    </ul>
+    <p class="copyright">© 2026 Lababacy</p>
+    <p class="site-analytics" style="font-size:.85rem;opacity:.75;margin:.6rem 0 0">This website uses cookieless, anonymous visitor statistics (Cloudflare Web Analytics).</p>
+
+  </div>
+</footer>
+
+</body>
+</html>
