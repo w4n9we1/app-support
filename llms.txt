@@ -105,6 +105,7 @@
 ## Loupe — guides
 
 - [Loupe Guides](https://lababacy.com/loupe/guides/) — the guide index for Loupe: opening and checking 3D print files on iPhone and iPad, on-device, with nothing uploaded.
+- [What Is a 3MF File?](https://lababacy.com/loupe/guides/what-is-a-3mf-file/) — the 3D printing format explained: a 3MF file is a ZIP-based Open Packaging Conventions container holding the mesh as XML, parts, units (default millimetre), colour and material data, and in a slicer project the printer and process settings — what STL leaves out. Covers 3MF vs STL, how to open a 3MF on iPhone or iPad with Loupe (iOS 17.0+, including Bambu Studio, PrusaSlicer and OrcaSlicer projects with multiple parts, on-device, nothing uploaded), the free tier (unlimited imports, view and render modes, printer bed fit, part list and first-part operations, two-point measurement, Z-axis sectioning, share the original file; free stills and reports carry the Loupe mark) and Pro (clearance and over-bed figures, rotation suggestions, full mesh check, filament details, colour and material options, conversion to STL, 3MF, OBJ, PLY, GLB, USDZ, AR placement, X/Y/Z and any-plane sectioning, operations on every part, watermark-free stills and reports, 360° turntable MP4; one-time purchase, optional monthly subscription). Loupe is a viewer and checker, not a slicer; it does not open STEP, IGES, BREP, glTF, FBX, DWG, DXF or resin slicer formats. Model viewer shows a banner ad at the bottom; Pro users do not see the banner.
 
 ## Loupe — formats
 
