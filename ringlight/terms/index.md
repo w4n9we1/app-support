@@ -1,16 +1,16 @@
 # RingLight Terms of Use
 
-**Last Updated:** September 30, 2026
+**Last Updated:** December 22, 2026
 
-These Terms of Use govern your use of RingLight: Selfie Light ("RingLight"), an iOS and Android app published by W4N9WE1. Purchases on iOS are also subject to Apple's standard Licensed Application End User License Agreement. By downloading or using RingLight, you agree to these terms to the extent permitted by applicable law.
+These Terms of Use govern your use of RingLight: Selfie Light ("RingLight"), an iPhone app published by W4N9WE1. Purchases are subject to Apple's standard Licensed Application End User License Agreement. By downloading or using RingLight, you agree to these terms to the extent permitted by applicable law.
 
 ## 1. Using RingLight
 
 RingLight turns your device's screen into a fill light and provides a camera with timer, burst, framing, mirror mode, and full-screen lamp features. Photos you take are processed on your device. You are responsible for:
 
-- using the camera and light features lawfully and respecting the privacy and rights of people you photograph or record;
+- using the camera and light features lawfully and respecting the privacy and rights of people you photograph;
 - not using RingLight where camera use or bright screen lighting is prohibited or unsafe (for example while driving);
-- complying with the terms of the App Store or Google Play; and
+- complying with the terms of the App Store; and
 - keeping the photos you want by saving them to your photo library.
 
 Photos that have not been saved stay in the app's in-app selection tray, which is temporary storage: it is kept in memory and is cleared when the app is terminated. Save your keepers to the photo library to keep them.
@@ -28,9 +28,9 @@ Both plans provide the same Pro access. The lifetime purchase does not renew. If
 
 ## 3. Purchases, Restore, and Refunds
 
-Apple (App Store) and Google (Google Play) process payment and billing transactions. W4N9WE1 does not receive or store your payment card details. RevenueCat may help load products, verify purchase access, and restore the Pro entitlement as our service provider; it does not receive your photos.
+Apple (App Store) processes payment and billing transactions. W4N9WE1 does not receive or store your payment card details. RevenueCat may help load products, verify purchase access, and restore the Pro entitlement as our service provider; it does not receive your photos.
 
-You can restore a purchase using the restore entry in the app with the Apple ID or Google Account associated with an eligible purchase. Subscription cancellations and refund requests are handled through the App Store or Google Play under Apple's or Google's policies. A refund or revocation may remove access to the affected Pro purchase.
+You can restore a purchase using the restore entry in the app with the Apple ID associated with an eligible purchase. Subscription cancellations and refund requests are handled through the App Store under Apple's policies. A refund or revocation may remove access to the affected Pro purchase.
 
 Prices, including any free-trial terms, are displayed by the store before you confirm a purchase and may vary by country, currency, and storefront.
 
@@ -48,7 +48,7 @@ RingLight is provided on an "as is" and "as available" basis to the extent permi
 
 ## 7. App Stores
 
-These terms are between you and W4N9WE1. For iOS purchases, Apple's standard Licensed Application End User License Agreement also applies. Google is not responsible for RingLight's maintenance or support on Google Play.
+These terms are between you and W4N9WE1. Apple's standard Licensed Application End User License Agreement also applies. Apple is not responsible for RingLight's maintenance or support.
 
 ## 8. Privacy
 

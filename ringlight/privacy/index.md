@@ -1,12 +1,12 @@
 # Privacy Policy for RingLight
 
-Last updated: September 30, 2026
+Last updated: December 22, 2026
 
 RingLight ("we", "us", or "our") respects your privacy. This Privacy Policy explains what data the app handles, how it is used, and your choices.
 
 ## 1. Scope
 
-This policy applies to the RingLight mobile app (iOS and Android).
+This policy applies to the RingLight iPhone app (iOS 17.0 and later).
 
 ## 2. Data We Process
 
@@ -33,9 +33,9 @@ RingLight is designed to work on-device.
 
 ## 4. Purchases and Subscriptions
 
-RingLight Pro is provided through Apple In-App Purchases and Google Play Billing, with entitlement managed by RevenueCat. When you view a paywall, purchase, restore, or manage a purchase, Apple, Google Play, and RevenueCat may process purchase records, transaction information, subscription status, and a pseudonymous app user ID to provide entitlement and restore functionality. RevenueCat does not receive your photos.
+RingLight Pro is provided through Apple In-App Purchases, with entitlement managed by RevenueCat. When you view a paywall, purchase, restore, or manage a purchase, Apple and RevenueCat may process purchase records, transaction information, subscription status, and a pseudonymous app user ID to provide entitlement and restore functionality. RevenueCat does not receive your photos.
 
-Payments are processed entirely by Apple and Google; we do not receive or store your payment card details. See [RevenueCat's Privacy Policy](https://www.revenuecat.com/privacy/), [Apple's privacy information](https://www.apple.com/privacy/), and [Google Play's privacy information](https://policies.google.com/privacy) for the providers' handling of this information.
+Payments are processed entirely by Apple; we do not receive or store your payment card details. See [RevenueCat's Privacy Policy](https://www.revenuecat.com/privacy/) and [Apple's privacy information](https://www.apple.com/privacy/) for the providers' handling of this information.
 
 ## 5. Crash Reports and Usage Analytics
 
