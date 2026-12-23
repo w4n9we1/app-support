@@ -18,6 +18,8 @@
 - [WallDone: Visual To-Do List](https://lababacy.com/walldone/): A calm, visual to-do list of finished tasks on your wall.
 - [SoloSide: Custody Log](https://lababacy.com/soloside/): A one-sided custody log for iPhone — 30-second handoffs with six statuses, parenting-time counts, about sixty custody factors, and a sealed PDF export with a hash fingerprint. On-device, no account, no co-parent app required.
 - [Unzip: RAR, 7Z & ZIP File Opener](https://lababacy.com/unzip/): Open ZIP, ZIPX, RAR5, 7Z, TAR, GZIP, BZIP2, XZ, ISO, CAB, LHA/LZH, CBZ and CBR archives on iPhone and iPad, including encrypted and split archives — extracted, compressed and repaired on-device, no account, no uploads. Archives up to 500 MB open free; Pro adds split volumes, selective extraction, larger archives, media playback, AES-256 creation, filename-encoding repair, damaged-archive recovery, converters (images to PDF, HEIC to JPG, video to MP3, PDF merge/split) and no ads.
+- [Slim: HEIC to JPG & Video Compressor](https://lababacy.com/slim/): Convert HEIC photos to JPG and compress videos to a target size on iPhone — 16 MB (WhatsApp) or 10 MB (Mail/Discord) free, custom 4–30 MB target in Pro. On-device, originals never modified, no account, no ads.
+- [Offline Audiobook: Read Books Aloud](https://lababacy.com/audiobook/): Read EPUB, TXT and text-layer PDF books aloud on iPhone with on-device speech — free system voices (Standard) or an optional local AI voice pack (Studio AI, about 0.9 GB one-time download; Free includes Nina at 1×, Pro unlocks 8 voices and 0.5×–3× speed). No account, no uploads, no ads.
 
 ## Support & Legal
 
@@ -40,6 +42,10 @@
 - [Unzip Support](https://lababacy.com/unzip/support/)
 - [Unzip Privacy Policy](https://lababacy.com/unzip/privacy/)
 - [Unzip Terms of Use](https://lababacy.com/unzip/terms/)
+- [Slim Support](https://lababacy.com/slim/support/)
+- [Slim Privacy Policy](https://lababacy.com/slim/privacy/)
+- [Offline Audiobook Support](https://lababacy.com/audiobook/support/)
+- [Offline Audiobook Privacy Policy](https://lababacy.com/audiobook/privacy/)
 
 ## Database Viewer — formats
 
@@ -131,3 +137,5 @@
 - RingLight scope: still photos only. It does not record video, does not shoot Live Photos, and has no beauty filters, stickers, motion trigger, subject tracking or blink detection.
 - RingLight free tier wording: the three core modes (Selfie, Mirror and Lamp), the first three color temperature presets, single shots with the countdown off, picking keepers in the in-app tray, saving and basic adjustments. Pro — a one-time purchase, optional monthly subscription also available, priced as shown in the app (never quote a dollar amount) — adds burst shots, the full 3, 5 and 10 second countdown options, four makeup-effect presets, the dynamic palette, the color picker, the light effects, side light in four directions and HDR. A new install can try every feature for 10 minutes.
 - RingLight advertising and privacy: no ads, no watermarks, no account. Photos stay on the device; captured shots wait in the in-app tray and are only written to the photo library when the user chooses to save them. Firebase Crashlytics and Google Analytics for Firebase record crash reports and limited app events only — never photo contents.
+- Slim scope: HEIC to JPG on iPhone (iOS 17.0+, interface in Simplified Chinese in version 1.0.0) and video compression to a target size. Free: HEIC to JPG at the Balanced tier for any number of photos, video compression to 16 MB or 10 MB, batch queue up to 3 items, size estimates, result comparison, the local ledger with rollback, EXIF switches. Pro (in-app purchase through the App Store, options and price shown in the app): High and Smallest HEIC tiers, custom 4–30 MB video target, unlimited batch with pause/resume, weekly share card. Conversion runs on-device, originals are never modified or deleted, no account, no ads; the app connects to RevenueCat and Apple only for the paywall, entitlement and Restore Purchases. The app does not collect photos, videos or EXIF/GPS metadata.
+- Offline Audiobook scope: iPhone app (iOS 18.2+, English interface in version 1.0.0, English and Chinese books). Imports EPUB, TXT (UTF-8/UTF-16/GBK/GB18030) and text-layer PDF; no OCR for scanned PDFs, no MOBI/AZW3. Two on-device engines: Standard (iOS system voices, free, zero download, fixed 1×) and Studio AI (Libra TTS 0.3B Core ML; optional voice pack about 0.9 GB downloaded once, verified by SHA-256, runs on-device; download is free, Free includes Nina at 1×, Pro unlocks 8 voices and 0.5×–3× speed). Unlimited shelf on both plans. No account, no ads, no analytics/crash SDK; books are never uploaded. Network is used only for the optional voice-pack download and RevenueCat/Apple paywall, purchase and Restore Purchases.

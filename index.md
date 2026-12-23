@@ -101,6 +101,22 @@ Open ZIP, ZIPX, RAR (including RAR5), 7Z, TAR, GZIP, BZIP2, XZ, ISO, CAB, LHA/LZ
 
 <!-- App Store URL goes live on release day -->
 
+### [Slim: HEIC to JPG & Video Compressor](./slim/)
+
+Convert HEIC photos to JPG and compress videos to a target size on iPhone — 16 MB for WhatsApp, 10 MB for Mail or Discord, or a custom 4–30 MB target with Pro. Every file is processed on-device and originals are never modified or deleted.
+
+[Support & FAQ](./slim/support/) · [Privacy Policy](./slim/privacy/)
+
+<!-- App Store URL goes live on release day -->
+
+### [Offline Audiobook: Read Books Aloud](./audiobook/)
+
+Turn EPUB, TXT and text-layer PDF books into on-device speech on iPhone — with built-in system voices or an optional local AI voice pack, no account and no uploads.
+
+[Support & FAQ](./audiobook/support/) · [Privacy Policy](./audiobook/privacy/)
+
+<!-- App Store URL goes live on release day -->
+
 ## Support & Contact
 
 Questions, feedback, or help for any app: see the [Support Center](./support/) or email [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com)
