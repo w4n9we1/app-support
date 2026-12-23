@@ -1,0 +1,264 @@
+---
+layout: false
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3MF Viewer for iPhone &amp; iPad — Open 3MF Files On-Device</title>
+  <meta name="description" content="Open 3MF files on iPhone and iPad — including multi-part Bambu Studio, PrusaSlicer and OrcaSlicer projects — view the parts and check printer bed fit on-device.">
+  <link rel="canonical" href="https://lababacy.com/loupe/formats/3mf/">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#101010">
+  <meta name="google-site-verification" content="fIchiwUalnR7z8xlggamAsWspJIeeoIpsgYFJZDrxEg" />
+  <meta name="msvalidate.01" content="B5AB48CD24E7247AD3CA30E5170B5F8A" />
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lababacy.com/loupe/formats/3mf/">
+  <meta property="og:title" content="3MF Viewer for iPhone &amp; iPad — Open 3MF Files On-Device">
+  <meta property="og:description" content="Open 3MF files on iPhone and iPad — including multi-part Bambu Studio, PrusaSlicer and OrcaSlicer projects — view the parts and check printer bed fit on-device.">
+  <meta property="og:site_name" content="Lababacy">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="3MF Viewer for iPhone &amp; iPad — Open 3MF Files On-Device">
+  <meta name="twitter:description" content="Open 3MF files on iPhone and iPad — including multi-part Bambu Studio, PrusaSlicer and OrcaSlicer projects — view the parts and check printer bed fit on-device.">
+
+  <!-- JSON-LD 1/4: SoftwareApplication (entity binding page <-> app). Kept identical to /loupe/ so every page describes the same entity. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Loupe: 3D Print Model Viewer",
+    "operatingSystem": "iOS 17.0+, iPadOS 17.0+",
+    "applicationCategory": "Utilities",
+    "author": { "@type": "Organization", "name": "Lababacy" },
+    "url": "https://lababacy.com/loupe/",
+    "sameAs": ["https://apps.apple.com/app/loupe-3d-print-model-viewer/id6841769102"],
+    "description": "Open STL, 3MF, OBJ, PLY, AMF, OFF, USDZ, DAE and G-code on iPhone and iPad, parsed and rendered on-device. Check bed fit, filament use and mesh health before printing.",
+    "offers": {
+      "@type": "Offer",
+      "availability": "https://schema.org/InStock",
+      "description": "Free to download. Pro is a single one-time purchase; an optional monthly subscription is also available."
+    }
+  }
+  </script>
+  <!-- JSON-LD 2/4: FAQPage — mainEntity mirrors the visible FAQ below exactly (6 items). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "What is a 3MF file?", "acceptedAnswer": { "@type": "Answer", "text": "A 3MF file is a 3D print project in one ZIP-based package: the mesh is stored as XML together with parts, units, colour and material data, and in a slicer project the printer and process settings. Because it stores its own units and keeps multiple parts separate, it carries more than a plain STL mesh." } },
+      { "@type": "Question", "name": "How do I open a 3MF file on iPhone or iPad?", "acceptedAnswer": { "@type": "Answer", "text": "Install Loupe from the App Store (iOS 17.0 or later), save the .3mf file to the device through the Files app, iCloud Drive, AirDrop or a share sheet, then open it in Loupe. The file is parsed and rendered on the device itself and nothing is uploaded; a 3MF that came inside a ZIP archive can be opened in Loupe without unpacking it first." } },
+      { "@type": "Question", "name": "Does Loupe open Bambu Studio, PrusaSlicer and OrcaSlicer 3MF projects?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Loupe opens 3MF files including Bambu Studio, PrusaSlicer and OrcaSlicer projects with multiple parts. The model and its part list come up on the device itself, with nothing uploaded." } },
+      { "@type": "Question", "name": "Can I hide, isolate or rename parts of a multi-part 3MF file?", "acceptedAnswer": { "@type": "Answer", "text": "Every user can open the part list and operate the first part — show or hide it, isolate it, colour it, rename it and export it on its own. Operating on every part in the list is part of Pro, as are colour and material options and custom backgrounds." } },
+      { "@type": "Question", "name": "Is Loupe free for 3MF files?", "acceptedAnswer": { "@type": "Answer", "text": "Loupe is free to download. Free covers unlimited 3MF imports including multi-part projects, ZIP archives and large files, view and render modes including the ground grid, choosing your printer and seeing whether the model fits the bed, the G-code layer preview, two-point measurement, Z-axis sectioning, the part list and operations on the first part, and sharing the original file; free stills, report cards and PDF reports carry the Loupe mark. Pro — a single one-time purchase, with an optional monthly subscription also available — adds clearance and over-bed figures, rotation suggestions, the full mesh check, filament details, colour and material options and custom backgrounds, conversion to six formats (STL, 3MF, OBJ, PLY, GLB, USDZ), AR placement, X/Y/Z and any-plane sectioning, operations on every part, watermark-free stills and reports, and the 360-degree turntable MP4." } },
+      { "@type": "Question", "name": "Can Loupe convert a 3MF file, slice it, or open STEP files?", "acceptedAnswer": { "@type": "Answer", "text": "Loupe is a viewer and checker, not a slicer: it does not slice a model and does not generate G-code. Conversion is part of Pro, which writes STL, 3MF, OBJ, PLY, GLB and USDZ; every user can pick the target format and edit the file name, and tapping export prompts the Pro purchase. Loupe also cannot open STEP, IGES, BREP, glTF, FBX, DWG or DXF files, nor resin slicer formats such as CTB, CBBDLP, Photon or SL1." } }
+    ]
+  }
+  </script>
+  <!-- JSON-LD 3/4: HowTo — steps mirror the visible numbered steps below. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to open a 3MF file on iPhone or iPad",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": "Install Loupe", "text": "Install Loupe — find Loupe on the App Store. It runs on iPhone and iPad with iOS 17.0 or iPadOS 17.0 and later, and is free to download." },
+      { "@type": "HowToStep", "position": 2, "name": "Save the 3MF file to the device", "text": "Save the 3MF file to the device — save the .3mf through the Files app, iCloud Drive, AirDrop or the share sheet of the app it arrived in. A 3MF that came inside a ZIP archive can be opened in Loupe without unpacking it first." },
+      { "@type": "HowToStep", "position": 3, "name": "Open it in Loupe", "text": "Open it in Loupe — open the file in Loupe. 3MF files, including Bambu Studio, PrusaSlicer and OrcaSlicer projects with multiple parts, are parsed and rendered on the device itself, with nothing uploaded." },
+      { "@type": "HowToStep", "position": 4, "name": "Check the model before printing", "text": "Check the model before printing — pick your printer from the built-in library of more than 40 machines and see whether the model fits the bed, open the part list, switch view and render modes, measure two points and section along the Z axis on the free tier. Pro adds the clearance left, the over-bed amount, rotation suggestions, the full mesh check, filament details, operations on every part, colour and material options, and conversion to six formats." }
+    ]
+  }
+  </script>
+  <!-- JSON-LD 4/4: BreadcrumbList -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "All apps", "item": "https://lababacy.com/" },
+      { "@type": "ListItem", "position": 2, "name": "Loupe", "item": "https://lababacy.com/loupe/" },
+      { "@type": "ListItem", "position": 3, "name": "3MF Viewer", "item": "https://lababacy.com/loupe/formats/3mf/" }
+    ]
+  }
+  </script>
+
+  <style>
+    :root{--bg:#ffffff;--panel:#f5f5f7;--hairline:#e5e5ea;--ink:#1d1d1f;--muted:#6e6e73;--accent:#0066cc;--accent-ink:#ffffff}
+    *,*::before,*::after{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    a{color:var(--accent)}
+    a:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+    .wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+    .nav{padding:1rem 0;border-bottom:1px solid var(--hairline)}
+    .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{text-decoration:none;font-weight:700;color:var(--ink);font-size:1.05rem}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:600;background:var(--accent);color:var(--accent-ink);padding:.55rem 1.1rem;font-size:.95rem}
+    .btn:hover{opacity:.9}
+    .crumbs{color:var(--muted);font-size:.85rem;margin:1.6rem 0 .8rem}
+    .crumbs a{color:var(--muted);text-decoration:none}
+    .crumbs .here{color:var(--ink);font-weight:600}
+    h1{font-size:clamp(1.8rem,4.6vw,2.5rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 1rem}
+    .answer{background:var(--panel);border-left:3px solid var(--accent);border-radius:8px;padding:1rem 1.2rem;font-size:1.04rem;margin:0 0 1.4rem}
+    .cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin:0 0 1.6rem}
+    h2{font-size:1.35rem;line-height:1.25;margin:2.2rem 0 .8rem}
+    p{margin:.9rem 0}
+    ul{padding-left:1.2rem}
+    li{margin:.35rem 0}
+    .steps{margin:1rem 0 0;padding-left:1.35rem}
+    .steps li{margin:.75rem 0}
+    table{border-collapse:collapse;width:100%;margin:1rem 0;font-size:.95rem}
+    th,td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--hairline);vertical-align:top}
+    th{font-weight:600}
+    .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin:1rem 0}
+    .card{background:var(--panel);border-radius:12px;padding:1rem 1.15rem}
+    .card h3{font-size:1rem;margin:0 0 .5rem}
+    .card ul{margin:0;padding-left:1.1rem;font-size:.95rem}
+    .strip{margin:1.6rem 0 0;background:var(--panel);border:1px solid var(--hairline);border-radius:12px;padding:1.1rem 1.25rem}
+    .strip-label{margin:0 0 .7rem;color:var(--muted);font-size:.9rem}
+    .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
+    .chips li{background:#ffffff;border:1px solid var(--hairline);border-radius:999px;padding:.3rem .8rem;font-size:.82rem;color:var(--muted);margin:0}
+    .chips li.on{border-color:var(--accent);color:var(--ink);font-weight:600}
+    .faq details{border-top:1px solid var(--hairline);padding:.85rem 0}
+    .faq details:last-of-type{border-bottom:1px solid var(--hairline)}
+    .faq summary{font-weight:600;cursor:pointer}
+    .faq details p{margin:.55rem 0 0;color:var(--ink)}
+    .related{margin:1.1rem 0 0;padding:0;list-style:none}
+    .related li{margin:.5rem 0}
+    .related a{font-weight:600;text-decoration:none}
+    .related a:hover{text-decoration:underline}
+    .fineprint{color:var(--muted);font-size:.88rem;margin:1rem 0 0}
+    .site-footer{border-top:1px solid var(--hairline);margin-top:3.5rem;padding:1.6rem 0 2.2rem;color:var(--muted);font-size:.88rem}
+    .site-footer a{color:var(--muted);text-decoration:none}
+  </style>
+  {% include cwa.html %}
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/loupe/">Loupe</a>
+    <a class="btn" href="/go/appstore/loupe-formats/" rel="noopener">Download on the App Store</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">All apps</a> / <a href="/loupe/">Loupe</a> / <span class="here">3MF Viewer</span></nav>
+
+  <h1>3MF Viewer for iPhone and iPad</h1>
+
+  <p class="answer">Loupe opens 3MF files on iPhone and iPad — including multi-part Bambu Studio, PrusaSlicer and OrcaSlicer projects — and renders them on the device itself. The mesh, its parts and the file's own units come through as saved, the model is checked against your printer's bed, and nothing is uploaded.</p>
+
+  <div class="cta-row">
+    <a class="btn" href="/go/appstore/loupe-formats/" rel="noopener">Download on the App Store</a>
+  </div>
+
+  <div class="strip">
+    <p class="strip-label">3MF is one of the formats Loupe opens on the device itself:</p>
+    <ul class="chips">
+      <li>STL</li>
+      <li class="on">3MF</li>
+      <li>OBJ</li>
+      <li>PLY</li>
+      <li>AMF</li>
+      <li>OFF</li>
+      <li>USDZ</li>
+      <li>DAE</li>
+      <li>G-code</li>
+      <li>Prusa BGCode</li>
+      <li>ZIP</li>
+    </ul>
+  </div>
+
+  <h2>What Loupe shows when you open a 3MF file</h2>
+  <ul>
+    <li><strong>View and render modes</strong> — solid, wireframe, point and transparent views, orthographic or perspective, including the ground grid, free to use.</li>
+    <li><strong>Bed fit</strong> — pick your printer once from a built-in library of more than 40 machines (Bambu Lab, Prusa, Creality, Elegoo, Anycubic, Voron and others). The free tier tells you whether a model fits the bed; Pro adds the clearance left, the over-bed amount and rotation suggestions.</li>
+    <li><strong>Parts</strong> — the part list is open to every user. The first part can be shown or hidden, isolated, coloured, renamed and exported on its own on the free tier; Pro adds operations on every part.</li>
+    <li><strong>Measure and section</strong> — two-point measurement and Z-axis sectioning (position, flip and reset) are free; Pro adds X/Y/Z and any-plane sectioning.</li>
+    <li><strong>Mesh check</strong> — the full check for open edges and non-manifold edges is part of Pro, listed in plain language and included in the printable report.</li>
+    <li><strong>Filament details</strong> — grams, metres and cost are part of Pro, and numbers taken from a sliced file are marked "from G-code" instead of guessed.</li>
+    <li><strong>Large files</strong> — imports are unlimited on the free tier. Files over 200 MB or over 4 million triangles get a clear message and a lightweight preview instead of a crash.</li>
+  </ul>
+  <p>3MF keeps what STL leaves out: its own units, separate objects and parts, and colour and material data, with the printer and process settings on top in a slicer project. The <a href="/loupe/guides/what-is-a-3mf-file/">guide to the 3MF format</a> goes through the package in detail, and the <a href="/loupe/formats/stl/">STL viewer page</a> covers the older format. The full format list and the free / Pro split live on the <a href="/loupe/">Loupe product page</a>.</p>
+
+  <h2>How to open a 3MF file on iPhone or iPad</h2>
+  <ol class="steps">
+    <li><strong>Install Loupe</strong> — find Loupe on the App Store. It runs on iPhone and iPad with iOS 17.0 or iPadOS 17.0 and later, and is free to download.</li>
+    <li><strong>Save the 3MF file to the device</strong> — save the .3mf through the Files app, iCloud Drive, AirDrop or the share sheet of the app it arrived in. A 3MF that came inside a ZIP archive can be opened in Loupe without unpacking it first.</li>
+    <li><strong>Open it in Loupe</strong> — open the file in Loupe. 3MF files, including Bambu Studio, PrusaSlicer and OrcaSlicer projects with multiple parts, are parsed and rendered on the device itself, with nothing uploaded.</li>
+    <li><strong>Check the model before printing</strong> — pick your printer from the built-in library of more than 40 machines and see whether the model fits the bed, open the part list, switch view and render modes, measure two points and section along the Z axis on the free tier. Pro adds the clearance left, the over-bed amount, rotation suggestions, the full mesh check, filament details, operations on every part, colour and material options, and conversion to six formats.</li>
+  </ol>
+
+  <h2>Free and Pro for 3MF files</h2>
+  <div class="cols">
+    <div class="card">
+      <h3>Free to download</h3>
+      <ul>
+        <li>Unlimited 3MF imports, including Bambu Studio, PrusaSlicer and OrcaSlicer projects with multiple parts, plus ZIP archives and large files</li>
+        <li>View and render modes, including the ground grid</li>
+        <li>Choose your printer and see whether the model fits the bed</li>
+        <li>View the part list and operate the first part — show or hide, isolate, colour, rename, single-part export</li>
+        <li>Two-point measurement and Z-axis sectioning (position, flip and reset)</li>
+        <li>Share the original file</li>
+        <li>Still images, report cards and PDF reports carrying the Loupe mark</li>
+        <li>Preview the 360° turntable</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Pro — one-time purchase</h3>
+      <ul>
+        <li>Clearance left, over-bed amount and rotation suggestions</li>
+        <li>Full mesh check and filament details (including from G-code)</li>
+        <li>Colour and material options, custom backgrounds including light and dark</li>
+        <li>Convert a model to STL, 3MF, OBJ, PLY, GLB or USDZ</li>
+        <li>AR placement, X/Y/Z and any-plane sectioning</li>
+        <li>Operations on every part</li>
+        <li>Turn the Loupe mark off on stills and reports</li>
+        <li>Generate and share the 360° turntable MP4</li>
+      </ul>
+      <p style="font-size:.88rem;color:var(--muted);margin:.6rem 0 0">An optional monthly subscription is also available, priced as shown in the app.</p>
+    </div>
+  </div>
+  <p>Every user can pick an export format and edit the file name; tapping export prompts the Pro purchase. Imports are unlimited on the free tier in every format Loupe supports — including ZIP archives that hold a 3MF, with ZIP64 and Chinese file names handled.</p>
+
+  <h2>What Loupe does not do with a 3MF file</h2>
+  <p>Loupe is a viewer and checker, not a slicer: opening a 3MF project shows the model, it does not slice it and does not generate G-code. It also cannot open STEP, IGES, BREP, glTF, FBX, DWG or DXF files, nor resin slicer formats such as CTB, CBBDLP, Photon or SL1 — if the file you have is one of those, a 3MF or STL export from the software that made it is the route in. Privacy follows the same on-device rule: 3MF files are parsed and rendered on the device itself, files never leave the device, no account is needed and the app works offline. Limited analytics and crash reports record enumerated app actions only — for example that a 3MF file was opened — and never file names, paths or model contents. The model viewer displays a banner advertisement at the bottom of the screen; Pro users do not see the banner, and there are no splash or interstitial ads. See the <a href="/loupe/privacy/">privacy policy</a> for details.</p>
+
+  <h2>Frequently asked questions</h2>
+  <div class="faq">
+    <details><summary>What is a 3MF file?</summary><p>A 3MF file is a 3D print project in one ZIP-based package: the mesh is stored as XML together with parts, units, colour and material data, and in a slicer project the printer and process settings. Because it stores its own units and keeps multiple parts separate, it carries more than a plain STL mesh.</p></details>
+    <details><summary>How do I open a 3MF file on iPhone or iPad?</summary><p>Install Loupe from the App Store (iOS 17.0 or later), save the .3mf file to the device through the Files app, iCloud Drive, AirDrop or a share sheet, then open it in Loupe. The file is parsed and rendered on the device itself and nothing is uploaded; a 3MF that came inside a ZIP archive can be opened in Loupe without unpacking it first.</p></details>
+    <details><summary>Does Loupe open Bambu Studio, PrusaSlicer and OrcaSlicer 3MF projects?</summary><p>Yes. Loupe opens 3MF files including Bambu Studio, PrusaSlicer and OrcaSlicer projects with multiple parts. The model and its part list come up on the device itself, with nothing uploaded.</p></details>
+    <details><summary>Can I hide, isolate or rename parts of a multi-part 3MF file?</summary><p>Every user can open the part list and operate the first part — show or hide it, isolate it, colour it, rename it and export it on its own. Operating on every part in the list is part of Pro, as are colour and material options and custom backgrounds.</p></details>
+    <details><summary>Is Loupe free for 3MF files?</summary><p>Loupe is free to download. Free covers unlimited 3MF imports including multi-part projects, ZIP archives and large files, view and render modes including the ground grid, choosing your printer and seeing whether the model fits the bed, the G-code layer preview, two-point measurement, Z-axis sectioning, the part list and operations on the first part, and sharing the original file; free stills, report cards and PDF reports carry the Loupe mark. Pro — a single one-time purchase, with an optional monthly subscription also available — adds clearance and over-bed figures, rotation suggestions, the full mesh check, filament details, colour and material options and custom backgrounds, conversion to six formats (STL, 3MF, OBJ, PLY, GLB, USDZ), AR placement, X/Y/Z and any-plane sectioning, operations on every part, watermark-free stills and reports, and the 360-degree turntable MP4.</p></details>
+    <details><summary>Can Loupe convert a 3MF file, slice it, or open STEP files?</summary><p>Loupe is a viewer and checker, not a slicer: it does not slice a model and does not generate G-code. Conversion is part of Pro, which writes STL, 3MF, OBJ, PLY, GLB and USDZ; every user can pick the target format and edit the file name, and tapping export prompts the Pro purchase. Loupe also cannot open STEP, IGES, BREP, glTF, FBX, DWG or DXF files, nor resin slicer formats such as CTB, CBBDLP, Photon or SL1.</p></details>
+  </div>
+
+  <h2>Related pages</h2>
+  <ul class="related">
+    <li><a href="/loupe/guides/what-is-a-3mf-file/">What Is a 3MF File? — the format explained, what a 3MF package holds and how it differs from STL</a></li>
+    <li><a href="/loupe/formats/stl/">STL viewer for iPhone and iPad — what an STL file stores and how to open binary or ASCII STL</a></li>
+    <li><a href="/loupe/guides/">Loupe guides — opening and checking 3D print files on iPhone and iPad</a></li>
+    <li><a href="/loupe/">Loupe: 3D Print Model Viewer — every supported format, the free / Pro split and the download link</a></li>
+  </ul>
+
+  <h2 id="get">Get Loupe</h2>
+  <div class="cta-row">
+    <a class="btn" href="/go/appstore/loupe-formats/" rel="noopener">Download on the App Store</a>
+  </div>
+  <p class="fineprint">Free to download — Pro is a single one-time purchase, with an optional monthly subscription also available.</p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="/">All apps</a> · <a href="/loupe/">Loupe</a> · <a href="/loupe/guides/">Guides</a> · <a href="/loupe/support/">Support</a> · <a href="/loupe/privacy/">Privacy</a> · <a href="mailto:w4n9we1@gmail.com">Contact</a></p>
+    <p>© Lababacy</p>
+    <p class="site-analytics" style="font-size:.85rem;opacity:.75;margin:.6rem 0 0">This website uses cookieless, anonymous visitor statistics (Cloudflare Web Analytics).</p>
+  </div>
+</footer>
+
+</body>
+</html>
