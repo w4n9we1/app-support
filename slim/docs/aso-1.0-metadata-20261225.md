@@ -8,7 +8,7 @@
 
 真源证据：本目录 `aso-1.0-evidence-20261225.json`（261 条 `aso-tools appstore-keyword-tracker snapshot` 查询，全部经 `apple_gate` 排队，0 errors）；原始快照在本机 `~/code/slim-aso-work/snapshots*/`（未入库）。  
 
-结构化定稿：`slim/docs/store-listing-1.0-final.json`（26 条目 × 5 字段 + URL，可直接喂 `docs/tools/check-store-listing.py`，实测 `errors: 0`）。
+结构化定稿：`slim/docs/store-listing-1.0-final.json`（26 条目 × 5 字段 + URL，可直接喂 slim_ios 仓库的 `docs/tools/check-store-listing.py`，实测 `errors: 0`）。
 
 ---
 
@@ -26,7 +26,7 @@
 - `heic to jpg`：Top1 `HEIC to JPG Converter - H2JPG` 48 评、#3 173 评，前 3 供给极弱，是 1.0 最可能快速进 Top10 的词 → 必须进标题（标题权重最高），不能只放 keywords。  
 - `compress`：与 subtitle 的 `photo`/`video` 跨字段组合成 `compress photo`（Top1 22737 评）、`compress video`（Top1 18262 评）两个大词，标题占位；单靠 keywords 权重不足。  
 - `storage analyzer`：Top1 `Diskspace 3` 962 评（窄词、可打），`phone storage`/`clean storage` 被 79 万评 Cleanup 占死 → 空间线只押 analyzer，放弃 `phone storage` 进 title。  
-- 不沿用旧 ASC 名 `HEIC to JPG, Compress Video`（29 字）：旧记录 `6850500977` 绑 `com.lababacy.slim`、无构建/无评分（`docs/asc-launch-prep.md` §1.3/1.4），不可用于新 bundle `com.ww.slim`，零品牌/权重资产；且旧名丢了第三功能 Space Map/storage，也没有品牌 Slim。新名保留旧名最值钱的精确词组 `HEIC to JPG` + `Compress`，补 `Slim` 与 `Storage Analyzer`。  
+- 不沿用旧 ASC 名 `HEIC to JPG, Compress Video`（27 字）：owner 661 已定**沿用既有 App `6850500977`（同 bundle `com.lababacy.slim`）**（`docs/asc-launch-prep.md` §1.4），该记录目前 0 build / 0 评分、无既有品牌与排名权重；旧名还丢了第三功能 Space Map/storage，也没有品牌 Slim。仍决定换成含品牌 `Slim` + `Storage`/`Analyzer` 的新名，并保留旧名最值钱的精确词组 `HEIC to JPG` + `Compress`。  
 - 不用 `Space Map` 进字段：us 实测 `space map` Top1 是星图 `Sky Guide`（384457 评），语义跑偏（初稿 §1 已排除）；Space Map 只作功能名留在 description。  
 - 不用 `converter`（初稿实测 Top1 是汇率换算，语义跑偏）。
 
@@ -54,7 +54,7 @@ locale 集合以 `~/.orca/bots/bot-10/memory/release-checklist.md` ① 为准：
 | locale | ASC | name（字数） | subtitle（字数） | keywords（字数） |
 |---|---|---|---|---|
 | `en` | `en-US` | Slim: HEIC to JPG & Compress（28） | Photo, Video, Storage Analyzer（30） | `shrink,reduce,size,image,resize,resizer,compressor,cleaner,clean,disk,jpeg,picture,phone`（88） |
-| `ar` | `ar-SA` | Slim: مساحة التخزين والضغط（26） | ضغط الصور والفيديو وHEIC/JPG（28） | `تخزين,تنظيف,تقليل,حجم,تحويل,محلل,هاتف,ضاغط`（42） |
+| `ar` | `ar-SA` | Slim: مساحة التخزين والضغط（26） | ضغط الصور والفيديو وHEIC/JPG（28） | `تنظيف,تقليل,حجم,تحويل,محلل,هاتف,ضاغط`（36） |
 | `ca` | `ca` | Slim: espai i comprimir（23） | Foto, vídeo i HEIC a JPG（24） | `emmagatzematge,reduir,mida,netejar,imatge,jpeg`（46） |
 | `da` | `da` | Slim: Lagerplads & Komprimer（28） | Foto, video og HEIC til JPG（27） | `billede,formindsk,ryd,jpeg`（26） |
 | `de` | `de-DE` | Slim: Speicher & Komprimieren（29） | Foto, Video & HEIC als JPG（26） | `analyse,speicherplatz,bild,verkleinern,größe,reinigen,jpeg`（58） |
@@ -72,21 +72,21 @@ locale 集合以 `~/.orca/bots/bot-10/memory/release-checklist.md` ① 为准：
 | `ro` | `ro` | Slim: Spațiu & Comprimare（25） | Foto, video și HEIC în JPG（26） | `stocare,curățare,micșorare,dimensiune,imagine,jpeg`（50） |
 | `ru` | `ru` | Slim: Хранилище и сжатие（24） | Фото, видео и HEIC в JPG（24） | `анализ,сжать,изображение,уменьшить,размер,очистка,память,jpeg`（61） |
 | `th` | `th` | Slim: พื้นที่จัดเก็บและบีบอัด（29） | รูป วิดีโอ และ HEIC เป็น JPG（28） | `ย่อ,ขนาด,ล้าง,jpeg`（18） |
-| `tr` | `tr` | Slim: Depolama & Sıkıştır（25） | Fotoğraf, video ve HEIC → JPG（29） | `depolama,analiz,resim,küçült,boyut,temizle,jpeg`（47） |
+| `tr` | `tr` | Slim: Depolama & Sıkıştır（25） | Fotoğraf, video ve HEIC → JPG（29） | `analiz,resim,küçült,boyut,temizle,jpeg`（38） |
 | `uk` | `uk` | Slim: Сховище та стиск（22） | Фото, відео та HEIC у JPG（25） | `аналіз,стиснути,зображення,зменшити,розмір,очистити,памʼять,jpeg`（64） |
 | `vi` | `vi` | Slim: Dung lượng & Nén（22） | Ảnh, video & HEIC sang JPG（26） | `bộ nhớ,thu nhỏ,kích thước,dọn dẹp,jpeg`（38） |
-| `zh-Hans` | `zh-Hans` | Slim - 照片视频压缩HEIC转JPG（21） | 相册存储空间·手机存储清理（13） | `图片压缩,缩小照片,缩小图片,heic转换,存储空间,相册清理,照片压缩,视频压缩`（41） |
-| `zh-Hant` | `zh-Hant` | Slim - 照片影片壓縮HEIC轉JPG（21） | 相簿儲存空間·手機儲存清理（13） | `圖片壓縮,縮小照片,縮小圖片,heic轉換,儲存空間,相簿清理,照片壓縮,影片壓縮`（41） |
-| `zh-HK` | `zh-HK` | Slim - 相片影片壓縮HEIC轉JPG（21） | 相簿儲存空間·手機儲存清理（13） | `圖片壓縮,縮小相片,縮小圖片,heic轉換,儲存空間,相簿清理,相片壓縮,影片壓縮`（41） |
+| `zh-Hans` | `zh-Hans` | Slim - 照片视频压缩HEIC转JPG（21） | 相册存储空间·手机存储清理（13） | `图片压缩,缩小照片,缩小图片,图片缩小,heic转换,相册清理,照片压缩`（36） |
+| `zh-Hant` | `zh-Hant` | Slim - 照片影片壓縮HEIC轉JPG（21） | 相簿儲存空間·手機儲存清理（13） | `圖片壓縮,縮小照片,縮小圖片,heic轉換,相簿清理,照片壓縮`（31） |
+| `zh-HK` | `zh-HK` | Slim - 相片影片壓縮HEIC轉JPG（21） | 相簿儲存空間·手機儲存清理（13） | `圖片壓縮,縮小相片,縮小圖片,相片壓縮,相簿清理,heic轉換`（31） |
 
-机器校验（用 item 659 的 `check-store-listing.py` 跑本定稿 JSON）：
+机器校验（用 slim_ios 仓库 `docs/tools/check-store-listing.py` 跑本定稿 JSON）：
 
 ```
 locales: 25 target locales + Base=true (26 entries; expected 26)
 fields checked: 130 / 130
 url fields checked: 52 / 52
 max chars: name=29/30 (de), subtitle=30/30 (Base), keywords=88/100 (Base)
-keyword terms checked: 182 (duplicates: 0)
+keyword terms checked: 175 (duplicates: 0)
 price-pattern hits: 0
 errors: 0
 ```
@@ -98,12 +98,12 @@ errors: 0
 ## 3. 证据方法
 
 - 工具：`python3 ~/.agents/skills/aso-tools/scripts/aso_tools.py appstore-keyword-tracker snapshot --terms-file ... --country <storefront> --lang <lang> --limit 25`（全部经 `apple_gate` search 队列，client `slim_664_aso`）。  
-- 规模：25 locale × 261 条查询（5 轮 + 1 条补充：首轮 179 词覆盖三功能核心短语；补轮 29 + 23 + 7 + 22 + 1 条补缺口/去歧义），全部 HTTP 200、0 errors。  
+- 规模：25 locale × 261 条查询（5 轮 + 1 条补充：首轮 179 词覆盖三功能核心短语；补轮 29 + 23 + 7 + 22 + 1 条补缺口/去歧义），全部 HTTP 200、0 errors；261 次查询含 1 次重复（nl `opslagruimte` 在第 1、2 轮各查 1 次），唯一词 260 个。  
 - storefront/lang：en=us/en-US，ar=sa/ar-SA，ca=es/ca-ES，da=dk/da-DK，de=de/de-DE，es=es/es-ES，fi=fi/fi-FI，fr=fr/fr-FR，hu=hu/hu-HU，id=id/id-ID，it=it/it-IT，ja=jp/ja-JP，ko=kr/ko-KR，nl=nl/nl-NL，pl=pl/pl-PL，pt=pt/pt-PT，ro=ro/ro-RO，ru=ru/ru-RU，th=th/th-TH，tr=tr/tr-TR，uk=ua/uk-UA，vi=vn/vi-VN，zh-Hans=cn/zh_cn，zh-Hant=tw/zh_tw，zh-HK=hk/zh_hk（`zh-Hans` 会 HTTP 400，须 `zh_cn`；`zh_tw`/`zh_hk` 同）。  
 - 判词规则（写死、未逐 locale 自由发挥）：  
   1. **进字段的词**：必须是某条实测查询的原词/词根（CJK 同形；屈折语允许格/性/派生形式，如 ru `хранилище` ← `хранилища`）；  
   2. **降级/丢弃**：实测 0 结果、或 Top1/Top2 语义跑偏（如 `pamięć`→记忆游戏、`stocare`→Stocard 会员卡、`памʼять`→追思/脑力训练、`phân tích dung lượng`→测地、`压缩器`→ZIP 解压），或同一 token 已被 name/subtitle 占用（避免跨字段重复）；  
-  3. 新 App 无排名基线、尚无 ASC 记录，故只取「结果集 + Top1 评分人数/品类」做供给判断，不填 own rank。  
+  3. 1.0 尚无构建与评分/排名基线（沿用既有 ASC 记录 6850500977，1.0 版本页 PREPARE_FOR_SUBMISSION），故只取「结果集 + Top1 评分人数/品类」做供给判断，不填 own rank。  
 
 ---
 
@@ -114,10 +114,10 @@ errors: 0
 | locale | 初稿 → 定稿改动 | 降级/丢弃且原因（证据见附录） |
 |---|---|---|
 | en | name `Slim: Space Map & Compress`→`Slim: HEIC to JPG & Compress`；subtitle `Photo, Video & HEIC to JPG`→`Photo, Video, Storage Analyzer`；keywords 重排去重、补 `resize/compressor/clean` | `space map` 语义是星图（Sky Guide 384457）、`converter` 汇率跑偏；`phone storage`/`clean storage` 79 万评大词不占 title |
-| zh-Hans | name `Slim - 相册空间地图与压缩`→`Slim - 照片视频压缩HEIC转JPG`；subtitle `照片压缩、视频压缩·HEIC转JPG`→`相册存储空间·手机存储清理` | `压缩器` Top1 解压专家(ZIP) 798425 评、语义跑偏→删；`空间地图` 无搜索量→改 `存储空间` |
-| zh-Hant | 同 zh-Hans 结构，用台港用词（照片/影片/相簿/儲存） | 同 zh-Hans（`壓縮器` 跑偏 ZIP→删；`相簿清理` 实测 Top1 15 评可打） |
-| zh-HK | 同 zh-Hant，用香港用词（相片/影片/相簿/儲存） | 同 zh-Hans；`縮小相片`/`相片壓縮` 为 hk 实测原词 |
-| ar | name 去 `خريطة`→`Slim: مساحة التخزين والضغط`；keywords 去重补 `تحويل/محلل/هاتف/ضاغط` | `معرض` 无实测→删；`محول` 非查询原词→改 `تحويل`；`مساحة الهاتف` Top1 44303 评大词只留 token |
+| zh-Hans | name `Slim - 相册空间地图与压缩`→`Slim - 照片视频压缩HEIC转JPG`；subtitle `照片压缩、视频压缩·HEIC转JPG`→`相册存储空间·手机存储清理`；keywords 去 `存储空间`/`视频压缩`、补 `图片缩小` | `压缩器` Top1 解压专家(ZIP) 798425 评、语义跑偏→删；`空间地图` 无搜索量→改 `存储空间`；跨字段去重：`存储空间` 与 subtitle、`视频压缩` 与 name 重复→删，补实测 `图片缩小`（n=24，Top1 图片压缩-照片压缩软件 17763 评） |
+| zh-Hant | 同 zh-Hans 结构，用台港用词（照片/影片/相簿/儲存）；keywords 去 `儲存空間`/`影片壓縮` | 同 zh-Hans（`壓縮器` 跑偏 ZIP→删；`相簿清理` 实测 Top1 15 评可打）；跨字段去重：`儲存空間` 与 subtitle、`影片壓縮` 与 name 重复→删（无更多已实测且不重复的词，不硬凑） |
+| zh-HK | 同 zh-Hant，用香港用词（相片/影片/相簿/儲存）；keywords 去 `儲存空間`/`影片壓縮` | 同 zh-Hans；`縮小相片`/`相片壓縮` 为 hk 实测原词；跨字段去重：`儲存空間` 与 subtitle、`影片壓縮` 与 name 重复→删 |
+| ar | name 去 `خريطة`→`Slim: مساحة التخزين والضغط`；keywords 去 `تخزين`、补 `تحويل/محلل/هاتف/ضاغط` | `معرض` 无实测→删；`محول` 非查询原词→改 `تحويل`；`مساحة الهاتف` Top1 44303 评大词只留 token；跨字段去重：`تخزين` 与 name `التخزين` 同词根（带定冠词）→删 |
 | ca | name `mapa d'espai`→`espai`；去 `analitzador` | `analitzador d'espai` **实测 0 结果**、`analitzador` 无证据→删 |
 | da | name `Pladskort`→`Lagerplads`；去 `analysator`/`disk`/`størrelse` | `analysér diskplads` **0 结果**、`analysator` 无证据→删；`størrelse` 无实测查询→删；`lager`+`plads` 合并为实测原词 `lagerplads` |
 | de | name/subtitle 保留；补 `analyse`（实测 `speicher analyse` 有目标词位） | `analyse` 原初稿无证据，本轮补测 `speicher analyse`/`bildgröße` 后保留 |
@@ -135,7 +135,7 @@ errors: 0
 | ro | name/subtitle 保留；去 `analiză`/`disc` | `stocare` 单查 Top1 是 Stocard 会员卡(购物)→单独不成立，改由 `curățare stocare`/`spațiu de stocare` 实测背书；`analiză stocare` Top1 是吃药提醒(Medical) 跑偏→删 |
 | ru | name `Карта памяти`→`Хранилище`（`Карта памяти`=存储卡，误译）；keywords 保留 `память` 但只由 `очистка памяти` 背书 | `память` 单查 Top1 脑力训练(17245)，靠 `очистка памяти`（Top1 Cleanup 27449）成短语；`анализ хранилища` 仅 3 结果→弱证据 |
 | th | name `แผนที่พื้นที่`→`พื้นที่จัดเก็บ`；去 `วิเคราะห์`/`ดิสก์`/`ภาพ` | `วิเคราะห์พื้นที่` Top1/2 跑偏（Reclaimer/PriceLocus，3 结果）→删 `วิเคราะห์`；`ย่อขนาดรูป` Top1 PhotoGrid/Meitu 大修图 App（噪声），只留 `ย่อ`/`ขนาด` 弱证据 |
-| tr | name `Alan Haritası`→`Depolama`；去 `disk` | `depolama analizi` 仅 8 结果（Top1 Smart Cleaner 0 评）→弱证据；`fotoğraf küçült` Top1 Rookie Cam 10552 评修图（噪声）→靠 `boyut küçült`/`fotoğraf sıkıştır` 支撑 |
+| tr | name `Alan Haritası`→`Depolama`；keywords 去 `depolama`（与 name 重复）、去 `disk` | `depolama analizi` 仅 8 结果（Top1 Smart Cleaner 0 评）→弱证据；`fotoğraf küçült` Top1 Rookie Cam 10552 评修图（噪声）→靠 `boyut küçült`/`fotoğraf sıkıştır` 支撑；跨字段去重：`depolama` 与 name 重复→删 |
 | uk | name `Карта пам'яті`→`Сховище`（`Карта пам'яті`=存储卡，误译）；去 `диск` | `памʼять` 单查 Top1 追思纪念 App(29) 跑偏→只由 `очистити памʼять` 背书；`аналіз сховища` 仅 2 结果→弱证据 |
 | vi | name `Bản đồ dung lượng`→`Dung lượng & Nén`；去 `phân tích`/`ổ đĩa`/`hình` | `phân tích dung lượng` Top1 测地 App(21745) 跑偏→删；`kiểm tra dung lượng` 工资/借款跑偏→弃；`dọn dẹp dung lượng`/`dọn dẹp bộ nhớ` 实测可用 |
 
@@ -182,7 +182,7 @@ keywords 词 → 背书查询：`shrink`→`shrink photo`；`reduce`→`reduce p
 
 ### ar（sa/ar-SA）
 
-name `Slim: مساحة التخزين والضغط` · subtitle `ضغط الصور والفيديو وHEIC/JPG` · keywords `تخزين,تنظيف,تقليل,حجم,تحويل,محلل,هاتف,ضاغط`
+name `Slim: مساحة التخزين والضغط` · subtitle `ضغط الصور والفيديو وHEIC/JPG` · keywords `تنظيف,تقليل,حجم,تحويل,محلل,هاتف,ضاغط`
 
 | 实测查询 | n | Top1（评分人数，品类） | Top2 | Top3 |
 |---|---|---|---|---|
@@ -197,7 +197,7 @@ name `Slim: مساحة التخزين والضغط` · subtitle `ضغط الصو
 | مساحة الهاتف | 25 | Cleanup: تنظيف مساحة الهاتف（44303，Utilities） | نظف الآن: موفر مساحة الهاتف（112，Utilities） | تنظيف مساحة الهاتف - Clearo（23，Utilities） |
 | heic jpeg | 25 | محول الصور - تحويل إلى ملف PDF（549，Productivity） | محول JPG / PNG（1749，Photo & Video） | JPEG-PNG Image file converter（1718，Photo & Video） |
 
-keywords 词 → 背书查询：`تخزين`→`مساحة التخزين`；`تنظيف`→`تنظيف الصور`；`تقليل`→`تقليل حجم الصور`；`حجم`→`تقليل حجم الصور`；`تحويل`→`تحويل heic إلى jpg`；`محلل`→`محلل التخزين`；`هاتف`→`مساحة الهاتف`；`ضاغط`→`ضاغط الصور`
+keywords 词 → 背书查询：`تنظيف`→`تنظيف الصور`；`تقليل`→`تقليل حجم الصور`；`حجم`→`تقليل حجم الصور`；`تحويل`→`تحويل heic إلى jpg`；`محلل`→`محلل التخزين`；`هاتف`→`مساحة الهاتف`；`ضاغط`→`ضاغط الصور`
 
 ### ca（es/ca-ES）
 
@@ -522,7 +522,7 @@ keywords 词 → 背书查询：`ย่อ`→`ย่อขนาดรูป`�
 
 ### tr（tr/tr-TR）
 
-name `Slim: Depolama & Sıkıştır` · subtitle `Fotoğraf, video ve HEIC → JPG` · keywords `depolama,analiz,resim,küçült,boyut,temizle,jpeg`
+name `Slim: Depolama & Sıkıştır` · subtitle `Fotoğraf, video ve HEIC → JPG` · keywords `analiz,resim,küçült,boyut,temizle,jpeg`
 
 | 实测查询 | n | Top1（评分人数，品类） | Top2 | Top3 |
 |---|---|---|---|---|
@@ -537,7 +537,7 @@ name `Slim: Depolama & Sıkıştır` · subtitle `Fotoğraf, video ve HEIC → J
 | boyut küçült | 25 | Video Sıkıştırma: Boyut Küçült（42，Photo & Video） | Video Sıkıştır: Boyut Küçült（0，Photo & Video） | PDF Compressor: Boyut Küçült（0，Utilities） |
 | heic jpeg | 25 | Fotoğraftan PDF ye Dönüştürücü（40，Productivity） | HEIC to JPEG - Image Converter（13，Photo & Video） | HEIC to JPEG : image converter（7，Productivity） |
 
-keywords 词 → 背书查询：`depolama`→`depolama alanı`；`analiz`→`depolama analizi`；`resim`→`resim sıkıştır`；`küçült`→`fotoğraf küçült`；`boyut`→`boyut küçült`；`temizle`→`depolama temizle`；`jpeg`→`heic jpeg`
+keywords 词 → 背书查询：`analiz`→`depolama analizi`；`resim`→`resim sıkıştır`；`küçült`→`fotoğraf küçült`；`boyut`→`boyut küçült`；`temizle`→`depolama temizle`；`jpeg`→`heic jpeg`
 
 ### uk（ua/uk-UA）
 
@@ -580,7 +580,7 @@ keywords 词 → 背书查询：`bộ nhớ`→`dọn dẹp bộ nhớ`；`thu n
 
 ### zh-Hans（cn/zh_cn）
 
-name `Slim - 照片视频压缩HEIC转JPG` · subtitle `相册存储空间·手机存储清理` · keywords `图片压缩,缩小照片,缩小图片,heic转换,存储空间,相册清理,照片压缩,视频压缩`
+name `Slim - 照片视频压缩HEIC转JPG` · subtitle `相册存储空间·手机存储清理` · keywords `图片压缩,缩小照片,缩小图片,图片缩小,heic转换,相册清理,照片压缩`
 
 | 实测查询 | n | Top1（评分人数，品类） | Top2 | Top3 |
 |---|---|---|---|---|
@@ -597,11 +597,11 @@ name `Slim - 照片视频压缩HEIC转JPG` · subtitle `相册存储空间·手�
 | heic转换 | 25 | 图片格式转换-png,heic,jpg转换照片压缩软件（6429，Utilities） | 照片格式转换-照片视频格式转换压缩器（2027，Graphics & Design） | 立即转换为JPG,HEIC,PNG:HEIF,JPEG也可以（960，Productivity） |
 | 压缩器 | 25 | 解压专家 - DZIP ZIP RAR 7Z 快速解压和压缩（798425，Productivity） | 图片压缩-照片压缩软件（17763，Utilities） | 解压缩 - zip,rar,7zip,tar压缩包打开,解压（8507，Productivity） |
 
-keywords 词 → 背书查询：`图片压缩`→`图片压缩`；`缩小照片`→`缩小照片`；`缩小图片`→`缩小图片`；`heic转换`→`heic转换`；`存储空间`→`存储空间`；`相册清理`→`相册清理`；`照片压缩`→`照片压缩`；`视频压缩`→`视频压缩`
+keywords 词 → 背书查询：`图片压缩`→`图片压缩`；`缩小照片`→`缩小照片`；`缩小图片`→`缩小图片`；`图片缩小`→`图片缩小`；`heic转换`→`heic转换`；`相册清理`→`相册清理`；`照片压缩`→`照片压缩`
 
 ### zh-Hant（tw/zh_tw）
 
-name `Slim - 照片影片壓縮HEIC轉JPG` · subtitle `相簿儲存空間·手機儲存清理` · keywords `圖片壓縮,縮小照片,縮小圖片,heic轉換,儲存空間,相簿清理,照片壓縮,影片壓縮`
+name `Slim - 照片影片壓縮HEIC轉JPG` · subtitle `相簿儲存空間·手機儲存清理` · keywords `圖片壓縮,縮小照片,縮小圖片,heic轉換,相簿清理,照片壓縮`
 
 | 实测查询 | n | Top1（评分人数，品类） | Top2 | Top3 |
 |---|---|---|---|---|
@@ -617,11 +617,11 @@ name `Slim - 照片影片壓縮HEIC轉JPG` · subtitle `相簿儲存空間·手�
 | heic轉換 | 25 | JPG/PNG 轉換器（50，Photo & Video） | 圖像格式轉換器 - JPG PNG HEIC（101，Photo & Video） | 圖片格式轉換-轉png jpg轉檔器圖片壓縮（5，Utilities） |
 | 壓縮器 | 25 | 影片壓縮器 - 壓縮視頻瘦身,相冊存儲空間文件清理（2414，Photo & Video） | 視頻轉換器和壓縮器 MP4, MOV, MKV, 3GP（72，Photo & Video） | 照片壓縮器 - 壓縮圖片（81，Photo & Video） |
 
-keywords 词 → 背书查询：`圖片壓縮`→`圖片壓縮`；`縮小照片`→`縮小照片`；`縮小圖片`→`縮小圖片`；`heic轉換`→`heic轉換`；`儲存空間`→`儲存空間`；`相簿清理`→`相簿清理`；`照片壓縮`→`照片壓縮`；`影片壓縮`→`影片壓縮`
+keywords 词 → 背书查询：`圖片壓縮`→`圖片壓縮`；`縮小照片`→`縮小照片`；`縮小圖片`→`縮小圖片`；`heic轉換`→`heic轉換`；`相簿清理`→`相簿清理`；`照片壓縮`→`照片壓縮`
 
 ### zh-HK（hk/zh_hk）
 
-name `Slim - 相片影片壓縮HEIC轉JPG` · subtitle `相簿儲存空間·手機儲存清理` · keywords `圖片壓縮,縮小相片,縮小圖片,heic轉換,儲存空間,相簿清理,相片壓縮,影片壓縮`
+name `Slim - 相片影片壓縮HEIC轉JPG` · subtitle `相簿儲存空間·手機儲存清理` · keywords `圖片壓縮,縮小相片,縮小圖片,相片壓縮,相簿清理,heic轉換`
 
 | 实测查询 | n | Top1（评分人数，品类） | Top2 | Top3 |
 |---|---|---|---|---|
@@ -637,26 +637,28 @@ name `Slim - 相片影片壓縮HEIC轉JPG` · subtitle `相簿儲存空間·手�
 | heic轉換 | 24 | 圖像格式轉換器 - JPG PNG HEIC（46，Photo & Video） | JPG/PNG 轉換器（33，Photo & Video） | 圖片格式轉換-轉png jpg轉檔器圖片壓縮（6，Utilities） |
 | 壓縮器 | 25 | 視頻轉換器和壓縮器 MP4, MOV, MKV, 3GP（48，Photo & Video） | 影片壓縮器 - HEVCut（17，Photo & Video） | 影片壓縮器 - 壓縮視頻瘦身,相冊存儲空間文件清理（767，Photo & Video） |
 
-keywords 词 → 背书查询：`圖片壓縮`→`圖片壓縮`；`縮小相片`→`縮小相片`；`縮小圖片`→`縮小圖片`；`heic轉換`→`heic轉換`；`儲存空間`→`儲存空間`；`相簿清理`→`相簿清理`；`相片壓縮`→`相片壓縮`；`影片壓縮`→`影片壓縮`
+keywords 词 → 背书查询：`圖片壓縮`→`圖片壓縮`；`縮小相片`→`縮小相片`；`縮小圖片`→`縮小圖片`；`相片壓縮`→`相片壓縮`；`相簿清理`→`相簿清理`；`heic轉換`→`heic轉換`
 
 ---
 
 ## 6. 复现命令与文件
 
 ```bash
-# 单 locale 快照（串行、经 apple_gate；zh-Hans 必须 zh_cn）
+# 1) 词位快照（串行、经 apple_gate；zh-Hans 必须 zh_cn）
 python3 ~/.agents/skills/aso-tools/scripts/aso_tools.py \
   appstore-keyword-tracker snapshot --terms-file terms/<loc>.txt \
   --country <storefront> --lang <lang> --limit 25 --output snapshots/<loc>.json \
   --gate-client slim_664_aso --gate-task 664-<loc>
 
-# 定稿校验（item 659 的校验器直接可用）
-python3 docs/tools/check-store-listing.py --json slim/docs/store-listing-1.0-final.json
+# 2) 定稿校验：校验器在 slim_ios 仓库（PR #2），JSON 在本仓库，单仓库 checkout 跑不通
+cd /Users/ww/orca/workspaces/slim_ios/ww-slim-659-launch-prep
+python3 docs/tools/check-store-listing.py \
+  --json /Users/ww/code/app-support/slim/docs/store-listing-1.0-final.json
 # → errors: 0
 ```
 
 文件：  
 - `slim/docs/store-listing-1.0-final.json`：25 locale + Base 五字段定稿（name/subtitle/keywords 已替换，其余沿用 659 初稿）  
-- `slim/docs/aso-1.0-evidence-20261225.json`：261 条实测查询（term / n / Top1–3 名称+评分人数+品类）  
+- `slim/docs/aso-1.0-evidence-20261225.json`：261 条实测查询（term / n / Top1–3 名称+评分人数+品类；唯一词 260，nl `opslagruimte` 重复 1 次）  
 - `slim/docs/aso-1.0-metadata-20261225.md`：本文件  
 - 原始快照（本机临时）：`~/code/slim-aso-work/snapshots{2,3,4,5}/<loc>.json`（含完整 Top25 结果；如需入库再拷）  

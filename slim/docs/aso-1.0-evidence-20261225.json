@@ -1,7 +1,7 @@
 {
  "tool": "aso-tools appstore-keyword-tracker snapshot (apple_gate search bucket)",
  "captured_local": "2026-12-25 (+0800)",
- "note": "Top3 compact digest; full snapshots in ~/code/slim-aso-work/snapshots*/ (local, not committed). All queries 0 errors.",
+ "note": "Top3 compact digest; full snapshots in ~/code/slim-aso-work/snapshots*/ (local, not committed). 261 queries / 260 unique terms (nl opslagruimte queried twice: phase1 + phase2). All queries 0 errors.",
  "locales": {
   "en": {
    "storefront": "us",
@@ -526,7 +526,7 @@
    "final": {
     "name": "Slim: مساحة التخزين والضغط",
     "subtitle": "ضغط الصور والفيديو وHEIC/JPG",
-    "keywords": "تخزين,تنظيف,تقليل,حجم,تحويل,محلل,هاتف,ضاغط"
+    "keywords": "تنظيف,تقليل,حجم,تحويل,محلل,هاتف,ضاغط"
    },
    "queries": [
     {
@@ -5575,7 +5575,7 @@
    "final": {
     "name": "Slim: Depolama & Sıkıştır",
     "subtitle": "Fotoğraf, video ve HEIC → JPG",
-    "keywords": "depolama,analiz,resim,küçült,boyut,temizle,jpeg"
+    "keywords": "analiz,resim,küçült,boyut,temizle,jpeg"
    },
    "queries": [
     {
@@ -6472,7 +6472,7 @@
    "final": {
     "name": "Slim - 照片视频压缩HEIC转JPG",
     "subtitle": "相册存储空间·手机存储清理",
-    "keywords": "图片压缩,缩小照片,缩小图片,heic转换,存储空间,相册清理,照片压缩,视频压缩"
+    "keywords": "图片压缩,缩小照片,缩小图片,图片缩小,heic转换,相册清理,照片压缩"
    },
    "queries": [
     {
@@ -6820,7 +6820,7 @@
    "final": {
     "name": "Slim - 照片影片壓縮HEIC轉JPG",
     "subtitle": "相簿儲存空間·手機儲存清理",
-    "keywords": "圖片壓縮,縮小照片,縮小圖片,heic轉換,儲存空間,相簿清理,照片壓縮,影片壓縮"
+    "keywords": "圖片壓縮,縮小照片,縮小圖片,heic轉換,相簿清理,照片壓縮"
    },
    "queries": [
     {
@@ -7140,7 +7140,7 @@
    "final": {
     "name": "Slim - 相片影片壓縮HEIC轉JPG",
     "subtitle": "相簿儲存空間·手機儲存清理",
-    "keywords": "圖片壓縮,縮小相片,縮小圖片,heic轉換,儲存空間,相簿清理,相片壓縮,影片壓縮"
+    "keywords": "圖片壓縮,縮小相片,縮小圖片,相片壓縮,相簿清理,heic轉換"
    },
    "queries": [
     {
