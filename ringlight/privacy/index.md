@@ -1,3 +1,7 @@
+---
+title: "RingLight Privacy: Photos Stay on Your iPhone"
+description: "RingLight privacy policy: photos stay on your iPhone, no account and no ads; Firebase crash reports and limited usage events explained in plain words."
+---
 # Privacy Policy for RingLight
 
 Last updated: December 22, 2026

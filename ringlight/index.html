@@ -6,8 +6,8 @@ layout: false
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RingLight: Selfie Light &amp; Glow Camera for iPhone</title>
-  <meta name="description" content="Use your iPhone screen as a soft fill light for selfies: color presets, countdown and burst shots, mirror mode and a full-screen lamp. No ads, no account.">
+  <title>RingLight: Selfie Light, Fill Light &amp; Mirror for iPhone</title>
+  <meta name="description" content="Turn your iPhone screen into a soft fill light for selfies: color presets, countdown and burst (Pro), mirror mode and full-screen lamp. No ads, no account.">
   <link rel="canonical" href="https://lababacy.com/ringlight/">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#101010">
@@ -15,12 +15,12 @@ layout: false
   <meta name="msvalidate.01" content="B5AB48CD24E7247AD3CA30E5170B5F8A" />
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lababacy.com/ringlight/">
-  <meta property="og:title" content="RingLight: Selfie Light &amp; Glow Camera for iPhone">
-  <meta property="og:description" content="Use your iPhone screen as a soft fill light for selfies: color presets, countdown and burst shots, mirror mode and a full-screen lamp. No ads, no account.">
+  <meta property="og:title" content="RingLight: Selfie Light, Fill Light &amp; Mirror for iPhone">
+  <meta property="og:description" content="Turn your iPhone screen into a soft fill light for selfies: color presets, countdown and burst (Pro), mirror mode and full-screen lamp. No ads, no account.">
   <meta property="og:site_name" content="Lababacy">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="RingLight: Selfie Light &amp; Glow Camera for iPhone">
-  <meta name="twitter:description" content="Use your iPhone screen as a soft fill light for selfies: color presets, countdown and burst shots, mirror mode and a full-screen lamp. No ads, no account.">
+  <meta name="twitter:title" content="RingLight: Selfie Light, Fill Light &amp; Mirror for iPhone">
+  <meta name="twitter:description" content="Turn your iPhone screen into a soft fill light for selfies: color presets, countdown and burst (Pro), mirror mode and full-screen lamp. No ads, no account.">
 
   <!-- JSON-LD 1/4: SoftwareApplication (entity binding page <-> app). -->
   <script type="application/ld+json">
@@ -115,6 +115,12 @@ layout: false
     details:last-of-type{border-bottom:1px solid var(--hairline)}
     summary{font-weight:600;cursor:pointer}
     details p{margin:.55rem 0 0;color:var(--ink)}
+    .facts{background:var(--panel);border:1px solid var(--hairline);border-radius:12px;padding:1.2rem 1.3rem;margin:1.6rem 0}
+    .facts h2{margin:0 0 .8rem;font-size:1.15rem}
+    .facts dl{display:grid;grid-template-columns:max-content 1fr;gap:.45rem 1rem;margin:0;font-size:.95rem}
+    .facts dt{font-weight:600;color:var(--muted);white-space:nowrap}
+    .facts dd{margin:0}
+    @media (max-width:40rem){.facts dl{grid-template-columns:1fr}.facts dt{margin-top:.4rem}}
     .site-footer{border-top:1px solid var(--hairline);margin-top:3.5rem;padding:1.6rem 0 2.2rem;color:var(--muted);font-size:.88rem}
     .site-footer a{color:var(--muted);text-decoration:none}
   </style>
@@ -138,6 +144,19 @@ layout: false
   <p class="lede">RingLight turns an iPhone screen into a soft, adjustable fill light for selfies. The screen lights your face from the front while a small preview frames the shot, and the same app adds a makeup mirror mode, a full-screen lamp, a countdown and burst shots.</p>
 
   <p class="cta"><a class="btn" href="/go/appstore/ringlight-landing/" rel="noopener">Download on the App Store</a></p>
+
+  <section class="facts" aria-labelledby="facts-h">
+    <h2 id="facts-h">RingLight at a glance</h2>
+    <dl>
+      <dt>App</dt><dd>RingLight: Selfie Light — an iPhone app for iOS 17.0 and later (iPhone only).</dd>
+      <dt>What it does</dt><dd>Turns the iPhone screen into a soft, adjustable fill light for selfies, with a small preview window for framing; the same app includes a makeup mirror mode and a full-screen lamp.</dd>
+      <dt>Free tier</dt><dd>Free to download: the three core modes (Selfie, Mirror and Lamp), the first three color temperature presets, single shots with the countdown off, picking keepers in the in-app tray, saving and basic adjustments.</dd>
+      <dt>Pro</dt><dd>One-time purchase (an optional monthly subscription is also available, priced as shown in the app): burst shots, the full 3, 5 and 10 second countdown options, four makeup-effect presets, the dynamic palette, the color picker, the light effects, side light in four directions and HDR. A new install can try every feature for 10 minutes.</dd>
+      <dt>Not included</dt><dd>Still photos only — no video recording, no Live Photos, and no beauty filters, stickers, motion trigger, subject tracking or blink detection.</dd>
+      <dt>Photos and privacy</dt><dd>Photos stay on the device and are only written to the photo library when the user chooses to save them; there is no account and no sign-up. Firebase Crashlytics and Google Analytics for Firebase cover crash reports and limited usage events, never photo contents.</dd>
+      <dt>Ads</dt><dd>No ads and no watermarks.</dd>
+    </dl>
+  </section>
 
   <h2>How to take a selfie with screen fill light</h2>
   <ol class="steps">
