@@ -1,0 +1,391 @@
+{
+  "doc": "slim/docs/paywall-1.0-copy-20261225.md",
+  "item": 674,
+  "paywall_id": "pwffdc90da8275498d",
+  "rc_paywall_rev_seen": 6,
+  "existing_rc_locales": [
+    "ar_SA",
+    "ca",
+    "da",
+    "de_DE",
+    "en_US",
+    "es_ES",
+    "fi",
+    "fr_FR",
+    "hu",
+    "id",
+    "it",
+    "ja",
+    "ko",
+    "nl_NL",
+    "pl",
+    "pt_BR",
+    "ro",
+    "ru",
+    "th",
+    "tr",
+    "uk",
+    "vi",
+    "zh_Hans",
+    "zh_Hant"
+  ],
+  "new_locales": [
+    "zh_HK",
+    "pt_PT"
+  ],
+  "links": {
+    "privacy": "https://www.lababacy.com/slim/privacy/",
+    "support": "https://www.lababacy.com/slim/support/",
+    "terms_eula": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+  },
+  "products": {
+    "entitlement": "slim_pro",
+    "lifetime": "slim_pro_lifetime",
+    "monthly": "slim_pro_monthly"
+  },
+  "constraints": {
+    "title_max_chars": 12,
+    "subtitle_max_chars": 42,
+    "feature_max_chars": 80
+  },
+  "locales": {
+    "en_US": {
+      "title": "Slim Pro",
+      "subtitle": "Find the big files. Shrink to fit.",
+      "features": [
+        "Space Map — see your photos and videos sized by real storage.",
+        "Shrink to fit — pick a resolution or target size, then compress.",
+        "HEIC → JPG — convert HEIC photos to JPG on-device, keeping the original."
+      ],
+      "cta": "Continue",
+      "restore": "Restore Purchases",
+      "terms": "Terms",
+      "privacy": "Privacy"
+    },
+    "ar_SA": {
+      "title": "Slim Pro",
+      "subtitle": "اعثر على الملفات الكبيرة. قلّصها لتناسب.",
+      "features": [
+        "خريطة المساحة — شاهد صورك وفيديوهاتك بحسب حجم مساحتها الحقيقي.",
+        "التصغير ليناسب — اختر الدقة أو الحجم المستهدف ثم اضغط.",
+        "HEIC ← JPG — حوّل صور HEIC إلى JPG على جهازك مع الاحتفاظ بالأصل."
+      ],
+      "cta": "متابعة",
+      "restore": "استعادة المشتريات",
+      "terms": "الشروط",
+      "privacy": "الخصوصية"
+    },
+    "ca": {
+      "title": "Slim Pro",
+      "subtitle": "Troba els fitxers grans. Redueix-los.",
+      "features": [
+        "Mapa d'espai — mira les fotos i vídeos dimensionats per l'espai real.",
+        "Redueix per encaixar — tria una resolució o una mida objectiu i comprimeix.",
+        "HEIC → JPG — converteix fotos HEIC a JPG al dispositiu, conservant l'original."
+      ],
+      "cta": "Continua",
+      "restore": "Restaura les compres",
+      "terms": "Condicions",
+      "privacy": "Privadesa"
+    },
+    "da": {
+      "title": "Slim Pro",
+      "subtitle": "Find de store filer. Formindsk dem.",
+      "features": [
+        "Pladskort — se dine fotos og videoer målt efter deres reelle lagerplads.",
+        "Formindsk til at passe — vælg en opløsning eller en målstørrelse, og komprimér.",
+        "HEIC → JPG — konvertér HEIC-fotos til JPG på enheden og behold originalen."
+      ],
+      "cta": "Fortsæt",
+      "restore": "Gendan køb",
+      "terms": "Vilkår",
+      "privacy": "Privatliv"
+    },
+    "de_DE": {
+      "title": "Slim Pro",
+      "subtitle": "Finde die großen Dateien. Schrumpfe sie.",
+      "features": [
+        "Speicherkarte — sieh deine Fotos und Videos in ihrer echten Speichergröße.",
+        "Auf Größe schrumpfen — wähle Auflösung oder Zielgröße und komprimiere.",
+        "HEIC → JPG — konvertiere HEIC-Fotos auf dem Gerät zu JPG, das Original bleibt."
+      ],
+      "cta": "Weiter",
+      "restore": "Käufe wiederherstellen",
+      "terms": "Bedingungen",
+      "privacy": "Datenschutz"
+    },
+    "es_ES": {
+      "title": "Slim Pro",
+      "subtitle": "Encuentra los archivos grandes. Redúcelos.",
+      "features": [
+        "Mapa de espacio — mira tus fotos y vídeos dimensionados por su espacio real.",
+        "Reducir para ajustar — elige resolución o tamaño objetivo y comprime.",
+        "HEIC → JPG — convierte HEIC a JPG en el dispositivo y conserva el original."
+      ],
+      "cta": "Continuar",
+      "restore": "Restaurar compras",
+      "terms": "Términos",
+      "privacy": "Privacidad"
+    },
+    "fi": {
+      "title": "Slim Pro",
+      "subtitle": "Löydä suurimmat tiedostot. Pienennä.",
+      "features": [
+        "Tilakartta — näe kuvasi ja videosi todellisen tallennustilan mukaan.",
+        "Pienennä sopivaksi — valitse tarkkuus tai tavoitekoko ja pakkaa.",
+        "HEIC → JPG — muunna HEIC-kuvat JPG:ksi laitteella, alkuperäinen säilyy."
+      ],
+      "cta": "Jatka",
+      "restore": "Palauta ostokset",
+      "terms": "Ehdot",
+      "privacy": "Tietosuoja"
+    },
+    "fr_FR": {
+      "title": "Slim Pro",
+      "subtitle": "Repérez les gros fichiers. Réduisez-les.",
+      "features": [
+        "Carte de l'espace — voyez vos photos et vidéos à leur taille réelle.",
+        "Réduire pour ajuster — choisissez résolution ou taille cible, puis compressez.",
+        "HEIC → JPG — convertissez les photos HEIC sur l'appareil, en gardant l'original."
+      ],
+      "cta": "Continuer",
+      "restore": "Restaurer les achats",
+      "terms": "Conditions",
+      "privacy": "Confidentialité"
+    },
+    "hu": {
+      "title": "Slim Pro",
+      "subtitle": "Találd meg a nagy fájlokat. Zsugorítsd.",
+      "features": [
+        "Térkép — lásd a fotóidat és videóidat a valódi tárhelyük szerint.",
+        "Zsugorítsd mérethez — válassz felbontást vagy célméretet, majd tömöríts.",
+        "HEIC → JPG — alakítsd a HEIC fotókat JPG-vé az eszközön, az eredetit megtartva."
+      ],
+      "cta": "Folytatás",
+      "restore": "Vásárlások visszaállítása",
+      "terms": "Feltételek",
+      "privacy": "Adatvédelem"
+    },
+    "id": {
+      "title": "Slim Pro",
+      "subtitle": "Temukan file besar. Perkecil agar pas.",
+      "features": [
+        "Peta Ruang — lihat foto dan video menurut ukuran penyimpanan aslinya.",
+        "Perkecil sesuai ukuran — pilih resolusi atau ukuran target, lalu kompres.",
+        "HEIC → JPG — ubah foto HEIC ke JPG di perangkat, simpan yang asli."
+      ],
+      "cta": "Lanjutkan",
+      "restore": "Pulihkan pembelian",
+      "terms": "Ketentuan",
+      "privacy": "Privasi"
+    },
+    "it": {
+      "title": "Slim Pro",
+      "subtitle": "Trova i file grandi. Riducili.",
+      "features": [
+        "Mappa spazio — vedi foto e video dimensionati per lo spazio reale.",
+        "Riduci per adattare — scegli risoluzione o dimensione target, poi comprimi.",
+        "HEIC → JPG — converti le foto HEIC in JPG sul dispositivo, tenendo l'originale."
+      ],
+      "cta": "Continua",
+      "restore": "Ripristina acquisti",
+      "terms": "Termini",
+      "privacy": "Privacy"
+    },
+    "ja": {
+      "title": "Slim Pro",
+      "subtitle": "大きいファイルを見つけて、サイズに合わせて縮める。",
+      "features": [
+        "空間マップ — 写真と動画を実際の容量どおりの大きさで表示。",
+        "Shrink to fit — 解像度または目標サイズを選んで圧縮。",
+        "HEIC → JPG — HEIC写真を端末内でJPGに変換、元ファイルはそのまま。"
+      ],
+      "cta": "続ける",
+      "restore": "購入を復元",
+      "terms": "規約",
+      "privacy": "プライバシー"
+    },
+    "ko": {
+      "title": "Slim Pro",
+      "subtitle": "큰 파일을 찾아 크기에 맞게 줄이세요.",
+      "features": [
+        "공간 지도 — 사진과 동영상을 실제 저장 용량 크기로 확인.",
+        "목표 크기로 줄이기 — 해상도나 목표 크기를 고른 뒤 압축.",
+        "HEIC → JPG — 기기에서 HEIC 사진을 JPG로 변환, 원본은 그대로."
+      ],
+      "cta": "계속",
+      "restore": "구매 복원",
+      "terms": "약관",
+      "privacy": "개인정보 처리방침"
+    },
+    "nl_NL": {
+      "title": "Slim Pro",
+      "subtitle": "Vind de grote bestanden. Verklein ze.",
+      "features": [
+        "Ruimtekaart — bekijk je foto's en video's op hun echte opslaggrootte.",
+        "Verklein tot het past — kies een resolutie of doelgrootte en comprimeer.",
+        "HEIC → JPG — converteer HEIC-foto's op het apparaat naar JPG, origineel blijft."
+      ],
+      "cta": "Doorgaan",
+      "restore": "Aankopen herstellen",
+      "terms": "Voorwaarden",
+      "privacy": "Privacy"
+    },
+    "pl": {
+      "title": "Slim Pro",
+      "subtitle": "Znajdź duże pliki. Zmniejsz je.",
+      "features": [
+        "Mapa miejsca — zobacz zdjęcia i filmy w ich rzeczywistym rozmiarze.",
+        "Zmniejsz, aby zmieścić — wybierz rozdzielczość lub rozmiar celu i skompresuj.",
+        "HEIC → JPG — konwertuj zdjęcia HEIC do JPG na urządzeniu, zachowując oryginał."
+      ],
+      "cta": "Kontynuuj",
+      "restore": "Przywróć zakupy",
+      "terms": "Warunki",
+      "privacy": "Prywatność"
+    },
+    "pt_PT": {
+      "title": "Slim Pro",
+      "subtitle": "Encontre os ficheiros grandes. Reduza.",
+      "features": [
+        "Mapa de espaço — veja as suas fotos e vídeos dimensionados pelo espaço real.",
+        "Reduzir para caber — escolha uma resolução ou tamanho objetivo e comprima.",
+        "HEIC → JPG — converta fotos HEIC em JPG no dispositivo, mantendo o original."
+      ],
+      "cta": "Continuar",
+      "restore": "Restaurar compras",
+      "terms": "Termos",
+      "privacy": "Privacidade"
+    },
+    "pt_BR": {
+      "title": "Slim Pro",
+      "subtitle": "Encontre os arquivos grandes. Reduza.",
+      "features": [
+        "Mapa de espaço — veja suas fotos e vídeos dimensionados pelo espaço real.",
+        "Reduzir para caber — escolha uma resolução ou tamanho alvo e comprima.",
+        "HEIC → JPG — converta fotos HEIC em JPG no dispositivo, mantendo o original."
+      ],
+      "cta": "Continuar",
+      "restore": "Restaurar compras",
+      "terms": "Termos",
+      "privacy": "Privacidade"
+    },
+    "ro": {
+      "title": "Slim Pro",
+      "subtitle": "Găsește fișierele mari. Micșorează-le.",
+      "features": [
+        "Hartă spațiu — vezi fotografiile și videoclipurile după spațiul real.",
+        "Micșorează la dimensiune — alege rezoluția sau mărimea țintă și comprimă.",
+        "HEIC → JPG — convertește foto HEIC în JPG pe dispozitiv, păstrând originalul."
+      ],
+      "cta": "Continuă",
+      "restore": "Restaurează achizițiile",
+      "terms": "Termeni",
+      "privacy": "Confidențialitate"
+    },
+    "ru": {
+      "title": "Slim Pro",
+      "subtitle": "Найдите большие файлы. Уменьшите их.",
+      "features": [
+        "Карта памяти — фото и видео в масштабе реального объёма.",
+        "Уменьшить под размер — выберите разрешение или целевой размер и сожмите.",
+        "HEIC → JPG — конвертируйте фото HEIC в JPG на устройстве, сохраняя оригинал."
+      ],
+      "cta": "Продолжить",
+      "restore": "Восстановить покупки",
+      "terms": "Условия",
+      "privacy": "Конфиденциальность"
+    },
+    "th": {
+      "title": "Slim Pro",
+      "subtitle": "ค้นหาไฟล์ใหญ่ แล้วย่อให้พอดี",
+      "features": [
+        "แผนที่พื้นที่ — ดูรูปและวิดีโอตามขนาดพื้นที่จริง",
+        "ย่อให้พอดี — เลือกความละเอียดหรือขนาดเป้าหมาย แล้วบีบอัด",
+        "HEIC → JPG — แปลงรูป HEIC เป็น JPG บนอุปกรณ์ โดยเก็บต้นฉบับไว้"
+      ],
+      "cta": "ดำเนินการต่อ",
+      "restore": "กู้คืนการซื้อ",
+      "terms": "ข้อกำหนด",
+      "privacy": "ความเป็นส่วนตัว"
+    },
+    "tr": {
+      "title": "Slim Pro",
+      "subtitle": "Büyük dosyaları bulun. Küçültün.",
+      "features": [
+        "Alan haritası — fotoğraf ve videolarınızı gerçek depolama boyutuyla görün.",
+        "Sığacak şekilde küçült — çözünürlük veya hedef boyut seçin, sonra sıkıştırın.",
+        "HEIC → JPG — HEIC fotoğrafları cihazda JPG'ye çevirin, orijinali koruyun."
+      ],
+      "cta": "Devam",
+      "restore": "Satın alımları geri yükle",
+      "terms": "Koşullar",
+      "privacy": "Gizlilik"
+    },
+    "uk": {
+      "title": "Slim Pro",
+      "subtitle": "Знайдіть великі файли. Зменшіть їх.",
+      "features": [
+        "Карта пам'яті — фото й відео у масштабі реального обсягу.",
+        "Зменшити під розмір — виберіть роздільність або цільовий розмір і стисніть.",
+        "HEIC → JPG — конвертуйте фото HEIC у JPG на пристрої, зберігаючи оригінал."
+      ],
+      "cta": "Продовжити",
+      "restore": "Відновити покупки",
+      "terms": "Умови",
+      "privacy": "Конфіденційність"
+    },
+    "vi": {
+      "title": "Slim Pro",
+      "subtitle": "Tìm tệp lớn. Thu nhỏ cho vừa.",
+      "features": [
+        "Bản đồ dung lượng — xem ảnh và video theo dung lượng thực.",
+        "Thu nhỏ cho vừa — chọn độ phân giải hoặc kích thước mục tiêu rồi nén.",
+        "HEIC → JPG — chuyển ảnh HEIC sang JPG ngay trên máy, giữ nguyên bản gốc."
+      ],
+      "cta": "Tiếp tục",
+      "restore": "Khôi phục giao dịch mua",
+      "terms": "Điều khoản",
+      "privacy": "Quyền riêng tư"
+    },
+    "zh_Hans": {
+      "title": "Slim Pro",
+      "subtitle": "找出大文件，缩到正好。",
+      "features": [
+        "空间地图 — 每张照片和视频按真实体积大小呈现。",
+        "按目标体积压缩 — 选分辨率或目标大小，再压缩。",
+        "HEIC → JPG — 在设备上把 HEIC 照片转成 JPG，保留原图。"
+      ],
+      "cta": "继续",
+      "restore": "恢复购买",
+      "terms": "条款",
+      "privacy": "隐私"
+    },
+    "zh_Hant": {
+      "title": "Slim Pro",
+      "subtitle": "找出大檔案，縮到剛好。",
+      "features": [
+        "空間地圖 — 每張照片和影片按真實容量大小呈現。",
+        "按目標體積壓縮 — 選解析度或目標大小，再壓縮。",
+        "HEIC → JPG — 在裝置上把 HEIC 照片轉成 JPG，保留原圖。"
+      ],
+      "cta": "繼續",
+      "restore": "恢復購買",
+      "terms": "條款",
+      "privacy": "隱私"
+    },
+    "zh_HK": {
+      "title": "Slim Pro",
+      "subtitle": "找出大檔案，縮到剛剛好。",
+      "features": [
+        "空間地圖 — 每張相片和影片按真實容量大小呈現。",
+        "按目標體積壓縮 — 選解像度或目標大小，再壓縮。",
+        "HEIC → JPG — 在裝置上把 HEIC 相片轉成 JPG，保留原檔。"
+      ],
+      "cta": "繼續",
+      "restore": "恢復購買",
+      "terms": "條款",
+      "privacy": "私隱"
+    }
+  }
+}
