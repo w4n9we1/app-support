@@ -1,0 +1,7457 @@
+{
+ "tool": "aso-tools appstore-keyword-tracker snapshot (apple_gate search bucket)",
+ "captured_local": "2026-12-25 (+0800)",
+ "note": "Top3 compact digest; full snapshots in ~/code/slim-aso-work/snapshots*/ (local, not committed). 261 queries / 260 unique terms (nl opslagruimte queried twice: phase1 + phase2). All queries 0 errors.",
+ "locales": {
+  "en": {
+   "storefront": "us",
+   "lang": "en-US",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: HEIC to JPG & Compress",
+    "subtitle": "Photo, Video, Storage Analyzer",
+    "keywords": "shrink,reduce,size,image,resize,resizer,compressor,cleaner,clean,disk,jpeg,picture,phone"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "heic to jpg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC to JPG Converter - H2JPG",
+       "rating_count": 48,
+       "genre": "Utilities",
+       "track_id": "6748679888"
+      },
+      {
+       "rank": 2,
+       "name": "The Image Converter □",
+       "rating_count": 16743,
+       "genre": "Productivity",
+       "track_id": "860858310"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 173,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "compress video",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Videos & Resize Video",
+       "rating_count": 18262,
+       "genre": "Photo & Video",
+       "track_id": "1473857051"
+      },
+      {
+       "rank": 2,
+       "name": "Video Compress - Shrink Videos",
+       "rating_count": 11610,
+       "genre": "Photo & Video",
+       "track_id": "1163846234"
+      },
+      {
+       "rank": 3,
+       "name": "Video Compressor - HQ Compress",
+       "rating_count": 2233,
+       "genre": "Photo & Video",
+       "track_id": "1546946937"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "photo compressor",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 22737,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Photo Compressor & Resize",
+       "rating_count": 303,
+       "genre": "Utilities",
+       "track_id": "1580297933"
+      },
+      {
+       "rank": 3,
+       "name": "Photo Compress - Shrink Pics",
+       "rating_count": 3544,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "compress photo",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 22737,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Photo Compress - Shrink Pics",
+       "rating_count": 3544,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "Photo Compress - Resize Pics",
+       "rating_count": 23,
+       "genre": "Utilities",
+       "track_id": "1637065889"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "reduce photo size",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 22737,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Image Size",
+       "rating_count": 29842,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 3,
+       "name": "Reduce Photo Size - Resizer",
+       "rating_count": 11,
+       "genre": "Utilities",
+       "track_id": "6749048179"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "storage analyzer",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Diskspace 3",
+       "rating_count": 962,
+       "genre": "Utilities",
+       "track_id": "320605076"
+      },
+      {
+       "rank": 2,
+       "name": "TAME Storage Analyzer",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6773950376"
+      },
+      {
+       "rank": 3,
+       "name": "Cleanup: Phone Storage Cleaner",
+       "rating_count": 797309,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "phone storage",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Phone Storage Cleaner",
+       "rating_count": 797309,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Dropbox: Cloud Storage Backup",
+       "rating_count": 954533,
+       "genre": "Productivity",
+       "track_id": "327630330"
+      },
+      {
+       "rank": 3,
+       "name": "Google Photos: Backup & Edit",
+       "rating_count": 1765599,
+       "genre": "Photo & Video",
+       "track_id": "962194608"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "clean storage",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Phone Storage Cleaner",
+       "rating_count": 797309,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Cleaner Kit - Clean Up Storage",
+       "rating_count": 360289,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      },
+      {
+       "rank": 3,
+       "name": "Swipewipe: Photo Cleaner",
+       "rating_count": 109728,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "resize photo",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Size",
+       "rating_count": 29842,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Square Fit Photo Video Editor",
+       "rating_count": 76814,
+       "genre": "Photo & Video",
+       "track_id": "692998669"
+      },
+      {
+       "rank": 3,
+       "name": "Photo & Picture Resizer",
+       "rating_count": 554,
+       "genre": "Photo & Video",
+       "track_id": "6474303002"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "video compressor",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Videos & Resize Video",
+       "rating_count": 18262,
+       "genre": "Photo & Video",
+       "track_id": "1473857051"
+      },
+      {
+       "rank": 2,
+       "name": "Video Compress - Shrink Videos",
+       "rating_count": 11610,
+       "genre": "Photo & Video",
+       "track_id": "1163846234"
+      },
+      {
+       "rank": 3,
+       "name": "Video Compressor : Save Space",
+       "rating_count": 547,
+       "genre": "Photo & Video",
+       "track_id": "1528281985"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "storage cleaner",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Phone Storage Cleaner",
+       "rating_count": 797309,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Phone Storage Cleaner: Free up",
+       "rating_count": 74247,
+       "genre": "Utilities",
+       "track_id": "6449484412"
+      },
+      {
+       "rank": 3,
+       "name": "Cleaner Kit - Clean Up Storage",
+       "rating_count": 360289,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "shrink photo",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Size",
+       "rating_count": 29842,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 22737,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 3,
+       "name": "Smart Reduce: Photo Shrink",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6763944989"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "disk space",
+     "result_count": 19,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Diskspace 3",
+       "rating_count": 962,
+       "genre": "Utilities",
+       "track_id": "320605076"
+      },
+      {
+       "rank": 2,
+       "name": "Storage Widget - DiskState",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "1384277808"
+      },
+      {
+       "rank": 3,
+       "name": "Disk Space Analyzer & Cleaner",
+       "rating_count": 7,
+       "genre": "Utilities",
+       "track_id": "6569246174"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "jpeg compressor",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 22737,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Compress JPEG",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6505064682"
+      },
+      {
+       "rank": 3,
+       "name": "Resize it - compress any image",
+       "rating_count": 1133,
+       "genre": "Photo & Video",
+       "track_id": "1520370235"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "image compressor",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 22737,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Image Compressor - MB to kB",
+       "rating_count": 53,
+       "genre": "Photo & Video",
+       "track_id": "6477852307"
+      },
+      {
+       "rank": 3,
+       "name": "Resize it - compress any image",
+       "rating_count": 1133,
+       "genre": "Photo & Video",
+       "track_id": "1520370235"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "resizer",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Resizer Free",
+       "rating_count": 86,
+       "genre": "Shopping",
+       "track_id": "824057618"
+      },
+      {
+       "rank": 2,
+       "name": "ReSIZER - Simple Photo Resizer",
+       "rating_count": 29,
+       "genre": "Photo & Video",
+       "track_id": "1388705112"
+      },
+      {
+       "rank": 3,
+       "name": "Image Size",
+       "rating_count": 29842,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "photo shrinker",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Size",
+       "rating_count": 29842,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 22737,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 3,
+       "name": "Resize it - compress any image",
+       "rating_count": 1133,
+       "genre": "Photo & Video",
+       "track_id": "1520370235"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "picture compressor",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 22737,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Photo Compress - Shrink Pics",
+       "rating_count": 3544,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "Resize it - compress any image",
+       "rating_count": 1133,
+       "genre": "Photo & Video",
+       "track_id": "1520370235"
+      }
+     ]
+    }
+   ]
+  },
+  "ar": {
+   "storefront": "sa",
+   "lang": "ar-SA",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: مساحة التخزين والضغط",
+    "subtitle": "ضغط الصور والفيديو وHEIC/JPG",
+    "keywords": "تنظيف,تقليل,حجم,تحويل,محلل,هاتف,ضاغط"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "ضغط الصور",
+     "result_count": 17,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "ضغط الصور - تقليل الحجم بسرعة",
+       "rating_count": 20,
+       "genre": "Photo & Video",
+       "track_id": "6760584851"
+      },
+      {
+       "rank": 2,
+       "name": "ضغط الصور - تقليل حجم الصورة",
+       "rating_count": 123,
+       "genre": "Photo & Video",
+       "track_id": "6479244987"
+      },
+      {
+       "rank": 3,
+       "name": "ضغط فيديو وصور - تصغير الحجم",
+       "rating_count": 100,
+       "genre": "Photo & Video",
+       "track_id": "1219760598"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "ضغط الفيديو",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "ضغط الفيديو",
+       "rating_count": 3961,
+       "genre": "Photo & Video",
+       "track_id": "1226266279"
+      },
+      {
+       "rank": 2,
+       "name": "ضغط فيديو وصور - تصغير الحجم",
+       "rating_count": 100,
+       "genre": "Photo & Video",
+       "track_id": "1219760598"
+      },
+      {
+       "rank": 3,
+       "name": "إدارة الملفات (حمّل)",
+       "rating_count": 759628,
+       "genre": "Photo & Video",
+       "track_id": "1137509279"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "تحويل heic إلى jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "تحويل HEIC إلى JPG",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6444632087"
+      },
+      {
+       "rank": 2,
+       "name": "تحويل الصور إلى JPG HEIC PNG",
+       "rating_count": 41,
+       "genre": "Utilities",
+       "track_id": "6504264114"
+      },
+      {
+       "rank": 3,
+       "name": "محول الصور - تحويل إلى ملف PDF",
+       "rating_count": 549,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "تقليل حجم الصور",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "ضغط الصور - تقليل حجم الصورة",
+       "rating_count": 123,
+       "genre": "Photo & Video",
+       "track_id": "6479244987"
+      },
+      {
+       "rank": 2,
+       "name": "حجم الصورة - مقاس الصورة",
+       "rating_count": 2263,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 3,
+       "name": "ضاغط الفيديو والصور",
+       "rating_count": 1332,
+       "genre": "Productivity",
+       "track_id": "1232910576"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "مساحة التخزين",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "TeraBox: 1TB سحابي & مساحة AI",
+       "rating_count": 9286,
+       "genre": "Productivity",
+       "track_id": "1509453185"
+      },
+      {
+       "rank": 2,
+       "name": "Cleanup: تنظيف مساحة الهاتف",
+       "rating_count": 44303,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 3,
+       "name": "Phone Cleaner - تنظيف الايفون",
+       "rating_count": 1886,
+       "genre": "Utilities",
+       "track_id": "1539633825"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "تنظيف الصور",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "‫Snapseed: محرّر الصور، كاميرا",
+       "rating_count": 2916,
+       "genre": "Photo & Video",
+       "track_id": "439438619"
+      },
+      {
+       "rank": 2,
+       "name": "Photo Retouch:تعديل الصور مسح",
+       "rating_count": 38277,
+       "genre": "Photo & Video",
+       "track_id": "1230394683"
+      },
+      {
+       "rank": 3,
+       "name": "Cleanup: تنظيف مساحة الهاتف",
+       "rating_count": 44303,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "محلل التخزين",
+     "result_count": 3,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "TAME محلل تخزين الآيفون",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6773950376"
+      },
+      {
+       "rank": 2,
+       "name": "Universal Speed Test",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6784457198"
+      },
+      {
+       "rank": 3,
+       "name": "Reclaimer",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6803055383"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "ضاغط الصور",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "ضغط الصور - تقليل حجم الصورة",
+       "rating_count": 123,
+       "genre": "Photo & Video",
+       "track_id": "6479244987"
+      },
+      {
+       "rank": 2,
+       "name": "ضاغط الصور",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6450483619"
+      },
+      {
+       "rank": 3,
+       "name": "ضاغط الفيديو والصور",
+       "rating_count": 1332,
+       "genre": "Productivity",
+       "track_id": "1232910576"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "مساحة الهاتف",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: تنظيف مساحة الهاتف",
+       "rating_count": 44303,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "نظف الآن: موفر مساحة الهاتف",
+       "rating_count": 112,
+       "genre": "Utilities",
+       "track_id": "6743194785"
+      },
+      {
+       "rank": 3,
+       "name": "تنظيف مساحة الهاتف - Clearo",
+       "rating_count": 23,
+       "genre": "Utilities",
+       "track_id": "6762054087"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "محول الصور - تحويل إلى ملف PDF",
+       "rating_count": 549,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "محول JPG / PNG",
+       "rating_count": 1749,
+       "genre": "Photo & Video",
+       "track_id": "1616400402"
+      },
+      {
+       "rank": 3,
+       "name": "JPEG-PNG Image file converter",
+       "rating_count": 1718,
+       "genre": "Photo & Video",
+       "track_id": "666317434"
+      }
+     ]
+    }
+   ]
+  },
+  "ca": {
+   "storefront": "es",
+   "lang": "ca-ES",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: espai i comprimir",
+    "subtitle": "Foto, vídeo i HEIC a JPG",
+    "keywords": "emmagatzematge,reduir,mida,netejar,imatge,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "comprimir foto",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compresor de Fotos",
+       "rating_count": 561,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "Compresor de fotos fácil",
+       "rating_count": 45,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      },
+      {
+       "rank": 3,
+       "name": "Compressor de vídeo i foto",
+       "rating_count": 115,
+       "genre": "Productivity",
+       "track_id": "1232910576"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "comprimir vídeo",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Comprimir vídeo - compressió",
+       "rating_count": 3649,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Comprimir vídeo - dividir",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "6443927426"
+      },
+      {
+       "rank": 3,
+       "name": "Comprimir Video y Fotos Master",
+       "rating_count": 207,
+       "genre": "Photo & Video",
+       "track_id": "1133417726"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "reduir mida foto",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Mida d'imatge",
+       "rating_count": 661,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Comprimir vídeo - compressió",
+       "rating_count": 3649,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 3,
+       "name": "Compressor de vídeo i foto",
+       "rating_count": 115,
+       "genre": "Productivity",
+       "track_id": "1232910576"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic a jpg",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Convertidor HEIC a JPG, PNG",
+       "rating_count": 29,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC a JPG - Convertidor",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6670372470"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC a JPG – Media Toolkit",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6842834622"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "emmagatzematge",
+     "result_count": 20,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Optimitzador Emmagatzematge AI",
+       "rating_count": 9,
+       "genre": "Utilities",
+       "track_id": "6740665420"
+      },
+      {
+       "rank": 2,
+       "name": "Netejador d'emmagatzematge Neo",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6746644714"
+      },
+      {
+       "rank": 3,
+       "name": "Google Fotos",
+       "rating_count": 139151,
+       "genre": "Photo & Video",
+       "track_id": "962194608"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "netejar fotos",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Meerabel - Netejar fotos",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "1661178242"
+      },
+      {
+       "rank": 2,
+       "name": "Clear − Netejar fotos i espai",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6471991122"
+      },
+      {
+       "rank": 3,
+       "name": "Netejar Fotos - Swipekit",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749211692"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analitzador d'espai",
+     "result_count": 0,
+     "top3": []
+    },
+    {
+     "phase": 2,
+     "term": "espai d'emmagatzematge",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Google Drive",
+       "rating_count": 848117,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      },
+      {
+       "rank": 2,
+       "name": "GlidePic: Neteja de Galeria",
+       "rating_count": 11,
+       "genre": "Utilities",
+       "track_id": "6742521276"
+      },
+      {
+       "rank": 3,
+       "name": "Allibera espai : Declutta",
+       "rating_count": 9,
+       "genre": "Utilities",
+       "track_id": "6799243408"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "reduir imatge",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Comprimir vídeo - compressió",
+       "rating_count": 3649,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Mida d'imatge",
+       "rating_count": 661,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 3,
+       "name": "Photo Compressor: AI Cleaner",
+       "rating_count": 40,
+       "genre": "Photo & Video",
+       "track_id": "1443290857"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC, JPEG, PNG Image Convert",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6739483345"
+      },
+      {
+       "rank": 2,
+       "name": "Convertir Foto en PDF",
+       "rating_count": 161,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG - Photo Converter",
+       "rating_count": 11,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      }
+     ]
+    }
+   ]
+  },
+  "da": {
+   "storefront": "dk",
+   "lang": "da-DK",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Lagerplads & Komprimer",
+    "subtitle": "Foto, video og HEIC til JPG",
+    "keywords": "billede,formindsk,ryd,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "komprimer foto",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Komprimer foto - mindre filer",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6479244987"
+      },
+      {
+       "rank": 2,
+       "name": "Komprimer Fotos og Videoer",
+       "rating_count": 1,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 3,
+       "name": "Fotokompressor: Komprimér Foto",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "1663674908"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "komprimer video",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Komprimer video - Reducer fil",
+       "rating_count": 26,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Komprimer video: spar plads",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6815807241"
+      },
+      {
+       "rank": 3,
+       "name": "Komprimer video: Frigør plads",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6841648770"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "formindsk billede",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Billedestørrelse",
+       "rating_count": 125,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Konverter: video, billede, lyd",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6774516319"
+      },
+      {
+       "rank": 3,
+       "name": "Billedkompressor",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6450483619"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic til jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC til JPG Konverter",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6444632087"
+      },
+      {
+       "rank": 2,
+       "name": "ConvertMagic: HEIC til JPG",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC til JPG, PNG-konverter",
+       "rating_count": 4,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "lagerplads",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Frigør lagerplads : Declutta",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6799243408"
+      },
+      {
+       "rank": 2,
+       "name": "Google Drev",
+       "rating_count": 74432,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      },
+      {
+       "rank": 3,
+       "name": "Cleaner Kit - Enkel telefon",
+       "rating_count": 1537,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "ryd op for billeder",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "CleanX: Ryd op i dine billeder",
+       "rating_count": 234,
+       "genre": "Utilities",
+       "track_id": "1575903244"
+      },
+      {
+       "rank": 2,
+       "name": "Swipewipe: Ryd Op & Slet",
+       "rating_count": 1325,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      },
+      {
+       "rank": 3,
+       "name": "Picnic: Ryd op i lager",
+       "rating_count": 357,
+       "genre": "Photo & Video",
+       "track_id": "6450713784"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analysér diskplads",
+     "result_count": 0,
+     "top3": []
+    },
+    {
+     "phase": 2,
+     "term": "ryd op i lager",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Ryd op i lager: Master Swiper",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6746409891"
+      },
+      {
+       "rank": 2,
+       "name": "Picnic: Ryd op i lager",
+       "rating_count": 357,
+       "genre": "Photo & Video",
+       "track_id": "6450713784"
+      },
+      {
+       "rank": 3,
+       "name": "Ryd op i lageret - Sweep",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6472656455"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "komprimer billede",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Komprimer billede",
+       "rating_count": 7,
+       "genre": "Graphics & Design",
+       "track_id": "6466155679"
+      },
+      {
+       "rank": 2,
+       "name": "Komprimer billede: Fotos",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6784292558"
+      },
+      {
+       "rank": 3,
+       "name": "Komprimer billede - MB til KB",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6814754172"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Converter: Photo to PDF­",
+       "rating_count": 25,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG - Image Converter",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 1,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      }
+     ]
+    }
+   ]
+  },
+  "de": {
+   "storefront": "de",
+   "lang": "de-DE",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Speicher & Komprimieren",
+    "subtitle": "Foto, Video & HEIC als JPG",
+    "keywords": "analyse,speicherplatz,bild,verkleinern,größe,reinigen,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "foto komprimieren",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Foto Komprimierer",
+       "rating_count": 1500,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "Bildgröße",
+       "rating_count": 3105,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 3,
+       "name": "Foto & Video komprimieren Bild",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "video komprimieren",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Video Komprimierer",
+       "rating_count": 2969,
+       "genre": "Photo & Video",
+       "track_id": "997699744"
+      },
+      {
+       "rank": 2,
+       "name": "Einfacher Video Kompressor",
+       "rating_count": 564,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 3,
+       "name": "Video kompressor - Schrumpfen",
+       "rating_count": 2359,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "fotos verkleinern",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Bildgröße",
+       "rating_count": 3105,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Foto Komprimierer",
+       "rating_count": 1500,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "Fotos und Bilder Verkleinern",
+       "rating_count": 71,
+       "genre": "Photo & Video",
+       "track_id": "6474303002"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic in jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC in JPG – Media Toolkit",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6842834622"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC in JPG: Bilder umwandeln",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6526476383"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC in JPG: Bildkonverter",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6740183966"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "speicherplatz",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Speicher-Reiniger",
+       "rating_count": 37886,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Speicherplatz 3",
+       "rating_count": 6886,
+       "genre": "Utilities",
+       "track_id": "320605076"
+      },
+      {
+       "rank": 3,
+       "name": "Cleaner Kit: Speicher Reinigen",
+       "rating_count": 14083,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "speicher reinigen",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Speicher-Reiniger",
+       "rating_count": 37886,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "AI Cleaner: Speicher Reinigen",
+       "rating_count": 7021,
+       "genre": "Utilities",
+       "track_id": "6448330325"
+      },
+      {
+       "rank": 3,
+       "name": "Cleaner Kit: Speicher Reinigen",
+       "rating_count": 14083,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "speicher analysieren",
+     "result_count": 6,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Roulette-Analyse",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6449939201"
+      },
+      {
+       "rank": 2,
+       "name": "Scanner-Dokumente PDF",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "1080211114"
+      },
+      {
+       "rank": 3,
+       "name": "Speicher Cleaner - Fotoordner",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6839286980"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "speicher analyse",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "OrbitDisk – Speicheranalyse",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6821645213"
+      },
+      {
+       "rank": 2,
+       "name": "FileScope - Speicheranalyse",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6849137168"
+      },
+      {
+       "rank": 3,
+       "name": "Speicher Reiniger & Analyse",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6836788378"
+      }
+     ]
+    },
+    {
+     "phase": 4,
+     "term": "bild komprimieren",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Foto Komprimierer",
+       "rating_count": 1500,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "Bild komprimieren",
+       "rating_count": 10,
+       "genre": "Graphics & Design",
+       "track_id": "6466155679"
+      },
+      {
+       "rank": 3,
+       "name": "Foto & Video komprimieren Bild",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "bildgröße",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Bildgröße",
+       "rating_count": 3105,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Bildgröße ändern: PreciseSize",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6787390598"
+      },
+      {
+       "rank": 3,
+       "name": "Croc Foto: Bildgröße & NoCrop",
+       "rating_count": 16,
+       "genre": "Photo & Video",
+       "track_id": "1634442113"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Bild Konverter: Foto zu PDF",
+       "rating_count": 512,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG - Image Converter",
+       "rating_count": 177,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC, JPEG, PNG Image Convert",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6739483345"
+      }
+     ]
+    }
+   ]
+  },
+  "es": {
+   "storefront": "es",
+   "lang": "es-ES",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Espacio & Compresión",
+    "subtitle": "Foto, vídeo y HEIC a JPG",
+    "keywords": "almacenamiento,comprimir,imagen,reducir,tamaño,limpiar,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "comprimir fotos",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compresor de Fotos",
+       "rating_count": 561,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "iZip –  Zip Unzip Unrar",
+       "rating_count": 14783,
+       "genre": "Utilities",
+       "track_id": "413971331"
+      },
+      {
+       "rank": 3,
+       "name": "Compresor de fotos fácil",
+       "rating_count": 45,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "comprimir video",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compresor de Video Fácil",
+       "rating_count": 471,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 2,
+       "name": "Compresor vídeo - encoger",
+       "rating_count": 3649,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 3,
+       "name": "Panda Video Compress & Convert",
+       "rating_count": 168,
+       "genre": "Photo & Video",
+       "track_id": "6474308896"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "reducir tamaño foto",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compresor de Fotos",
+       "rating_count": 561,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "Tamaño de Foto",
+       "rating_count": 661,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 3,
+       "name": "Reducir el tamaño de la foto",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749048179"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic a jpg",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Convertidor HEIC a JPG, PNG",
+       "rating_count": 29,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC a JPG - Convertidor",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6670372470"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC a JPG – Media Toolkit",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6842834622"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "almacenamiento",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Limpiador de fotos",
+       "rating_count": 38978,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "TeraBox: 1TB en la Nube e IA",
+       "rating_count": 1300,
+       "genre": "Productivity",
+       "track_id": "1509453185"
+      },
+      {
+       "rank": 3,
+       "name": "Limpiador de espacio",
+       "rating_count": 480,
+       "genre": "Utilities",
+       "track_id": "1606185338"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "limpiar fotos",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Swipewipe: Limpiar Fotos",
+       "rating_count": 1176,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      },
+      {
+       "rank": 2,
+       "name": "Cleanup: Limpiador de fotos",
+       "rating_count": 38978,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 3,
+       "name": "Clever Cleaner: Limpiador",
+       "rating_count": 10354,
+       "genre": "Productivity",
+       "track_id": "1666645584"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analizador de almacenamiento",
+     "result_count": 4,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Actividad del Sistema - Widget",
+       "rating_count": 0,
+       "genre": "Reference",
+       "track_id": "1569041296"
+      },
+      {
+       "rank": 2,
+       "name": "Reclaimer",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6803055383"
+      },
+      {
+       "rank": 3,
+       "name": "Felix Cronología y Limpiador",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6834650583"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "espacio de almacenamiento",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Limpiador de fotos",
+       "rating_count": 38978,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "AI Cleaner - Liberar Espacio",
+       "rating_count": 6509,
+       "genre": "Utilities",
+       "track_id": "6448330325"
+      },
+      {
+       "rank": 3,
+       "name": "Movistar Cloud",
+       "rating_count": 25851,
+       "genre": "Productivity",
+       "track_id": "943945251"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "reducir imagen",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Comprimir y Reducir Fotos",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6754252207"
+      },
+      {
+       "rank": 2,
+       "name": "Comprimir vídeo - Reducir foto",
+       "rating_count": 35,
+       "genre": "Productivity",
+       "track_id": "1564226918"
+      },
+      {
+       "rank": 3,
+       "name": "Redimensionar Foto - Reducir",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6759905139"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC, JPEG, PNG Image Convert",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6739483345"
+      },
+      {
+       "rank": 2,
+       "name": "Convertidor de Foto a PDF",
+       "rating_count": 161,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG - Photo Converter",
+       "rating_count": 11,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      }
+     ]
+    }
+   ]
+  },
+  "fi": {
+   "storefront": "fi",
+   "lang": "fi-FI",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Tallennustila & Pakkaa",
+    "subtitle": "Pienennä kuva, video, HEIC JPG",
+    "keywords": "siivoa,levytila,jpeg,kuvat"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "pienennä kuva",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Resize Photo : Pakkaa kuva",
+       "rating_count": 1,
+       "genre": "Graphics & Design",
+       "track_id": "6466155679"
+      },
+      {
+       "rank": 2,
+       "name": "Kompressoi Video ja Kuva",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "1564226918"
+      },
+      {
+       "rank": 3,
+       "name": "Pakkaa video ja pienennä kuvat",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6835169407"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "pienennä video",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Videomuunnin ja pakkaaja",
+       "rating_count": 7,
+       "genre": "Photo & Video",
+       "track_id": "1463931354"
+      },
+      {
+       "rank": 2,
+       "name": "Resize Video Compressor App",
+       "rating_count": 1,
+       "genre": "Productivity",
+       "track_id": "1526976678"
+      },
+      {
+       "rank": 3,
+       "name": "Videopakkaaja - HEVCut",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6737538832"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "pakkaa video",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "ChatGPT",
+       "rating_count": 69881,
+       "genre": "Productivity",
+       "track_id": "6448311069"
+      },
+      {
+       "rank": 2,
+       "name": "Messenger",
+       "rating_count": 33804,
+       "genre": "Social Networking",
+       "track_id": "454638411"
+      },
+      {
+       "rank": 3,
+       "name": "Pakkaa Video - Pienenna Kokoa",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6817706772"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC-JPG-Muunnin",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6444632087"
+      },
+      {
+       "rank": 2,
+       "name": "Image Converter: HEIC/JPG/PDF",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "1629631133"
+      },
+      {
+       "rank": 3,
+       "name": "Image Converter: HEIC-JPG-PNG",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "1671601889"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "tallennustila",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Puhelimen Puhdistin",
+       "rating_count": 2439,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Google Drive – verkossa",
+       "rating_count": 43344,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      },
+      {
+       "rank": 3,
+       "name": "Google Kuvat",
+       "rating_count": 5582,
+       "genre": "Photo & Video",
+       "track_id": "962194608"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "levytila",
+     "result_count": 2,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Video Compressor - Reduce size",
+       "rating_count": 10,
+       "genre": "Photo & Video",
+       "track_id": "1135183644"
+      },
+      {
+       "rank": 2,
+       "name": "QuickExplorer - Tiedostot",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "1438535411"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "siivoa kuvat",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "GlidePic: Siivoa Kuvat",
+       "rating_count": 8,
+       "genre": "Utilities",
+       "track_id": "6742521276"
+      },
+      {
+       "rank": 2,
+       "name": "Meerabel – Siivoa kuvat",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "1661178242"
+      },
+      {
+       "rank": 3,
+       "name": "Picalune – Siivoa Kuvat",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6754751345"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "pakkaa kuva",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Pakkaa Kuvat ja Videot",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6752822511"
+      },
+      {
+       "rank": 2,
+       "name": "Pakkaa kuva - MB:stä KB:hen",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6814754172"
+      },
+      {
+       "rank": 3,
+       "name": "Resize Photo : Pakkaa kuva",
+       "rating_count": 1,
+       "genre": "Graphics & Design",
+       "track_id": "6466155679"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Converter: Photo to PDF",
+       "rating_count": 12,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 3,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG - Convert to jpg",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6443579068"
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "storefront": "fr",
+   "lang": "fr-FR",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim : Espace & Compression",
+    "subtitle": "Photo, vidéo et HEIC en JPG",
+    "keywords": "stockage,analyseur,comprimer,image,réduire,taille,nettoyer,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "comprimer photo",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "TidyByte: Photo Cleaner",
+       "rating_count": 18,
+       "genre": "Utilities",
+       "track_id": "6775769763"
+      },
+      {
+       "rank": 2,
+       "name": "Compresser Photos & Images",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6748318959"
+      },
+      {
+       "rank": 3,
+       "name": "Compression Vidéo Facile",
+       "rating_count": 211,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "comprimer vidéo",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compression Vidéo Facile",
+       "rating_count": 211,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 2,
+       "name": "compresser video + redim image",
+       "rating_count": 14,
+       "genre": "Photo & Video",
+       "track_id": "1613454871"
+      },
+      {
+       "rank": 3,
+       "name": "Comprimer vidéos - OneShrink",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6801810512"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "réduire taille photo",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compression Photo",
+       "rating_count": 1891,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "Taille de l'image",
+       "rating_count": 1813,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 3,
+       "name": "Compresser Photo Vidéo Réduire",
+       "rating_count": 3,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic en jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC en JPG: Convertir Photo",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6745947484"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC en JPG - HEICase",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6758073761"
+      },
+      {
+       "rank": 3,
+       "name": "Convertisseur HEIC en JPG, PNG",
+       "rating_count": 21,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "stockage",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Nettoyeur de stockage",
+       "rating_count": 52930,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Cleaner Kit: Nettoyage iPhone",
+       "rating_count": 21037,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      },
+      {
+       "rank": 3,
+       "name": "Swipewipe: Nettoyer Photos",
+       "rating_count": 8883,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "nettoyer photos",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Swipewipe: Nettoyer Photos",
+       "rating_count": 8883,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      },
+      {
+       "rank": 2,
+       "name": "Cleanup: Nettoyeur de stockage",
+       "rating_count": 52930,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 3,
+       "name": "AI Cleaner: Nettoyage iPhone",
+       "rating_count": 9597,
+       "genre": "Utilities",
+       "track_id": "6448330325"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analyseur de stockage",
+     "result_count": 2,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Telefoonreiniger・Schone Opslag",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6748825183"
+      },
+      {
+       "rank": 2,
+       "name": "Tidywake: Analyse du stockage",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6823144010"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "espace de stockage",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Libérer de l'espace : Declutta",
+       "rating_count": 24,
+       "genre": "Utilities",
+       "track_id": "6799243408"
+      },
+      {
+       "rank": 2,
+       "name": "Nettoyage Phone: Photo Cleaner",
+       "rating_count": 1829,
+       "genre": "Utilities",
+       "track_id": "1539633825"
+      },
+      {
+       "rank": 3,
+       "name": "Swipewipe: Nettoyer Photos",
+       "rating_count": 8883,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "réduire image",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Taille de l'image",
+       "rating_count": 1813,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Compresser l'image",
+       "rating_count": 8,
+       "genre": "Graphics & Design",
+       "track_id": "6466155679"
+      },
+      {
+       "rank": 3,
+       "name": "Compression Photo",
+       "rating_count": 1891,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Convertir des Photos en PDF­",
+       "rating_count": 642,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "Converter JPEG PNG HEIC",
+       "rating_count": 495,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 38,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      }
+     ]
+    }
+   ]
+  },
+  "hu": {
+   "storefront": "hu",
+   "lang": "hu-HU",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Tárhely és tömörítés",
+    "subtitle": "Fotó, videó és HEIC JPG-be",
+    "keywords": "kép,kicsinyít,tisztítás,elemzés,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "fotó tömörítés",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Fotó tömörítés: PREON",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6738059871"
+      },
+      {
+       "rank": 2,
+       "name": "Fotó tömörítés - Image Tool",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6836047533"
+      },
+      {
+       "rank": 3,
+       "name": "Fotó Tömörítés & Átméretezés",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6754252207"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "videó tömörítés",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Top Compressor-Videó tömörítés",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "1569150544"
+      },
+      {
+       "rank": 2,
+       "name": "Fotó és videó tömörítés",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 3,
+       "name": "Minőségi Videó Tömörítés",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6753628704"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "kép kicsinyítése",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Fotóméret - Kép átméretezés",
+       "rating_count": 3,
+       "genre": "Photo & Video",
+       "track_id": "6627341295"
+      },
+      {
+       "rank": 2,
+       "name": "Kép tömörítő",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6450483619"
+      },
+      {
+       "rank": 3,
+       "name": "Videó és kép tömörítés",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6835169407"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC & PDF to JPG Converter",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6714468993"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC konverter HEIC JPG PDF",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6479350447"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC-JPG Konverter",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6444632087"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "tárhely",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Telefon Tisztító",
+       "rating_count": 3048,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Tiszta Tárhely - Fotó Tisztító",
+       "rating_count": 15,
+       "genre": "Utilities",
+       "track_id": "6502403488"
+      },
+      {
+       "rank": 3,
+       "name": "Google Drive",
+       "rating_count": 132289,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "fotó tisztítás",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Fotó tisztítás & javítás",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "1645218477"
+      },
+      {
+       "rank": 2,
+       "name": "Fotó Tisztítás: Okos Album",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6756476488"
+      },
+      {
+       "rank": 3,
+       "name": "Photo Recovery: tisztítás",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6743688560"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "tárhely elemzés",
+     "result_count": 1,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "TidyHero: Fotó Tisztító",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749661137"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Converter: Photo to PDF",
+       "rating_count": 34,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 7,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG - Image Converter",
+       "rating_count": 24,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      }
+     ]
+    }
+   ]
+  },
+  "id": {
+   "storefront": "id",
+   "lang": "id-ID",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Penyimpanan & Kompres",
+    "subtitle": "Foto, video & HEIC ke JPG",
+    "keywords": "analisis,gambar,perkecil,ukuran,bersihkan,galeri,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "kompres foto",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 7111,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "CamScanner - PDF Scanner App",
+       "rating_count": 465243,
+       "genre": "Productivity",
+       "track_id": "388627783"
+      },
+      {
+       "rank": 3,
+       "name": "Kompres Foto - MB ke KB",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6814754172"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "kompres video",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Kompres video - Kurangi ukuran",
+       "rating_count": 5302,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Compress Videos & Resize Video",
+       "rating_count": 11381,
+       "genre": "Photo & Video",
+       "track_id": "1473857051"
+      },
+      {
+       "rank": 3,
+       "name": "Panda Video Compress & Convert",
+       "rating_count": 2424,
+       "genre": "Photo & Video",
+       "track_id": "6474308896"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "perkecil ukuran foto",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 7111,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Kompres Foto & Perkecil Ukuran",
+       "rating_count": 22,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      },
+      {
+       "rank": 3,
+       "name": "Perkecil Ukuran Foto & Gambar",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6754252207"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic ke jpg",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Pengonversi HEIC ke JPG, PNG",
+       "rating_count": 4,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC ke JPG - HEICase",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6758073761"
+      },
+      {
+       "rank": 3,
+       "name": "Image Converter - JPG PNG HEIC",
+       "rating_count": 70,
+       "genre": "Photo & Video",
+       "track_id": "1514311815"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "penyimpanan",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "TeraBox: 1TB Cloud & Ruang AI",
+       "rating_count": 14692,
+       "genre": "Productivity",
+       "track_id": "1509453185"
+      },
+      {
+       "rank": 2,
+       "name": "Cleanup: Pembersih Penyimpanan",
+       "rating_count": 34931,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 3,
+       "name": "Google Drive – penyimpanan",
+       "rating_count": 928476,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "bersihkan galeri",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "CleanX: Pembersih Galeri Foto",
+       "rating_count": 520,
+       "genre": "Utilities",
+       "track_id": "1575903244"
+      },
+      {
+       "rank": 2,
+       "name": "Swiper Bersihkan Galeri Anda",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6444962049"
+      },
+      {
+       "rank": 3,
+       "name": "Swipeo – Bersihkan Galeri Foto",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6758884214"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analisis penyimpanan",
+     "result_count": 6,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleaner AI: Free Up Space",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6801943985"
+      },
+      {
+       "rank": 2,
+       "name": "Pembersih Utama",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6742837391"
+      },
+      {
+       "rank": 3,
+       "name": "TidyHero: AI Cleaner",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749661137"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "kompres gambar",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 7111,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Kompres Foto - MB ke KB",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6814754172"
+      },
+      {
+       "rank": 3,
+       "name": "Kompres Foto & Perkecil Ukuran",
+       "rating_count": 22,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Converter: JPG to PDF",
+       "rating_count": 169,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG - Image Converter",
+       "rating_count": 20,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      },
+      {
+       "rank": 3,
+       "name": "JPEG-PNG Image file converter",
+       "rating_count": 1081,
+       "genre": "Photo & Video",
+       "track_id": "666317434"
+      }
+     ]
+    }
+   ]
+  },
+  "it": {
+   "storefront": "it",
+   "lang": "it-IT",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Spazio & Comprimi",
+    "subtitle": "Foto, video e HEIC in JPG",
+    "keywords": "comprimere,analizzatore,ridurre,dimensione,pulire,immagine,pulizia,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "comprimere foto",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Foto Compress: Comprimere foto",
+       "rating_count": 1015,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "CamScanner - PDF Scanner App",
+       "rating_count": 125648,
+       "genre": "Productivity",
+       "track_id": "388627783"
+      },
+      {
+       "rank": 3,
+       "name": "Comprimi Foto: Compressore",
+       "rating_count": 11,
+       "genre": "Photo & Video",
+       "track_id": "1663674908"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "comprimere video",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compressore video - ridurre",
+       "rating_count": 3434,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Compressione Video Facile",
+       "rating_count": 306,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 3,
+       "name": "Comprimere Video e Foto Master",
+       "rating_count": 222,
+       "genre": "Photo & Video",
+       "track_id": "1133417726"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "ridurre dimensione foto",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Dimensione Immagine",
+       "rating_count": 790,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Compressore video - ridurre",
+       "rating_count": 3434,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 3,
+       "name": "Comprimere Video e Foto Master",
+       "rating_count": 222,
+       "genre": "Photo & Video",
+       "track_id": "1133417726"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic in jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Convertitore HEIC in JPG PNG",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6762187814"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC in JPG - HEICase",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6758073761"
+      },
+      {
+       "rank": 3,
+       "name": "Convertitore HEIC in JPG, PDF",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6526476383"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "spazio di archiviazione",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Swipewipe: Pulizia Foto",
+       "rating_count": 1351,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      },
+      {
+       "rank": 2,
+       "name": "Google Drive – archiviazione",
+       "rating_count": 606459,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      },
+      {
+       "rank": 3,
+       "name": "Spazio 3",
+       "rating_count": 8151,
+       "genre": "Utilities",
+       "track_id": "320605076"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "pulire foto",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Ritocco foto - Rimuovi oggetti",
+       "rating_count": 404,
+       "genre": "Photo & Video",
+       "track_id": "1401230441"
+      },
+      {
+       "rank": 2,
+       "name": "Swipewipe: Pulizia Foto",
+       "rating_count": 1351,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      },
+      {
+       "rank": 3,
+       "name": "Rripristinare vecchie foto",
+       "rating_count": 9,
+       "genre": "Photo & Video",
+       "track_id": "1585514241"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analizzatore di spazio",
+     "result_count": 2,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Felix Cronologia & Pulizia",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6834650583"
+      },
+      {
+       "rank": 2,
+       "name": "Reclaimer",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6803055383"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "ridurre immagine",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Dimensione Immagine",
+       "rating_count": 790,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Ridimensionatore di Immagini.",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6759905139"
+      },
+      {
+       "rank": 3,
+       "name": "Comprimi immagine",
+       "rating_count": 2,
+       "genre": "Graphics & Design",
+       "track_id": "6466155679"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "pulizia foto",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Swipewipe: Pulizia Foto",
+       "rating_count": 1351,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      },
+      {
+       "rank": 2,
+       "name": "Cleanup: Pulizia del telefono",
+       "rating_count": 35593,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 3,
+       "name": "Slidebox: Pulizia Foto",
+       "rating_count": 556,
+       "genre": "Photo & Video",
+       "track_id": "984305203"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Convertitore di Foto in PDF",
+       "rating_count": 670,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 15,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG - Image Converter",
+       "rating_count": 13,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      }
+     ]
+    }
+   ]
+  },
+  "ja": {
+   "storefront": "jp",
+   "lang": "ja-JP",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim - 写真と動画の圧縮・縮小",
+    "subtitle": "HEIC JPG変換・容量削減",
+    "keywords": "ストレージ,空き容量,画像,整理,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "写真 圧縮",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "画像圧縮・動画圧縮・写真圧縮で空き容量を増やすリサイズ圧縮",
+       "rating_count": 3409,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 2,
+       "name": "かんたん写真圧縮 - まとめてサイズを小さく・容量削減",
+       "rating_count": 3401,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      },
+      {
+       "rank": 3,
+       "name": "かんたん動画圧縮 - リサイズやファイル形式の変換",
+       "rating_count": 16543,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "動画 圧縮",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "かんたん動画圧縮 - リサイズやファイル形式の変換",
+       "rating_count": 16543,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 2,
+       "name": "動画やビデオを圧縮 - 動画サイズを小さくする,写真画像縮小",
+       "rating_count": 11320,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 3,
+       "name": "かんたん動画圧縮 - 動画サイズを小さくする",
+       "rating_count": 6,
+       "genre": "Photo & Video",
+       "track_id": "1672816304"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "写真 縮小",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "画像サイズ",
+       "rating_count": 14233,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "写真リサイズ 画像サイズ変更 & 縮小アプリ",
+       "rating_count": 4509,
+       "genre": "Photo & Video",
+       "track_id": "1591039447"
+      },
+      {
+       "rank": 3,
+       "name": "画像圧縮・動画圧縮・写真圧縮で空き容量を増やすリサイズ圧縮",
+       "rating_count": 3409,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic jpg 変換",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "JPEG - PNG 変換 〜画像フォーマットを変換",
+       "rating_count": 20953,
+       "genre": "Photo & Video",
+       "track_id": "666317434"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC JPG 変換",
+       "rating_count": 5,
+       "genre": "Photo & Video",
+       "track_id": "6792057707"
+      },
+      {
+       "rank": 3,
+       "name": "写真リサイズ - 画像圧縮・画像サイズ変更・容量削減アプリ",
+       "rating_count": 765,
+       "genre": "Photo & Video",
+       "track_id": "1601071395"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "ストレージ 分析",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Device Kit: スマホの発熱・温度チェック",
+       "rating_count": 31,
+       "genre": "Utilities",
+       "track_id": "6761011882"
+      },
+      {
+       "rank": 2,
+       "name": "バッテリー分析：充電・端末診断",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6815969457"
+      },
+      {
+       "rank": 3,
+       "name": "ストレージ空き容量を増やす",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6476279432"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "写真 整理",
+     "result_count": 20,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup：スマホ写真をかんたん整理！",
+       "rating_count": 30160,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "SwipeNow - 写真整理アプリ",
+       "rating_count": 120,
+       "genre": "Productivity",
+       "track_id": "6737981598"
+      },
+      {
+       "rank": 3,
+       "name": "簡単写真整理: スワイプで写真削除",
+       "rating_count": 23,
+       "genre": "Utilities",
+       "track_id": "6785927373"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "容量 削減",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "画像圧縮・動画圧縮・写真圧縮で空き容量を増やすリサイズ圧縮",
+       "rating_count": 3409,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 2,
+       "name": "クリーナー - 写真整理, ストレージ容量を掃除",
+       "rating_count": 2014,
+       "genre": "Utilities",
+       "track_id": "1539633825"
+      },
+      {
+       "rank": 3,
+       "name": "動画と写真の容量削減 - ストレージを整理して節約",
+       "rating_count": 3,
+       "genre": "Utilities",
+       "track_id": "6747968610"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "写真圧縮",
+     "result_count": 20,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "画像圧縮・動画圧縮・写真圧縮で空き容量を増やすリサイズ圧縮",
+       "rating_count": 3409,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 2,
+       "name": "かんたん写真圧縮 - まとめてサイズを小さく・容量削減",
+       "rating_count": 3401,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      },
+      {
+       "rank": 3,
+       "name": "写真圧縮‐画像のサイズを減らし",
+       "rating_count": 2370,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "空き容量",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup：スマホ写真をかんたん整理！",
+       "rating_count": 30160,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "クリーンアップマスター - スマートクリーナー",
+       "rating_count": 44661,
+       "genre": "Productivity",
+       "track_id": "1557617686"
+      },
+      {
+       "rank": 3,
+       "name": "容量を軽くするアプリ - フォトヘルパー",
+       "rating_count": 40,
+       "genre": "Utilities",
+       "track_id": "6747630010"
+      }
+     ]
+    },
+    {
+     "phase": 4,
+     "term": "画像 圧縮",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "画像圧縮・動画圧縮・写真圧縮で空き容量を増やすリサイズ圧縮",
+       "rating_count": 3409,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 2,
+       "name": "かんたん写真圧縮 - まとめてサイズを小さく・容量削減",
+       "rating_count": 3401,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      },
+      {
+       "rank": 3,
+       "name": "画像サイズ",
+       "rating_count": 14233,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "JPEG - PNG 変換 〜画像フォーマットを変換",
+       "rating_count": 20953,
+       "genre": "Photo & Video",
+       "track_id": "666317434"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC, JPEG, PNG Image Convert",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6739483345"
+      },
+      {
+       "rank": 3,
+       "name": "簡単写真変換：画像形式変換/HEIC/JPEG/PNG",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6778912613"
+      }
+     ]
+    }
+   ]
+  },
+  "ko": {
+   "storefront": "kr",
+   "lang": "ko-KR",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: 사진·동영상 압축",
+    "subtitle": "HEIC JPG 변환·용량 줄이기",
+    "keywords": "저장공간,이미지 크기,사진 정리,공간 정리,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "사진 압축",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "사진압축 - 사진용량 줄이기",
+       "rating_count": 175,
+       "genre": "Photo & Video",
+       "track_id": "6479244987"
+      },
+      {
+       "rank": 2,
+       "name": "사진 압축기 - 이미지 사이즈 축소",
+       "rating_count": 981,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "Unzip - Zip압박 붕대 Unrar압축 해제",
+       "rating_count": 27349,
+       "genre": "Productivity",
+       "track_id": "1281374098"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "동영상 압축",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "비디오 압축기 - 비디오 압축,파일 크기 줄이다",
+       "rating_count": 5101,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "동영상 압축 - 영상 용량 줄이기",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6761379721"
+      },
+      {
+       "rank": 3,
+       "name": "간편한 동영상 압축 - 영화 크기 조정",
+       "rating_count": 237,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "사진 줄이기",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "이미지 사이즈",
+       "rating_count": 3333,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "InstaSize 이미지 크기 조정 및 사진 자르기",
+       "rating_count": 69551,
+       "genre": "Photo & Video",
+       "track_id": "576649830"
+      },
+      {
+       "rank": 3,
+       "name": "Wallpaper Optimizer Lite",
+       "rating_count": 620,
+       "genre": "Photo & Video",
+       "track_id": "716442125"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic jpg 변환",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC JPG 변환",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6792057707"
+      },
+      {
+       "rank": 2,
+       "name": "확장자변환 - 사진 확장자 변경",
+       "rating_count": 2241,
+       "genre": "Utilities",
+       "track_id": "1449960541"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC JPG 변환: Convertly",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6760664949"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "저장공간",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "TeraBox: 1TB 클라우드 저장소 & AI 공간",
+       "rating_count": 5091,
+       "genre": "Productivity",
+       "track_id": "1509453185"
+      },
+      {
+       "rank": 2,
+       "name": "네이버 MYBOX - NAVER MYBOX",
+       "rating_count": 9537,
+       "genre": "Utilities",
+       "track_id": "585173084"
+      },
+      {
+       "rank": 3,
+       "name": "Cleanup: 핸드폰 저장 공간 정리",
+       "rating_count": 4757,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "사진 정리",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Slidebox: 사진 정리 앱",
+       "rating_count": 24499,
+       "genre": "Photo & Video",
+       "track_id": "984305203"
+      },
+      {
+       "rank": 2,
+       "name": "사진청소기 - 사진정리, 클린업, 압축",
+       "rating_count": 5933,
+       "genre": "Utilities",
+       "track_id": "926090192"
+      },
+      {
+       "rank": 3,
+       "name": "ALPACA - 앨범의 사진을 간단 정리 삭제하여 용량 확보하기",
+       "rating_count": 9333,
+       "genre": "Productivity",
+       "track_id": "934444072"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "용량 줄이기",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "사진압축 - 사진용량 줄이기",
+       "rating_count": 175,
+       "genre": "Photo & Video",
+       "track_id": "6479244987"
+      },
+      {
+       "rank": 2,
+       "name": "비디오 압축기 - 비디오 압축,파일 크기 줄이다",
+       "rating_count": 5101,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 3,
+       "name": "Velo - 사진 용량 줄이기, 동영상 압축",
+       "rating_count": 17,
+       "genre": "Photo & Video",
+       "track_id": "6761406266"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "이미지 크기",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "이미지 사이즈",
+       "rating_count": 3333,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "이미지 크기 - 사진 압축 및 크기 조정 및 포맷 변환",
+       "rating_count": 242,
+       "genre": "Photo & Video",
+       "track_id": "1347605620"
+      },
+      {
+       "rank": 3,
+       "name": "InstaSize 이미지 크기 조정 및 사진 자르기",
+       "rating_count": 69551,
+       "genre": "Photo & Video",
+       "track_id": "576649830"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "공간 정리",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: 핸드폰 저장 공간 정리",
+       "rating_count": 4757,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Cleaner Kit - 사진, 휴대폰 정리, 청소",
+       "rating_count": 8453,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      },
+      {
+       "rank": 3,
+       "name": "Clean upup - AI 휴대폰 공간 정리 전문가",
+       "rating_count": 3,
+       "genre": "Utilities",
+       "track_id": "6751278403"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "이미지 변환기: 사진을 PDF 파일 확장자로 변환",
+       "rating_count": 1425,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "이미지 변환 JPG 변환 PNG HEIC JPEG",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6478107897"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC, JPEG, PNG Image Convert",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6739483345"
+      }
+     ]
+    }
+   ]
+  },
+  "nl": {
+   "storefront": "nl",
+   "lang": "nl-NL",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Opslag & Comprimeren",
+    "subtitle": "Foto, video & HEIC naar JPG",
+    "keywords": "verkleinen,grootte,opschonen,afbeelding,opslagruimte,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "foto comprimeren",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Comprimeer & Verklein Foto's",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6754252207"
+      },
+      {
+       "rank": 2,
+       "name": "Fotocompressie - verkleinen",
+       "rating_count": 11,
+       "genre": "Photo & Video",
+       "track_id": "6479244987"
+      },
+      {
+       "rank": 3,
+       "name": "Foto Verkleinen & Comprimeren",
+       "rating_count": 2,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "video comprimeren",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Videos & Resize Video",
+       "rating_count": 399,
+       "genre": "Photo & Video",
+       "track_id": "1473857051"
+      },
+      {
+       "rank": 2,
+       "name": "Video Compressor - Resize",
+       "rating_count": 37,
+       "genre": "Photo & Video",
+       "track_id": "1131513826"
+      },
+      {
+       "rank": 3,
+       "name": "Compressor - video comprimeren",
+       "rating_count": 219,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "foto verkleinen",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Foto Verkleinen",
+       "rating_count": 60,
+       "genre": "Utilities",
+       "track_id": "1470308526"
+      },
+      {
+       "rank": 2,
+       "name": "Foto Verkleinen & Comprimeren",
+       "rating_count": 2,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      },
+      {
+       "rank": 3,
+       "name": "Foto Grootte",
+       "rating_count": 599,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic naar jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC naar JPG: Foto converter",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6526476383"
+      },
+      {
+       "rank": 2,
+       "name": "ConvertMagic: HEIC naar JPG",
+       "rating_count": 19,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC Converter HEIC naar JPG",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6479350447"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "opslagruimte",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Opslagruimte creëren",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6764253072"
+      },
+      {
+       "rank": 2,
+       "name": "Tidy: Opslagruimte vrijmaken",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6780072586"
+      },
+      {
+       "rank": 3,
+       "name": "SlimPix Opslagruimte Opruimer",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6755850341"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "foto's opschonen",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Foto's opschonen - Swipe",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6833047587"
+      },
+      {
+       "rank": 2,
+       "name": "Cleanup: Telefoon Opschoner",
+       "rating_count": 11155,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 3,
+       "name": "Foto's opschonen: Pure Cleaner",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6753812473"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "opslag analyseren",
+     "result_count": 0,
+     "top3": []
+    },
+    {
+     "phase": 2,
+     "term": "opslagruimte",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Opslagruimte creëren",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6764253072"
+      },
+      {
+       "rank": 2,
+       "name": "Tidy: Opslagruimte vrijmaken",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6780072586"
+      },
+      {
+       "rank": 3,
+       "name": "SlimPix Opslagruimte Opruimer",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6755850341"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "ruimte analyseren",
+     "result_count": 0,
+     "top3": []
+    },
+    {
+     "phase": 4,
+     "term": "afbeelding verkleinen",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Foto verkleinen & afbeeldingen",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6759905139"
+      },
+      {
+       "rank": 2,
+       "name": "Foto Verkleinen",
+       "rating_count": 60,
+       "genre": "Utilities",
+       "track_id": "1470308526"
+      },
+      {
+       "rank": 3,
+       "name": "Resize Everything: Verkleinen",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6834964703"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Converter: Photo to PDF",
+       "rating_count": 121,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG - Image Converter",
+       "rating_count": 9,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      },
+      {
+       "rank": 3,
+       "name": "ConvertMagic: HEIC naar JPG",
+       "rating_count": 19,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "foto grootte",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Foto Grootte",
+       "rating_count": 599,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "InstaSize AI Photo Editor",
+       "rating_count": 4018,
+       "genre": "Photo & Video",
+       "track_id": "576649830"
+      },
+      {
+       "rank": 3,
+       "name": "Fotogrootte - Formaat Wijzigen",
+       "rating_count": 3,
+       "genre": "Photo & Video",
+       "track_id": "6627341295"
+      }
+     ]
+    }
+   ]
+  },
+  "pl": {
+   "storefront": "pl",
+   "lang": "pl-PL",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Miejsce i kompresja",
+    "subtitle": "Zdjęcia, wideo i HEIC do JPG",
+    "keywords": "zmniejsz,czyszczenie,dysk,analiza,zdjęcie,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "kompresja zdjęć",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Kompresja Zdjęć: Obraz & Wideo",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6738575114"
+      },
+      {
+       "rank": 2,
+       "name": "Kompresja zdjęć - mniej MB",
+       "rating_count": 4,
+       "genre": "Photo & Video",
+       "track_id": "6479244987"
+      },
+      {
+       "rank": 3,
+       "name": "Kompresja zdjęć: PREON",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6738059871"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "kompresja wideo",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Kompresja wideo - Resize Video",
+       "rating_count": 67,
+       "genre": "Photo & Video",
+       "track_id": "1131513826"
+      },
+      {
+       "rank": 2,
+       "name": "Konwerter wideo-wyodrębnić mp3",
+       "rating_count": 293,
+       "genre": "Utilities",
+       "track_id": "1294207675"
+      },
+      {
+       "rank": 3,
+       "name": "Kompresuj wideo - kompresja",
+       "rating_count": 78,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "zmniejsz zdjęcie",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Zmniejsz Zdjęcie",
+       "rating_count": 55,
+       "genre": "Photo & Video",
+       "track_id": "6474303002"
+      },
+      {
+       "rank": 2,
+       "name": "Zmniejsz zdjęcie - SizeFit",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6758414464"
+      },
+      {
+       "rank": 3,
+       "name": "Zmniejsz Zdjęcie do KB, KBora",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6808103953"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic na jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC na JPG: Konwerter Zdjęć",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6745947484"
+      },
+      {
+       "rank": 2,
+       "name": "Konwerter HEIC na JPG PNG SVG",
+       "rating_count": 3,
+       "genre": "Productivity",
+       "track_id": "6479350447"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC na JPG - HEICase",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6758073761"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "pamięć",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Gry na pamięć: Memz",
+       "rating_count": 13,
+       "genre": "Games",
+       "track_id": "6736942700"
+      },
+      {
+       "rank": 2,
+       "name": "Memory • Memosy klasyczne",
+       "rating_count": 289,
+       "genre": "Games",
+       "track_id": "502626661"
+      },
+      {
+       "rank": 3,
+       "name": "NeuroNation - Trening Umysłu",
+       "rating_count": 1466,
+       "genre": "Education",
+       "track_id": "821549680"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "czyszczenie pamięci",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup : Wyczyść Telefonu",
+       "rating_count": 10651,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Czyszczenie pamięci: Cleaner",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6787116991"
+      },
+      {
+       "rank": 3,
+       "name": "Czyszczenie Pamięci - CleanLab",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6778906050"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analiza pamięci",
+     "result_count": 1,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Mathy: gra matematyczna",
+       "rating_count": 0,
+       "genre": "Education",
+       "track_id": "6804888736"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "analiza dysku",
+     "result_count": 1,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Reclaimer",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6803055383"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "miejsce na dysku",
+     "result_count": 3,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Kompresja zdjęć i filmów",
+       "rating_count": 1,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 2,
+       "name": "Disk Graph",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "697942581"
+      },
+      {
+       "rank": 3,
+       "name": "Spaceback: Czyszczenie dysku",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6784371775"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Converter: Photo to PDF",
+       "rating_count": 59,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "Konwertuj Zdjęcia JPEG to PDF",
+       "rating_count": 9,
+       "genre": "Productivity",
+       "track_id": "6478107897"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 14,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      }
+     ]
+    }
+   ]
+  },
+  "pt": {
+   "storefront": "pt",
+   "lang": "pt-PT",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Espaço & Compressão",
+    "subtitle": "Foto, vídeo e HEIC para JPG",
+    "keywords": "armazenamento,comprimir,imagem,reduzir,tamanho,limpar,analisar,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "comprimir foto",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compressão de Fotos",
+       "rating_count": 105,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "Compressor de fotos fácil",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      },
+      {
+       "rank": 3,
+       "name": "Compressor de vídeo e foto",
+       "rating_count": 16,
+       "genre": "Productivity",
+       "track_id": "1232910576"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "comprimir vídeo",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Comprimir vídeo - Encolher",
+       "rating_count": 243,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Comprimir Vídeo: Reduzir MB",
+       "rating_count": 7,
+       "genre": "Photo & Video",
+       "track_id": "1528281985"
+      },
+      {
+       "rank": 3,
+       "name": "Compressor de Vídeo Fácil",
+       "rating_count": 47,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "reduzir tamanho foto",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Reduzir o tamanho da foto -",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749048179"
+      },
+      {
+       "rank": 2,
+       "name": "Compressão de Fotos",
+       "rating_count": 105,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "Compressor de fotos fácil",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic para jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC para JPG: Conversor",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      },
+      {
+       "rank": 2,
+       "name": "Conversor HEIC para JPG",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6444632087"
+      },
+      {
+       "rank": 3,
+       "name": "Conversor HEIC para JPG/PNG",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6479350447"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "armazenamento",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup - Limpeza de Fotos",
+       "rating_count": 11280,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Google Drive – armazenamento",
+       "rating_count": 146109,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      },
+      {
+       "rank": 3,
+       "name": "Limpador de espaço",
+       "rating_count": 203,
+       "genre": "Utilities",
+       "track_id": "1606185338"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "limpar fotos",
+     "result_count": 15,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Swipewipe: Limpar Fotos",
+       "rating_count": 434,
+       "genre": "Utilities",
+       "track_id": "1583884012"
+      },
+      {
+       "rank": 2,
+       "name": "Slidebox: Limpeza de Fotos",
+       "rating_count": 111,
+       "genre": "Photo & Video",
+       "track_id": "984305203"
+      },
+      {
+       "rank": 3,
+       "name": "Cleanup - Limpeza de Fotos",
+       "rating_count": 11280,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analisar armazenamento",
+     "result_count": 5,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Limpar Fotos & Comprimir Lote",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6758314516"
+      },
+      {
+       "rank": 2,
+       "name": "Reclaimer",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6803055383"
+      },
+      {
+       "rank": 3,
+       "name": "Felix Cronologia e Limpeza",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6834650583"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "reduzir imagem",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Comprimir Fotos Vídeos Reduzir",
+       "rating_count": 1,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 2,
+       "name": "Compressão de Fotos",
+       "rating_count": 105,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "Reduzir o tamanho da foto -",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749048179"
+      }
+     ]
+    },
+    {
+     "phase": 4,
+     "term": "espaço de armazenamento",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup - Limpeza de Fotos",
+       "rating_count": 11280,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "AI Cleaner: Limpeza de Celular",
+       "rating_count": 2985,
+       "genre": "Utilities",
+       "track_id": "6448330325"
+      },
+      {
+       "rank": 3,
+       "name": "Smart Cleaner ：Limpe o álbum",
+       "rating_count": 93,
+       "genre": "Utilities",
+       "track_id": "6448222268"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Conversor de Foto para PDF",
+       "rating_count": 35,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC para JPG: Conversor",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      }
+     ]
+    }
+   ]
+  },
+  "ro": {
+   "storefront": "ro",
+   "lang": "ro-RO",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Spațiu & Comprimare",
+    "subtitle": "Foto, video și HEIC în JPG",
+    "keywords": "stocare,curățare,micșorare,dimensiune,imagine,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "comprimare foto",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Comprimare Foto: Dimensiune",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6759198561"
+      },
+      {
+       "rank": 2,
+       "name": "Comprimare Foto şi Video",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6752822511"
+      },
+      {
+       "rank": 3,
+       "name": "Comprimare foto și video",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "comprimare video",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Comprimare Video",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6782994158"
+      },
+      {
+       "rank": 2,
+       "name": "Comprimare Video - Micșorare",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6753871586"
+      },
+      {
+       "rank": 3,
+       "name": "Comprimare video: Compresor",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6771756565"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "micșorare dimensiune foto",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Dimensiune Foto - Modificare",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6627341295"
+      },
+      {
+       "rank": 2,
+       "name": "Comprimare Foto: Dimensiune",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6759198561"
+      },
+      {
+       "rank": 3,
+       "name": "Compresie Video și Foto",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "1564226918"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic în jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC în JPG: Convertor foto",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      },
+      {
+       "rank": 2,
+       "name": "Convertor HEIC HEIC în JPG PDF",
+       "rating_count": 2,
+       "genre": "Productivity",
+       "track_id": "6479350447"
+      },
+      {
+       "rank": 3,
+       "name": "Convertor HEIC în JPG, PNG",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "stocare",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Stocard - loyalty card wallet",
+       "rating_count": 13,
+       "genre": "Shopping",
+       "track_id": "6749338079"
+      },
+      {
+       "rank": 2,
+       "name": "SuperCards Carduri Fidelitate",
+       "rating_count": 1292,
+       "genre": "Shopping",
+       "track_id": "6482576688"
+      },
+      {
+       "rank": 3,
+       "name": "Stocard: Store Cards Wallet",
+       "rating_count": 6,
+       "genre": "Shopping",
+       "track_id": "6761681333"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "curățare foto",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Curățare Foto: Șterge Poze",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6791460419"
+      },
+      {
+       "rank": 2,
+       "name": "Curățare Foto: Spațiu",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6757903809"
+      },
+      {
+       "rank": 3,
+       "name": "Curățare Foto: Glisează",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6761130588"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "analiză stocare",
+     "result_count": 7,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Pill Monitor Pro",
+       "rating_count": 2,
+       "genre": "Medical",
+       "track_id": "477666512"
+      },
+      {
+       "rank": 2,
+       "name": "TidyHero: Curățare Foto Clean",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749661137"
+      },
+      {
+       "rank": 3,
+       "name": "Klaro Retail",
+       "rating_count": 0,
+       "genre": "Business",
+       "track_id": "6806562688"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "spațiu de stocare",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Google Drive",
+       "rating_count": 84271,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      },
+      {
+       "rank": 2,
+       "name": "Creator de spațiu de stocare",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6764253072"
+      },
+      {
+       "rank": 3,
+       "name": "Curățător de telefon",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6753183090"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "curățare stocare",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "AI Cleaner – Curățare Stocare",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749252086"
+      },
+      {
+       "rank": 2,
+       "name": "AI Cleaner - Curăță Stocarea",
+       "rating_count": 439,
+       "genre": "Utilities",
+       "track_id": "6448330325"
+      },
+      {
+       "rank": 3,
+       "name": "Cleanup AI: Curățare Stocare",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6757076620"
+      }
+     ]
+    },
+    {
+     "phase": 4,
+     "term": "micșorare imagine",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Micșorare Poze și Imagini",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6748318959"
+      },
+      {
+       "rank": 2,
+       "name": "Comprimare Poze şi Imagine",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      },
+      {
+       "rank": 3,
+       "name": "Compresare PDF: Micșorare",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6752114881"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Image Converter: Photo to PDF",
+       "rating_count": 20,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC în JPG: Convertor foto",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG - Image Converter",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      }
+     ]
+    }
+   ]
+  },
+  "ru": {
+   "storefront": "ru",
+   "lang": "ru-RU",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Хранилище и сжатие",
+    "subtitle": "Фото, видео и HEIC в JPG",
+    "keywords": "анализ,сжать,изображение,уменьшить,размер,очистка,память,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "сжать фото",
+     "result_count": 20,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 1201,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "сжать фото - МБ в КБ",
+       "rating_count": 14,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      },
+      {
+       "rank": 3,
+       "name": "Photo Compress - Уменьшайте",
+       "rating_count": 715,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "сжать видео",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Сжатие видео - снижать размер",
+       "rating_count": 8522,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Легкий Видео Компрессор",
+       "rating_count": 300,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 3,
+       "name": "Сжать видео - Сжать фотографии",
+       "rating_count": 559,
+       "genre": "Productivity",
+       "track_id": "1564226918"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "уменьшить размер фото",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Сжать Фото: Сжатие",
+       "rating_count": 59,
+       "genre": "Photo & Video",
+       "track_id": "1663674908"
+      },
+      {
+       "rank": 2,
+       "name": "Размер Фотографии",
+       "rating_count": 1504,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 3,
+       "name": "сжать фото - МБ в КБ",
+       "rating_count": 14,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic в jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC в JPG: Конвертер в Фото",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6745947484"
+      },
+      {
+       "rank": 2,
+       "name": "Конвертер HEIC в JPG, PNG",
+       "rating_count": 39,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC в JPG: Конвертер фото",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6759068122"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "память",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "NeuroNation - тренировка мозга",
+       "rating_count": 17245,
+       "genre": "Education",
+       "track_id": "821549680"
+      },
+      {
+       "rank": 2,
+       "name": "Memoris - развитие памяти",
+       "rating_count": 331,
+       "genre": "Education",
+       "track_id": "1622398935"
+      },
+      {
+       "rank": 3,
+       "name": "BrainSpot Память Логикa Ребусы",
+       "rating_count": 6151,
+       "genre": "Health & Fitness",
+       "track_id": "1481596642"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "очистка памяти",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Очистка телефона",
+       "rating_count": 27449,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Очистка памяти чистка телефона",
+       "rating_count": 5707,
+       "genre": "Utilities",
+       "track_id": "1539633825"
+      },
+      {
+       "rank": 3,
+       "name": "чистка памяти очистка телефона",
+       "rating_count": 44,
+       "genre": "Utilities",
+       "track_id": "6746827206"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "анализ хранилища",
+     "result_count": 3,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Анализ и очистка памяти",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6836788378"
+      },
+      {
+       "rank": 2,
+       "name": "TidyHero: очистка iPhone",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6749661137"
+      },
+      {
+       "rank": 3,
+       "name": "Felix Хронология и Очистка",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6834650583"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "сжать изображение",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 1201,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      },
+      {
+       "rank": 2,
+       "name": "Размер Фотографии",
+       "rating_count": 1504,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 3,
+       "name": "Простое сжатие фото",
+       "rating_count": 29,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Конвертер Фото в Формат ПДФ",
+       "rating_count": 765,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "JPEG - Конвертер изображений",
+       "rating_count": 136,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6759197119"
+      }
+     ]
+    }
+   ]
+  },
+  "th": {
+   "storefront": "th",
+   "lang": "th-TH",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: พื้นที่จัดเก็บและบีบอัด",
+    "subtitle": "รูป วิดีโอ และ HEIC เป็น JPG",
+    "keywords": "ย่อ,ขนาด,ล้าง,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "บีบอัดรูป",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "บีบอัดรูป: ลดขนาดรูป",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6759198561"
+      },
+      {
+       "rank": 2,
+       "name": "บีบอัดรูป: ย่อขนาดไฟล์",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6762521174"
+      },
+      {
+       "rank": 3,
+       "name": "บีบอัดรูป ลดขนาด MB เป็น KB",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6814754172"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "บีบอัดวิดีโอ",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "บีบอัดวิดีโอ - ลดขนาดวิดีโอ",
+       "rating_count": 3228,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "บีบอัดวิดีโอ - ย่อขนาดไฟล์",
+       "rating_count": 440,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 3,
+       "name": "บีบอัดวิดีโอ - ย่อขนาดรูปภาพ",
+       "rating_count": 423,
+       "genre": "Productivity",
+       "track_id": "1564226918"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "ย่อขนาดรูป",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "PhotoGrid - แก้ไขรูปภาพ",
+       "rating_count": 49694,
+       "genre": "Photo & Video",
+       "track_id": "543577420"
+      },
+      {
+       "rank": 2,
+       "name": "Meitu เหมยตู AI แต่งรูป วิดีโอ",
+       "rating_count": 152184,
+       "genre": "Photo & Video",
+       "track_id": "416048305"
+      },
+      {
+       "rank": 3,
+       "name": "บีบไฟล์รูป - ลดขนาดไฟล์ภาพ",
+       "rating_count": 34,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic เป็น jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "ตัวแปลง HEIC เป็น JPG, PNG",
+       "rating_count": 11,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      },
+      {
+       "rank": 2,
+       "name": "โปรแกรมแปลง HEIC เป็น JPG JPEG",
+       "rating_count": 3,
+       "genre": "Productivity",
+       "track_id": "6479350447"
+      },
+      {
+       "rank": 3,
+       "name": "ตัวแปลง HEIC, HEIC เป็น JPG",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "1567053646"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "พื้นที่จัดเก็บ",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "TeraBox: 1TB คลาวด์ & AI",
+       "rating_count": 11134,
+       "genre": "Productivity",
+       "track_id": "1509453185"
+      },
+      {
+       "rank": 2,
+       "name": "Dropbox: ไฟล์พื้นที่จัดเก็บ",
+       "rating_count": 20543,
+       "genre": "Productivity",
+       "track_id": "327630330"
+      },
+      {
+       "rank": 3,
+       "name": "ทำความสะอาดพื้นที่",
+       "rating_count": 633,
+       "genre": "Utilities",
+       "track_id": "1606185338"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "ล้างพื้นที่จัดเก็บ",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "CleanPro: ล้างพื้นที่จัดเก็บ",
+       "rating_count": 20,
+       "genre": "Utilities",
+       "track_id": "1561471269"
+      },
+      {
+       "rank": 2,
+       "name": "ตัวล้างลึก: ล้างพื้นที่จัดเก็บ",
+       "rating_count": 4,
+       "genre": "Productivity",
+       "track_id": "6740191773"
+      },
+      {
+       "rank": 3,
+       "name": "PhoneSafe-ล้างพื้นที่จัดเก็บ",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6751182350"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "วิเคราะห์พื้นที่",
+     "result_count": 3,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Reclaimer",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6803055383"
+      },
+      {
+       "rank": 2,
+       "name": "PriceLocus: App Price Localize",
+       "rating_count": 0,
+       "genre": "Developer Tools",
+       "track_id": "6759205444"
+      },
+      {
+       "rank": 3,
+       "name": "Felix ไทม์ไลน์และล้างเครื่อง",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6834650583"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "แปลงรูปภาพ JPG เป็นไฟล์ PDF",
+       "rating_count": 55,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "JPEG-PNG Image file converter",
+       "rating_count": 2469,
+       "genre": "Photo & Video",
+       "track_id": "666317434"
+      },
+      {
+       "rank": 3,
+       "name": "แปลงรูปภาพ - JPG PNG HEIC",
+       "rating_count": 195,
+       "genre": "Photo & Video",
+       "track_id": "1514311815"
+      }
+     ]
+    }
+   ]
+  },
+  "tr": {
+   "storefront": "tr",
+   "lang": "tr-TR",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Depolama & Sıkıştır",
+    "subtitle": "Fotoğraf, video ve HEIC → JPG",
+    "keywords": "analiz,resim,küçült,boyut,temizle,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "fotoğraf sıkıştır",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Fotoğraf Sıkıştır - Shrink Pic",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6758235953"
+      },
+      {
+       "rank": 2,
+       "name": "Compressly: Fotoğraf Sıkıştır",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6502885386"
+      },
+      {
+       "rank": 3,
+       "name": "Fotoğraf Sıkıştır: Küçült",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6762521174"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "video sıkıştır",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "video sıkıştırıcı - sıkıştırma",
+       "rating_count": 368,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Video Compressor - Reduce size",
+       "rating_count": 397,
+       "genre": "Photo & Video",
+       "track_id": "1135183644"
+      },
+      {
+       "rank": 3,
+       "name": "Video Sıkıştır: Boyut Küçült",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6753061868"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "fotoğraf küçült",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Rookie Cam Fotoğraf Düzenleme",
+       "rating_count": 10552,
+       "genre": "Photo & Video",
+       "track_id": "799406905"
+      },
+      {
+       "rank": 2,
+       "name": "Fotoğraf Küçült: KB Ayarla",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6831391995"
+      },
+      {
+       "rank": 3,
+       "name": "PICSPLAY 2 Fotoğraf Düzenleme",
+       "rating_count": 3652,
+       "genre": "Photo & Video",
+       "track_id": "942064355"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic jpg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC ve PDF'den JPG'ye Çevir",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6714468993"
+      },
+      {
+       "rank": 2,
+       "name": "HEICJPG - HEIC'i JPG'ye Çevir",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6785157141"
+      },
+      {
+       "rank": 3,
+       "name": "Image Converter: HEIC-JPG-PNG",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "1671601889"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "depolama alanı",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "lifebox: Depolama & Yedekleme",
+       "rating_count": 170677,
+       "genre": "Productivity",
+       "track_id": "665036334"
+      },
+      {
+       "rank": 2,
+       "name": "Google Drive – depolama",
+       "rating_count": 347596,
+       "genre": "Productivity",
+       "track_id": "507874739"
+      },
+      {
+       "rank": 3,
+       "name": "Google Fotoğraflar",
+       "rating_count": 90000,
+       "genre": "Photo & Video",
+       "track_id": "962194608"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "depolama temizle",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Picnic: Depolama Temizle",
+       "rating_count": 85,
+       "genre": "Photo & Video",
+       "track_id": "6450713784"
+      },
+      {
+       "rank": 2,
+       "name": "Cleaner Kit - Temiz Telefon",
+       "rating_count": 7029,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      },
+      {
+       "rank": 3,
+       "name": "Photo Sorter: Depolama Temizle",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6444858662"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "depolama analizi",
+     "result_count": 8,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Smart Cleaner: Cihaz Analizi",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6761441746"
+      },
+      {
+       "rank": 2,
+       "name": "Cihaz Karnesi",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6820932261"
+      },
+      {
+       "rank": 3,
+       "name": "Cihaz Doktoru Batarya Testi",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6760133470"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "resim sıkıştır",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Resim sıkıştırma - CompressKIT",
+       "rating_count": 0,
+       "genre": "Graphics & Design",
+       "track_id": "6749213211"
+      },
+      {
+       "rank": 2,
+       "name": "Foto Sıkıştır: Resim Boyutu",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6759198561"
+      },
+      {
+       "rank": 3,
+       "name": "Resim Sıkıştırıcı",
+       "rating_count": 2,
+       "genre": "Photo & Video",
+       "track_id": "6450483619"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "boyut küçült",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Video Sıkıştırma: Boyut Küçült",
+       "rating_count": 42,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 2,
+       "name": "Video Sıkıştır: Boyut Küçült",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6753061868"
+      },
+      {
+       "rank": 3,
+       "name": "PDF Compressor: Boyut Küçült",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6779411586"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Fotoğraftan PDF ye Dönüştürücü",
+       "rating_count": 40,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG - Image Converter",
+       "rating_count": 13,
+       "genre": "Photo & Video",
+       "track_id": "1529664827"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC to JPEG : image converter",
+       "rating_count": 7,
+       "genre": "Productivity",
+       "track_id": "6444613652"
+      }
+     ]
+    }
+   ]
+  },
+  "uk": {
+   "storefront": "ua",
+   "lang": "uk-UA",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Сховище та стиск",
+    "subtitle": "Фото, відео та HEIC у JPG",
+    "keywords": "аналіз,стиснути,зображення,зменшити,розмір,очистити,памʼять,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "стиснути фото",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Стиснути Фото та Відео",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6752822511"
+      },
+      {
+       "rank": 2,
+       "name": "Стиснути фото - MB в KB",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6814754172"
+      },
+      {
+       "rank": 3,
+       "name": "Розмір Фото",
+       "rating_count": 261,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "стиснути відео",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Стиснути відео - Компресор",
+       "rating_count": 832,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Video Compressor: Стиснення",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "1528281985"
+      },
+      {
+       "rank": 3,
+       "name": "Стиснути Фото та Відео",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6752822511"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "зменшити розмір фото",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "стиснення зображень - МБ до КБ",
+       "rating_count": 4,
+       "genre": "Photo & Video",
+       "track_id": "6756703738"
+      },
+      {
+       "rank": 2,
+       "name": "Компресор фото",
+       "rating_count": 113,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "Компресор відео та фото",
+       "rating_count": 78,
+       "genre": "Productivity",
+       "track_id": "1232910576"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic в jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Конвертер Фото: JPG, GIF, HEIC",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6759068122"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC в JPG: Конвертер в Фото",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6745947484"
+      },
+      {
+       "rank": 3,
+       "name": "Конвертер HEIC у JPG, PNG",
+       "rating_count": 7,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "памʼять",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Хвилина памʼяті (мовчання)",
+       "rating_count": 29,
+       "genre": "Utilities",
+       "track_id": "6759914896"
+      },
+      {
+       "rank": 2,
+       "name": "Kalpa: ШІ-памʼять і диктофон",
+       "rating_count": 1,
+       "genre": "Productivity",
+       "track_id": "6754849269"
+      },
+      {
+       "rank": 3,
+       "name": "AI-очищувач: Очищення телефона",
+       "rating_count": 4276,
+       "genre": "Utilities",
+       "track_id": "6748742273"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "очистити памʼять",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "AI-очищувач: Очищення телефона",
+       "rating_count": 4276,
+       "genre": "Utilities",
+       "track_id": "6748742273"
+      },
+      {
+       "rank": 2,
+       "name": "Розумний Очищувач - Майстер",
+       "rating_count": 2747,
+       "genre": "Productivity",
+       "track_id": "1557617686"
+      },
+      {
+       "rank": 3,
+       "name": "AI Cleaner: Очистити Сховище",
+       "rating_count": 2986,
+       "genre": "Utilities",
+       "track_id": "6448330325"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "аналіз сховища",
+     "result_count": 2,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "PixelSpace: Фототека",
+       "rating_count": 1,
+       "genre": "Photo & Video",
+       "track_id": "6840579968"
+      },
+      {
+       "rank": 2,
+       "name": "Felix Хронологія та Очищення",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6834650583"
+      }
+     ]
+    },
+    {
+     "phase": 3,
+     "term": "стиснути зображення",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Стиснути зображення",
+       "rating_count": 2,
+       "genre": "Graphics & Design",
+       "track_id": "6466155679"
+      },
+      {
+       "rank": 2,
+       "name": "Стиснути зображення: фотографі",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6784292558"
+      },
+      {
+       "rank": 3,
+       "name": "Стиснути відео - Компресор",
+       "rating_count": 832,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Конвертер Фото в Формат PDF",
+       "rating_count": 128,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC to JPEG",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6759197119"
+      },
+      {
+       "rank": 3,
+       "name": "HEIC у JPG: Конвертер фото",
+       "rating_count": 6,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      }
+     ]
+    }
+   ]
+  },
+  "vi": {
+   "storefront": "vn",
+   "lang": "vi-VN",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim: Dung lượng & Nén",
+    "subtitle": "Ảnh, video & HEIC sang JPG",
+    "keywords": "bộ nhớ,thu nhỏ,kích thước,dọn dẹp,jpeg"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "nén ảnh",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Nén Video ảnh - giảm kích cỡ",
+       "rating_count": 542,
+       "genre": "Productivity",
+       "track_id": "1564226918"
+      },
+      {
+       "rank": 2,
+       "name": "Nén Ảnh",
+       "rating_count": 4,
+       "genre": "Photo & Video",
+       "track_id": "1663674908"
+      },
+      {
+       "rank": 3,
+       "name": "Compress Photos & Pictures",
+       "rating_count": 1539,
+       "genre": "Photo & Video",
+       "track_id": "1449007043"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "nén video",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Máy nén video - giảm kích cỡ",
+       "rating_count": 4478,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "Dễ dàng nén video",
+       "rating_count": 677,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 3,
+       "name": "Unzip - nén và giải nén",
+       "rating_count": 31654,
+       "genre": "Productivity",
+       "track_id": "1281374098"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "thu nhỏ ảnh",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Kích cỡ Hình ảnh",
+       "rating_count": 781,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Thu nhỏ ảnh, nén ảnh",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6795289913"
+      },
+      {
+       "rank": 3,
+       "name": "Tạo hình thu nhỏ cho Youtube",
+       "rating_count": 1056,
+       "genre": "Photo & Video",
+       "track_id": "1418859047"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "heic sang jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Bộ Chuyển đổi HEIC sang JPG",
+       "rating_count": 0,
+       "genre": "Productivity",
+       "track_id": "6479350447"
+      },
+      {
+       "rank": 2,
+       "name": "Chuyển đổi ảnh HEIC sang JPG",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "1159235156"
+      },
+      {
+       "rank": 3,
+       "name": "Chuyển đổi HEIC sang JPG",
+       "rating_count": 11,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "dung lượng",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "TeraBox: 1TB Cloud & AI Space",
+       "rating_count": 22847,
+       "genre": "Productivity",
+       "track_id": "1509453185"
+      },
+      {
+       "rank": 2,
+       "name": "Cleanup: Dọn Dẹp Bộ Nhớ",
+       "rating_count": 72991,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 3,
+       "name": "LiteSize: Dọn Dẹp Dung Lượng",
+       "rating_count": 2,
+       "genre": "Utilities",
+       "track_id": "6785557959"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "dọn dẹp ảnh",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Dọn Dẹp Bộ Nhớ",
+       "rating_count": 72991,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Cleaner Kit - Dọn rác",
+       "rating_count": 23620,
+       "genre": "Utilities",
+       "track_id": "1194582243"
+      },
+      {
+       "rank": 3,
+       "name": "Hyper Cleaner: Dọn dẹp ảnh",
+       "rating_count": 2340,
+       "genre": "Utilities",
+       "track_id": "1514366072"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "phân tích dung lượng",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Đo Đất - Measure Map",
+       "rating_count": 21745,
+       "genre": "Utilities",
+       "track_id": "1247360674"
+      },
+      {
+       "rank": 2,
+       "name": "Thước Đo - Đo Chiều Dài và Cao",
+       "rating_count": 961,
+       "genre": "Utilities",
+       "track_id": "6444381350"
+      },
+      {
+       "rank": 3,
+       "name": "ProxyPin - Bắt gói tin HTTP(S)",
+       "rating_count": 282,
+       "genre": "Developer Tools",
+       "track_id": "6450932949"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "kiểm tra dung lượng",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Vui - Chạm là có lương",
+       "rating_count": 3470,
+       "genre": "Finance",
+       "track_id": "1556022970"
+      },
+      {
+       "rank": 2,
+       "name": "Battery Life: thời lượng pin",
+       "rating_count": 97775,
+       "genre": "Utilities",
+       "track_id": "1080930585"
+      },
+      {
+       "rank": 3,
+       "name": "VayÊm: Kiểm Tra Hồ Sơ Vay",
+       "rating_count": 3,
+       "genre": "Finance",
+       "track_id": "6833718566"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "dọn dẹp dung lượng",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Dọn Dẹp Bộ Nhớ",
+       "rating_count": 72991,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Dọn dẹp dung lượng điện thoại",
+       "rating_count": 2861,
+       "genre": "Utilities",
+       "track_id": "1539633825"
+      },
+      {
+       "rank": 3,
+       "name": "Dọn Rác Cho Phone App Quét Rác",
+       "rating_count": 500,
+       "genre": "Utilities",
+       "track_id": "6746827206"
+      }
+     ]
+    },
+    {
+     "phase": 4,
+     "term": "kích thước ảnh",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Kích cỡ Hình ảnh",
+       "rating_count": 781,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      },
+      {
+       "rank": 2,
+       "name": "Thay đổi kích thước ảnh",
+       "rating_count": 76,
+       "genre": "Photo & Video",
+       "track_id": "1639161799"
+      },
+      {
+       "rank": 3,
+       "name": "Kích Thước Ảnh - Thay Đổi",
+       "rating_count": 5,
+       "genre": "Photo & Video",
+       "track_id": "6627341295"
+      }
+     ]
+    },
+    {
+     "phase": 4,
+     "term": "dọn dẹp bộ nhớ",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Cleanup: Dọn Dẹp Bộ Nhớ",
+       "rating_count": 72991,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 2,
+       "name": "Dọn dẹp dung lượng điện thoại",
+       "rating_count": 2861,
+       "genre": "Utilities",
+       "track_id": "1539633825"
+      },
+      {
+       "rank": 3,
+       "name": "Smart Cleaner: Dọn dẹp bộ nhớ",
+       "rating_count": 7414,
+       "genre": "Productivity",
+       "track_id": "6743303836"
+      }
+     ]
+    },
+    {
+     "phase": 5,
+     "term": "heic jpeg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC, JPEG, PNG Image Convert",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6739483345"
+      },
+      {
+       "rank": 2,
+       "name": "Image Converter: Photo to PDF",
+       "rating_count": 58,
+       "genre": "Productivity",
+       "track_id": "1493793243"
+      },
+      {
+       "rank": 3,
+       "name": "Image Converter & HEIC to JPEG",
+       "rating_count": 1,
+       "genre": "Utilities",
+       "track_id": "6680188884"
+      }
+     ]
+    }
+   ]
+  },
+  "zh-Hans": {
+   "storefront": "cn",
+   "lang": "zh_cn",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim - 照片视频压缩HEIC转JPG",
+    "subtitle": "相册存储空间·手机存储清理",
+    "keywords": "图片压缩,缩小照片,缩小图片,图片缩小,heic转换,相册清理,照片压缩"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "heic转jpg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC 转 JPG, PNG 转换器",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      },
+      {
+       "rank": 2,
+       "name": "HEIC转JPG/PNG – HEICase",
+       "rating_count": 4,
+       "genre": "Utilities",
+       "track_id": "6758073761"
+      },
+      {
+       "rank": 3,
+       "name": "图片格式转换-png,heic,jpg转换照片压缩软件",
+       "rating_count": 6429,
+       "genre": "Utilities",
+       "track_id": "1582452337"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "照片压缩",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "图片压缩-照片压缩软件",
+       "rating_count": 17763,
+       "genre": "Utilities",
+       "track_id": "1572061344"
+      },
+      {
+       "rank": 2,
+       "name": "照片压缩 - 缩小图片",
+       "rating_count": 12266,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "照片压缩-图片视频压缩专业版",
+       "rating_count": 6,
+       "genre": "Lifestyle",
+       "track_id": "6765806743"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "视频压缩",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "视频压缩 - 批量视频照片文件压缩",
+       "rating_count": 41462,
+       "genre": "Productivity",
+       "track_id": "1232910576"
+      },
+      {
+       "rank": 2,
+       "name": "视频压缩软件",
+       "rating_count": 14595,
+       "genre": "Photo & Video",
+       "track_id": "1546946937"
+      },
+      {
+       "rank": 3,
+       "name": "视频压缩 - 影音压缩大师,文件瘦身软件",
+       "rating_count": 4641,
+       "genre": "Photo & Video",
+       "track_id": "1163846234"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "图片压缩",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "图片压缩-照片压缩软件",
+       "rating_count": 17763,
+       "genre": "Utilities",
+       "track_id": "1572061344"
+      },
+      {
+       "rank": 2,
+       "name": "图片压缩-调整照片大小尺寸",
+       "rating_count": 1578,
+       "genre": "Utilities",
+       "track_id": "1637065889"
+      },
+      {
+       "rank": 3,
+       "name": "图片压缩-快速缩小电子证照尺寸",
+       "rating_count": 6400,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "缩小照片",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "照片压缩 - 缩小图片",
+       "rating_count": 12266,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "图片压缩-快速缩小电子证照尺寸",
+       "rating_count": 6400,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      },
+      {
+       "rank": 3,
+       "name": "图片尺寸调整与照片缩小",
+       "rating_count": 364,
+       "genre": "Photo & Video",
+       "track_id": "1524759035"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "手机存储",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "ImgClean：相册清理与照片瘦身",
+       "rating_count": 53,
+       "genre": "Utilities",
+       "track_id": "6816806372"
+      },
+      {
+       "rank": 2,
+       "name": "Cleanup：手机存储空间清理工具",
+       "rating_count": 5760,
+       "genre": "Utilities",
+       "track_id": "1510944943"
+      },
+      {
+       "rank": 3,
+       "name": "清理大师 - 手机管家相册清理助手&智能储存空间清理",
+       "rating_count": 237752,
+       "genre": "Utilities",
+       "track_id": "1470901874"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "相册清理",
+     "result_count": 22,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "减法相册 - 整理相册&清理图片视频",
+       "rating_count": 7528,
+       "genre": "Photo & Video",
+       "track_id": "1580710672"
+      },
+      {
+       "rank": 2,
+       "name": "Slidebox: 照片清理助手",
+       "rating_count": 51935,
+       "genre": "Photo & Video",
+       "track_id": "984305203"
+      },
+      {
+       "rank": 3,
+       "name": "清理大师 - 手机管家相册清理助手&智能储存空间清理",
+       "rating_count": 237752,
+       "genre": "Utilities",
+       "track_id": "1470901874"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "存储空间",
+     "result_count": 20,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Microsoft OneDrive",
+       "rating_count": 52837,
+       "genre": "Productivity",
+       "track_id": "477537958"
+      },
+      {
+       "rank": 2,
+       "name": "一刻相册-百度网盘出品",
+       "rating_count": 57849,
+       "genre": "Productivity",
+       "track_id": "1467852587"
+      },
+      {
+       "rank": 3,
+       "name": "手机清理:清理助手",
+       "rating_count": 181579,
+       "genre": "Reference",
+       "track_id": "1504842932"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "缩小图片",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "照片压缩 - 缩小图片",
+       "rating_count": 12266,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 2,
+       "name": "图片压缩-快速缩小电子证照尺寸",
+       "rating_count": 6400,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      },
+      {
+       "rank": 3,
+       "name": "图片尺寸调整与照片缩小",
+       "rating_count": 364,
+       "genre": "Photo & Video",
+       "track_id": "1524759035"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "图片缩小",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "图片压缩-照片压缩软件",
+       "rating_count": 17763,
+       "genre": "Utilities",
+       "track_id": "1572061344"
+      },
+      {
+       "rank": 2,
+       "name": "照片压缩 - 缩小图片",
+       "rating_count": 12266,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      },
+      {
+       "rank": 3,
+       "name": "图片压缩-图片大小调整修改图片尺寸软件",
+       "rating_count": 1495,
+       "genre": "Lifestyle",
+       "track_id": "1588204395"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "heic转换",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "图片格式转换-png,heic,jpg转换照片压缩软件",
+       "rating_count": 6429,
+       "genre": "Utilities",
+       "track_id": "1582452337"
+      },
+      {
+       "rank": 2,
+       "name": "照片格式转换-照片视频格式转换压缩器",
+       "rating_count": 2027,
+       "genre": "Graphics & Design",
+       "track_id": "1591617463"
+      },
+      {
+       "rank": 3,
+       "name": "立即转换为JPG,HEIC,PNG:HEIF,JPEG也可以",
+       "rating_count": 960,
+       "genre": "Productivity",
+       "track_id": "1447505603"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "压缩器",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "解压专家 - DZIP ZIP RAR 7Z 快速解压和压缩",
+       "rating_count": 798425,
+       "genre": "Productivity",
+       "track_id": "1400133654"
+      },
+      {
+       "rank": 2,
+       "name": "图片压缩-照片压缩软件",
+       "rating_count": 17763,
+       "genre": "Utilities",
+       "track_id": "1572061344"
+      },
+      {
+       "rank": 3,
+       "name": "解压缩 - zip,rar,7zip,tar压缩包打开,解压",
+       "rating_count": 8507,
+       "genre": "Productivity",
+       "track_id": "1281374098"
+      }
+     ]
+    }
+   ]
+  },
+  "zh-Hant": {
+   "storefront": "tw",
+   "lang": "zh_tw",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim - 照片影片壓縮HEIC轉JPG",
+    "subtitle": "相簿儲存空間·手機儲存清理",
+    "keywords": "圖片壓縮,縮小照片,縮小圖片,heic轉換,相簿清理,照片壓縮"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "heic轉jpg",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC 轉 JPG, PNG 轉換器",
+       "rating_count": 19,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      },
+      {
+       "rank": 2,
+       "name": "圖片壓縮・照片轉檔・格式轉換 - HEIC轉JPG",
+       "rating_count": 8,
+       "genre": "Photo & Video",
+       "track_id": "6526476383"
+      },
+      {
+       "rank": 3,
+       "name": "圖片轉換器：照片壓縮HEIC轉JPG",
+       "rating_count": 2,
+       "genre": "Graphics & Design",
+       "track_id": "6737268304"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "照片壓縮",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "圖片壓縮-快速縮小電子證照尺寸",
+       "rating_count": 1510,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      },
+      {
+       "rank": 2,
+       "name": "圖片壓縮-照片壓縮程式",
+       "rating_count": 123,
+       "genre": "Utilities",
+       "track_id": "1572061344"
+      },
+      {
+       "rank": 3,
+       "name": "簡單照片壓縮 - 圖片轉檔、縮小與容量瘦身",
+       "rating_count": 100,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "影片壓縮",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "影片壓縮器 - 壓縮視頻瘦身,相冊存儲空間文件清理",
+       "rating_count": 2414,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "簡單影片壓縮 - 可大量調整視訊大小與格式轉換",
+       "rating_count": 505,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 3,
+       "name": "影片壓縮 - 調整影片大小",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6753871586"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "圖片壓縮",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "圖片壓縮-快速縮小電子證照尺寸",
+       "rating_count": 1510,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      },
+      {
+       "rank": 2,
+       "name": "圖片壓縮-照片壓縮程式",
+       "rating_count": 123,
+       "genre": "Utilities",
+       "track_id": "1572061344"
+      },
+      {
+       "rank": 3,
+       "name": "圖片格式轉換器-影像文檔處理軟體",
+       "rating_count": 1697,
+       "genre": "Productivity",
+       "track_id": "860858310"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "縮小照片",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "InstaSize AI圖片編輯照片拼圖修圖軟件圖片處理",
+       "rating_count": 14432,
+       "genre": "Photo & Video",
+       "track_id": "576649830"
+      },
+      {
+       "rank": 2,
+       "name": "圖片壓縮-快速縮小電子證照尺寸",
+       "rating_count": 1510,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      },
+      {
+       "rank": 3,
+       "name": "圖片大小",
+       "rating_count": 298,
+       "genre": "Photo & Video",
+       "track_id": "670766542"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "手機儲存",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "手機儲存空間清理優化管理助手專業版工具包",
+       "rating_count": 9,
+       "genre": "Photo & Video",
+       "track_id": "6757312358"
+      },
+      {
+       "rank": 2,
+       "name": "百度網盤",
+       "rating_count": 3394,
+       "genre": "Productivity",
+       "track_id": "547166701"
+      },
+      {
+       "rank": 3,
+       "name": "CleanSnap - 清理手機儲存空間",
+       "rating_count": 123,
+       "genre": "Utilities",
+       "track_id": "6760534116"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "相簿清理",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "相簿清理·照片整理 - Poca",
+       "rating_count": 15,
+       "genre": "Photo & Video",
+       "track_id": "6833490876"
+      },
+      {
+       "rank": 2,
+       "name": "Slidebox: 照片清理工具",
+       "rating_count": 2968,
+       "genre": "Photo & Video",
+       "track_id": "984305203"
+      },
+      {
+       "rank": 3,
+       "name": "AI CleanKit：智慧清理",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6799893229"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "儲存空間",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Clever Cleaner: 手機清理助手",
+       "rating_count": 2152,
+       "genre": "Productivity",
+       "track_id": "1666645584"
+      },
+      {
+       "rank": 2,
+       "name": "Google 相簿：雲端儲存空間",
+       "rating_count": 126088,
+       "genre": "Photo & Video",
+       "track_id": "962194608"
+      },
+      {
+       "rank": 3,
+       "name": "清理大師 - 手機儲存清理",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6764532900"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "縮小圖片",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "圖片壓縮-快速縮小電子證照尺寸",
+       "rating_count": 1510,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      },
+      {
+       "rank": 2,
+       "name": "照片影片壓縮 圖片縮小檔案瘦身 釋放儲存空間容量清理批次",
+       "rating_count": 8,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      },
+      {
+       "rank": 3,
+       "name": "簡單照片壓縮 - 圖片轉檔、縮小與容量瘦身",
+       "rating_count": 100,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "heic轉換",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "JPG/PNG 轉換器",
+       "rating_count": 50,
+       "genre": "Photo & Video",
+       "track_id": "1616400402"
+      },
+      {
+       "rank": 2,
+       "name": "圖像格式轉換器 - JPG PNG HEIC",
+       "rating_count": 101,
+       "genre": "Photo & Video",
+       "track_id": "1514311815"
+      },
+      {
+       "rank": 3,
+       "name": "圖片格式轉換-轉png jpg轉檔器圖片壓縮",
+       "rating_count": 5,
+       "genre": "Utilities",
+       "track_id": "1582452337"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "壓縮器",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "影片壓縮器 - 壓縮視頻瘦身,相冊存儲空間文件清理",
+       "rating_count": 2414,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 2,
+       "name": "視頻轉換器和壓縮器 MP4, MOV, MKV, 3GP",
+       "rating_count": 72,
+       "genre": "Photo & Video",
+       "track_id": "1463931354"
+      },
+      {
+       "rank": 3,
+       "name": "照片壓縮器 - 壓縮圖片",
+       "rating_count": 81,
+       "genre": "Photo & Video",
+       "track_id": "966242098"
+      }
+     ]
+    }
+   ]
+  },
+  "zh-HK": {
+   "storefront": "hk",
+   "lang": "zh_hk",
+   "captured_at_utc": "2026-12-25T03:32:51Z",
+   "final": {
+    "name": "Slim - 相片影片壓縮HEIC轉JPG",
+    "subtitle": "相簿儲存空間·手機儲存清理",
+    "keywords": "圖片壓縮,縮小相片,縮小圖片,相片壓縮,相簿清理,heic轉換"
+   },
+   "queries": [
+    {
+     "phase": 1,
+     "term": "heic轉jpg",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "HEIC 轉 JPG, PNG 轉換器",
+       "rating_count": 10,
+       "genre": "Photo & Video",
+       "track_id": "6478458264"
+      },
+      {
+       "rank": 2,
+       "name": "圖片壓縮・照片轉檔・格式轉換 - HEIC轉JPG",
+       "rating_count": 12,
+       "genre": "Photo & Video",
+       "track_id": "6526476383"
+      },
+      {
+       "rank": 3,
+       "name": "照片壓縮・影片壓縮・HEIC轉JPG",
+       "rating_count": 0,
+       "genre": "Utilities",
+       "track_id": "6814706933"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "相片壓縮",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "压缩专家 - 文件压缩、照片图片视频压缩格式转换工具",
+       "rating_count": 140,
+       "genre": "Utilities",
+       "track_id": "1529708679"
+      },
+      {
+       "rank": 2,
+       "name": "圖片壓縮-照片壓縮程式",
+       "rating_count": 21,
+       "genre": "Utilities",
+       "track_id": "1572061344"
+      },
+      {
+       "rank": 3,
+       "name": "Google 相簿：雲端儲存空間",
+       "rating_count": 14551,
+       "genre": "Photo & Video",
+       "track_id": "962194608"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "影片壓縮",
+     "result_count": 21,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "簡單影片壓縮 - 可大量調整視訊大小與格式轉換",
+       "rating_count": 185,
+       "genre": "Photo & Video",
+       "track_id": "1536338554"
+      },
+      {
+       "rank": 2,
+       "name": "影片壓縮器 - 壓縮視頻瘦身,相冊存儲空間文件清理",
+       "rating_count": 767,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      },
+      {
+       "rank": 3,
+       "name": "影片壓縮 – 縮小影片檔案",
+       "rating_count": 0,
+       "genre": "Photo & Video",
+       "track_id": "6798792071"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "圖片壓縮",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "圖片壓縮-快速縮小電子證照尺寸",
+       "rating_count": 342,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      },
+      {
+       "rank": 2,
+       "name": "圖片壓縮-照片壓縮程式",
+       "rating_count": 21,
+       "genre": "Utilities",
+       "track_id": "1572061344"
+      },
+      {
+       "rank": 3,
+       "name": "图片压缩-调整照片大小尺寸",
+       "rating_count": 21,
+       "genre": "Utilities",
+       "track_id": "1637065889"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "縮小相片",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "簡單照片壓縮 - 圖片轉檔、縮小與容量瘦身",
+       "rating_count": 95,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      },
+      {
+       "rank": 2,
+       "name": "影片壓縮器 - HEVCut",
+       "rating_count": 17,
+       "genre": "Photo & Video",
+       "track_id": "6737538832"
+      },
+      {
+       "rank": 3,
+       "name": "Clever Cleaner: 手機清理助手",
+       "rating_count": 973,
+       "genre": "Productivity",
+       "track_id": "1666645584"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "手機儲存",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Tidyfoto: 手機儲存空間一鍵清理大師&AI相簿管理",
+       "rating_count": 6,
+       "genre": "Productivity",
+       "track_id": "6749888645"
+      },
+      {
+       "rank": 2,
+       "name": "CleanSnap - 清理手機儲存空間",
+       "rating_count": 3,
+       "genre": "Utilities",
+       "track_id": "6760534116"
+      },
+      {
+       "rank": 3,
+       "name": "手機儲存空間清理大師 - Clearo",
+       "rating_count": 15,
+       "genre": "Utilities",
+       "track_id": "6762054087"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "相簿清理",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "Slidebox: 照片清理工具",
+       "rating_count": 1086,
+       "genre": "Photo & Video",
+       "track_id": "984305203"
+      },
+      {
+       "rank": 2,
+       "name": "Speedy Clean：AI相簿清理",
+       "rating_count": 6,
+       "genre": "Utilities",
+       "track_id": "6786116922"
+      },
+      {
+       "rank": 3,
+       "name": "Phone Cleaner - 手機助手&手機清理相簿管家",
+       "rating_count": 100,
+       "genre": "Utilities",
+       "track_id": "1539633825"
+      }
+     ]
+    },
+    {
+     "phase": 1,
+     "term": "儲存空間",
+     "result_count": 23,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "CleanX：智慧清理儲存空間",
+       "rating_count": 73,
+       "genre": "Utilities",
+       "track_id": "1575903244"
+      },
+      {
+       "rank": 2,
+       "name": "Google 相簿：雲端儲存空間",
+       "rating_count": 14551,
+       "genre": "Photo & Video",
+       "track_id": "962194608"
+      },
+      {
+       "rank": 3,
+       "name": "MEGA：加密雲端儲存",
+       "rating_count": 2127,
+       "genre": "Productivity",
+       "track_id": "706857885"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "縮小圖片",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "簡單照片壓縮 - 圖片轉檔、縮小與容量瘦身",
+       "rating_count": 95,
+       "genre": "Photo & Video",
+       "track_id": "1538830649"
+      },
+      {
+       "rank": 2,
+       "name": "圖片壓縮-快速縮小電子證照尺寸",
+       "rating_count": 342,
+       "genre": "Graphics & Design",
+       "track_id": "1500554025"
+      },
+      {
+       "rank": 3,
+       "name": "照片影片壓縮 圖片縮小檔案瘦身 釋放儲存空間容量清理批次",
+       "rating_count": 4,
+       "genre": "Productivity",
+       "track_id": "1153379683"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "heic轉換",
+     "result_count": 24,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "圖像格式轉換器 - JPG PNG HEIC",
+       "rating_count": 46,
+       "genre": "Photo & Video",
+       "track_id": "1514311815"
+      },
+      {
+       "rank": 2,
+       "name": "JPG/PNG 轉換器",
+       "rating_count": 33,
+       "genre": "Photo & Video",
+       "track_id": "1616400402"
+      },
+      {
+       "rank": 3,
+       "name": "圖片格式轉換-轉png jpg轉檔器圖片壓縮",
+       "rating_count": 6,
+       "genre": "Utilities",
+       "track_id": "1582452337"
+      }
+     ]
+    },
+    {
+     "phase": 2,
+     "term": "壓縮器",
+     "result_count": 25,
+     "top3": [
+      {
+       "rank": 1,
+       "name": "視頻轉換器和壓縮器 MP4, MOV, MKV, 3GP",
+       "rating_count": 48,
+       "genre": "Photo & Video",
+       "track_id": "1463931354"
+      },
+      {
+       "rank": 2,
+       "name": "影片壓縮器 - HEVCut",
+       "rating_count": 17,
+       "genre": "Photo & Video",
+       "track_id": "6737538832"
+      },
+      {
+       "rank": 3,
+       "name": "影片壓縮器 - 壓縮視頻瘦身,相冊存儲空間文件清理",
+       "rating_count": 767,
+       "genre": "Photo & Video",
+       "track_id": "1422359394"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
