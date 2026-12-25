@@ -69,7 +69,7 @@
 | 2 | `ar_SA` | `ar-SA` | 现有 | 40 | 62 | 54 | 64 | 220 |
 | 3 | `ca` | `ca` | 现有 | 37 | 69 | 75 | 78 | 259 |
 | 4 | `da` | `da` | 现有 | 35 | 72 | 79 | 74 | 260 |
-| 5 | `de_DE` | `de-DE` | 现有 | 40 | 74 | 70 | 78 | 262 |
+| 5 | `de_DE` | `de-DE` | 现有 | 40 | 78 | 70 | 78 | 266 |
 | 6 | `es_ES` | `es-ES` | 现有 | 42 | 76 | 69 | 75 | 262 |
 | 7 | `fi` | `fi` | 现有 | 36 | 68 | 64 | 71 | 239 |
 | 8 | `fr_FR` | `fr-FR` | 现有 | 40 | 68 | 78 | 80 | 266 |
@@ -83,7 +83,7 @@
 | 16 | `pt_PT` | `pt-PT` | 新增 | 38 | 76 | 74 | 76 | 264 |
 | 17 | `pt_BR` | `pt-BR（asc 无）` | 现有 | 37 | 73 | 70 | 76 | 256 |
 | 18 | `ro` | `ro` | 现有 | 38 | 69 | 73 | 77 | 257 |
-| 19 | `ru` | `ru` | 现有 | 36 | 56 | 72 | 76 | 240 |
+| 19 | `ru` | `ru` | 现有 | 36 | 59 | 72 | 76 | 243 |
 | 20 | `th` | `th` | 现有 | 28 | 48 | 56 | 62 | 194 |
 | 21 | `tr` | `tr` | 现有 | 32 | 74 | 77 | 73 | 256 |
 | 22 | `uk` | `uk` | 现有 | 35 | 57 | 75 | 74 | 241 |
@@ -156,7 +156,7 @@ privacy:  Privatliv
 ```text
 title:    Slim Pro
 subtitle: Finde die großen Dateien. Schrumpfe sie.
-feature1: Speicherkarte — sieh deine Fotos und Videos in ihrer echten Speichergröße.
+feature1: Speicherübersicht — sieh deine Fotos und Videos in ihrer echten Speichergröße.
 feature2: Auf Größe schrumpfen — wähle Auflösung oder Zielgröße und komprimiere.
 feature3: HEIC → JPG — konvertiere HEIC-Fotos auf dem Gerät zu JPG, das Original bleibt.
 cta:      Weiter
@@ -352,7 +352,7 @@ privacy:  Confidențialitate
 ```text
 title:    Slim Pro
 subtitle: Найдите большие файлы. Уменьшите их.
-feature1: Карта памяти — фото и видео в масштабе реального объёма.
+feature1: Карта хранилища — фото и видео в масштабе реального объёма.
 feature2: Уменьшить под размер — выберите разрешение или целевой размер и сожмите.
 feature3: HEIC → JPG — конвертируйте фото HEIC в JPG на устройстве, сохраняя оригинал.
 cta:      Продолжить
@@ -394,7 +394,7 @@ privacy:  Gizlilik
 ```text
 title:    Slim Pro
 subtitle: Знайдіть великі файли. Зменшіть їх.
-feature1: Карта пам'яті — фото й відео у масштабі реального обсягу.
+feature1: Карта сховища — фото й відео у масштабі реального обсягу.
 feature2: Зменшити під розмір — виберіть роздільність або цільовий розмір і стисніть.
 feature3: HEIC → JPG — конвертуйте фото HEIC у JPG на пристрої, зберігаючи оригінал.
 cta:      Продовжити
@@ -480,6 +480,7 @@ privacy:  私隱
   2. 现有 `pt_BR` **保留但改为 1.0 三功能**（§4 `pt_BR`，巴西葡语：`arquivos / tela`），避免 BR 设备看到旧 5 条；
   3. 若 RC 后台最终只能保留一个 pt locale：保留 `pt_PT`（对齐 ASC `pt-PT`），删除 `pt_BR` 或确认其不再命中；**不建议**把 `pt_PT` 文案写进 `pt_BR` 键（巴西用户会看到欧洲葡语用词）。
 - **需 owner/GUI 确认**：RC 后台 locale 列表里 `pt_PT` / `zh_HK` 是否能直接添加、以及设备 locale 回退顺序（`pt-BR` 设备是否命中 `pt_BR`、`zh-HK` 是否命中 `zh_HK`）。
+- **pt_BR / pt_PT 的 subtitle**：不是逐字相同，结构一致、仅用词不同（`pt_PT`：`Encontre os ficheiros grandes. Reduza.`；`pt_BR`：`Encontre os arquivos grandes. Reduza.`），其余字段也分别按欧洲/巴西葡语用词（`tamanho objetivo` vs `tamanho alvo`）——有意区分，不是漏改。
 
 ---
 
