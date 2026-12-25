@@ -143,6 +143,16 @@ layout: null
     .related a{color:var(--accent);text-decoration:none;font-weight:550}
     .related a:hover{color:var(--accent-hover)}
     .note{color:var(--muted);font-size:.88rem}
+    .table-wrap{overflow-x:auto;margin:1.3rem 0 0;border:1px solid var(--hairline);border-radius:12px;background:var(--panel)}
+    .fmt-table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.5;min-width:38rem}
+    .fmt-table caption{caption-side:top;text-align:left;padding:.85rem 1rem;color:var(--muted);font-size:.82rem;border-bottom:1px solid var(--hairline)}
+    .fmt-table th,.fmt-table td{padding:.7rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--hairline)}
+    .fmt-table thead th{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;font-weight:700}
+    .fmt-table tbody th{font-weight:700;white-space:nowrap}
+    .fmt-table tbody tr:last-child th,.fmt-table tbody tr:last-child td{border-bottom:0}
+    .fmt-table tbody tr:nth-child(even){background:var(--panel-2)}
+    .rule{margin:.9rem 0 0;color:var(--muted);font-size:.92rem}
+    .rule strong{color:var(--ink)}
     .fineprint{color:var(--muted);font-size:.88rem;margin:1.1rem 0 0}
     .site-footer{border-top:1px solid var(--hairline);margin-top:4.5rem;padding:2.2rem 0 2.6rem}
     .foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0 0 .9rem;padding:0;list-style:none}
@@ -215,6 +225,24 @@ layout: null
     <li><strong>Browse the table, then export if needed</strong>: every row and column is there to scroll, search and sort. When the data has to move, tap Export and pick Table data to write the table out as CSV, or save it as an XLSX workbook; the system save dialog decides where the new file lands. Exporting is included in Pro — a buy-once unlock — while the free tier lets you open the file and preview the data first, so it can be checked before deciding. Text fields are written as plain text; contents that live in companion memo files may not be included.</li>
   </ol>
   <p>Need the attributes in a spreadsheet or another system? The export screen can also produce an XLSX workbook, and the <a href="/formats/mdb-to-csv/">MDB to CSV guide</a> walks through the export options in detail.</p>
+
+  <p>How DBF compares with the other formats Database Viewer opens on a phone:</p>
+  <div class="table-wrap">
+    <table class="fmt-table">
+      <caption>DBF compared with MDB, ACCDB, SQLite and CSV in Database Viewer on Android and iPhone</caption>
+      <thead>
+        <tr><th scope="col">Format</th><th scope="col">What it is</th><th scope="col">Open on phone</th><th scope="col">Convert or export</th><th scope="col">Best for</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">DBF (.dbf)</th><td>dBase III files</td><td>Yes — free preview</td><td>CSV, XLSX (Pro)</td><td>Legacy dBASE tables and shapefile attributes</td></tr>
+        <tr><th scope="row">MDB (.mdb)</th><td>Microsoft Access (Jet 3 &amp; Jet 4)</td><td>Yes — free preview</td><td>CSV, XLSX, SQLite (Pro)</td><td>Legacy Access archives</td></tr>
+        <tr><th scope="row">ACCDB (.accdb)</th><td>Microsoft Access 2007+</td><td>Yes — free preview</td><td>CSV, XLSX, SQLite (Pro)</td><td>Current Access databases</td></tr>
+        <tr><th scope="row">SQLite (.sqlite)</th><td>SQLite database files</td><td>Yes — full browse free</td><td>Export (Pro)</td><td>App data and local storage</td></tr>
+        <tr><th scope="row">CSV (.csv)</th><td>Comma-separated text data</td><td>Yes — full browse free</td><td>Export (Pro)</td><td>Plain-text data exchange</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="rule"><strong>Rule of thumb:</strong> a file ending in .dbf is a dBASE table — read it on your phone as-is instead of hunting for a desktop spreadsheet that still imports it.</p>
 
   <h2>Frequently asked questions</h2>
   <div class="faq">

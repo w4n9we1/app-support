@@ -150,6 +150,16 @@ layout: null
     .related a{color:var(--accent);text-decoration:none;font-weight:550}
     .related a:hover{color:var(--accent-hover)}
     .note{color:var(--muted);font-size:.88rem}
+    .table-wrap{overflow-x:auto;margin:1.3rem 0 0;border:1px solid var(--hairline);border-radius:12px;background:var(--panel)}
+    .fmt-table{width:100%;border-collapse:collapse;font-size:.88rem;line-height:1.5;min-width:38rem}
+    .fmt-table caption{caption-side:top;text-align:left;padding:.85rem 1rem;color:var(--muted);font-size:.82rem;border-bottom:1px solid var(--hairline)}
+    .fmt-table th,.fmt-table td{padding:.7rem .9rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--hairline)}
+    .fmt-table thead th{color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.04em;font-weight:700}
+    .fmt-table tbody th{font-weight:700;white-space:nowrap}
+    .fmt-table tbody tr:last-child th,.fmt-table tbody tr:last-child td{border-bottom:0}
+    .fmt-table tbody tr:nth-child(even){background:var(--panel-2)}
+    .rule{margin:.9rem 0 0;color:var(--muted);font-size:.92rem}
+    .rule strong{color:var(--ink)}
     .fineprint{color:var(--muted);font-size:.88rem;margin:1.1rem 0 0}
     .site-footer{border-top:1px solid var(--hairline);margin-top:4.5rem;padding:2.2rem 0 2.6rem}
     .foot-links{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin:0 0 .9rem;padding:0;list-style:none}
@@ -231,6 +241,24 @@ layout: null
   <h2>Run SQL queries on your phone</h2>
   <p>A viewer that only shows grids gets you halfway; sooner or later the useful question is one SQL can answer — count the rows matching a condition, join two tables, hunt down duplicates. Database Viewer ships an SQL editor for exactly that, available on the free tier: type a statement, run it against the open database on the phone, and try queries with a free preview of the results first.</p>
   <p>When a query earns its keep, the one-time Pro unlock lifts the preview cap so the complete result set is visible, and export lets the output leave the app as a file. Browsing, sorting and query editing stay free throughout; the upgrade is about how much of a result you can see and where the data can be sent. The <a href="/formats/mdb-to-csv/">MDB to CSV guide</a> covers the export step in depth.</p>
+
+  <p>How SQLite compares with the other formats Database Viewer opens on a phone:</p>
+  <div class="table-wrap">
+    <table class="fmt-table">
+      <caption>SQLite compared with MDB, ACCDB, DBF and CSV in Database Viewer on Android and iPhone</caption>
+      <thead>
+        <tr><th scope="col">Format</th><th scope="col">What it is</th><th scope="col">Open on phone</th><th scope="col">Convert or export</th><th scope="col">Best for</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">SQLite (.sqlite)</th><td>SQLite database files</td><td>Yes — full browse free</td><td>Export (Pro)</td><td>App data and local storage</td></tr>
+        <tr><th scope="row">MDB (.mdb)</th><td>Microsoft Access (Jet 3 &amp; Jet 4)</td><td>Yes — free preview</td><td>CSV, XLSX, SQLite (Pro)</td><td>Legacy Access archives</td></tr>
+        <tr><th scope="row">ACCDB (.accdb)</th><td>Microsoft Access 2007+</td><td>Yes — free preview</td><td>CSV, XLSX, SQLite (Pro)</td><td>Current Access databases</td></tr>
+        <tr><th scope="row">DBF (.dbf)</th><td>dBase III files</td><td>Yes — free preview</td><td>CSV, XLSX (Pro)</td><td>Legacy dBASE tables and shapefile attributes</td></tr>
+        <tr><th scope="row">CSV (.csv)</th><td>Comma-separated text data</td><td>Yes — full browse free</td><td>Export (Pro)</td><td>Plain-text data exchange</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="rule"><strong>Rule of thumb:</strong> a .sqlite, .sqlite3 or .db holding structured app data is almost always SQLite — open it on your phone directly, and let the health check confirm what a bare .db really is.</p>
 
   <h2>Frequently asked questions</h2>
   <div class="faq">
