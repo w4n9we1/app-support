@@ -112,12 +112,13 @@ Three causes cover most cases, and the check-up separates them:
 - [Email to PDF — render a message as a document](https://lababacy.com/winmail/formats/email-to-pdf/)
 - [Extract attachments from an email file](https://lababacy.com/winmail/formats/extract-attachments/)
 - [winmail.dat vs TNEF: what's the difference?](https://lababacy.com/winmail/guides/winmail-dat-vs-tnef/)
+- [How to open an EML file that arrived inside another email](https://lababacy.com/winmail/guides/how-to-open-an-eml-file-inside-another-email/)
 - [All formats Winmail Reader opens](https://lababacy.com/winmail/formats/)
 - [All guides](https://lababacy.com/winmail/guides/)
 - [Winmail Reader](https://lababacy.com/winmail/)
 - [Privacy policy](https://lababacy.com/winmail/privacy/)
 
-*Last updated: 2026-12-10*
+*Last updated: 2026-12-28*
 
 <script type="application/ld+json">
 {
@@ -126,7 +127,7 @@ Three causes cover most cases, and the check-up separates them:
   "headline": "Open EML files on iPhone without a mail app",
   "description": "Open an EML or EMLX message on iPhone without a mail account or Outlook: save it, decode it on-device, read the sender, subject and first screen for free.",
   "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "dateModified": "2026-12-28",
   "author": { "@type": "Organization", "name": "Lababacy" },
   "publisher": { "@type": "Organization", "name": "Lababacy" },
   "mainEntityOfPage": "https://lababacy.com/winmail/guides/how-to-open-eml-files-on-iphone/",
