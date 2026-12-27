@@ -4,7 +4,7 @@ title: "How to open an EML file that arrived inside another email"
 description: "An .eml attached to another message is a whole email tucked inside the outer one. Save it, open it on iPhone or iPad on-device, and look inside for free."
 canonical: "https://lababacy.com/winmail/guides/how-to-open-an-eml-file-inside-another-email/"
 image: "/assets_og/og-winmail.png"
-date: "2026-12-28"
+date: "2026-12-28 00:05:00 +0800"
 seo:
   type: WebPage
 ---
