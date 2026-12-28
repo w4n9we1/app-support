@@ -2,6 +2,7 @@
 redirect_from:
   - /accessviewer/support/
   - /access_db_viewer/support/
+last_modified_at: 2026-12-15
 ---
 # Database Viewer Support Center
 

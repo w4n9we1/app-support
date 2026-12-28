@@ -1,6 +1,7 @@
 ---
 redirect_from:
   - /accessviewer/terms/
+last_modified_at: 2026-10-20
 ---
 # AccessViewer Terms of Use
 

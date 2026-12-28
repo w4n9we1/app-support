@@ -1,6 +1,7 @@
 ---
 redirect_from:
   - /accessviewer/privacy/
+last_modified_at: 2026-12-05
 ---
 # AccessViewer Privacy Policy
 
