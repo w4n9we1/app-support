@@ -5,7 +5,7 @@ description: "Turn EPUB, TXT and text-layer PDF books into on-device speech on i
 
 # Offline Audiobook — Read Books Aloud on iPhone
 
-**Last Updated:** December 23, 2026
+**Last Updated:** December 28, 2026
 
 Offline Audiobook reads your EPUB, TXT and text-layer PDF books aloud on iPhone, turning the text into speech entirely on the device.
 
@@ -59,15 +59,15 @@ Pro is an in-app purchase sold through the App Store; the options and price are 
 
 ## Private by design
 
-- No account, no sign-up, no ads and no third-party analytics or crash-reporting SDK.
-- Your books, titles, reading progress and listening activity are not uploaded. Speech synthesis runs on the device — system voices for Standard, or the installed Core ML model for Studio AI.
-- The app connects to the network only to download the optional Studio AI voice pack and to talk to RevenueCat and Apple's App Store for the Pro paywall, purchases and Restore Purchases.
-- Read the [Privacy Policy](privacy/) for everything stored on the device and what the voice-pack host and RevenueCat process.
+- No account, no sign-up and no ads. Release builds use Google Firebase Analytics and Crashlytics to understand feature usage and fix crashes; Debug and Profile builds do not send this data.
+- Your books, titles, reading progress and listening activity are not uploaded, and are never included in Firebase analytics or crash reports. Speech synthesis runs on the device — system voices for Standard, or the installed Core ML model for Studio AI.
+- The app connects to the network only to download the optional Studio AI voice pack, to talk to RevenueCat and Apple's App Store for the Pro paywall, purchases and Restore Purchases, and — in Release builds — to send Firebase analytics and crash reports.
+- Read the [Privacy Policy](privacy/) for everything stored on the device and what the voice-pack host, RevenueCat and Firebase process.
 
 ## Questions
 
 **Does Offline Audiobook need an internet connection?**
-No, not for reading or listening. Standard works with zero download, and Studio AI works offline once its voice pack is installed. Internet is needed for the optional 0.9 GB voice pack download needed by Studio AI, and for the Pro paywall, purchase and Restore Purchases.
+No, not for reading or listening. Standard works with zero download, and Studio AI works offline once its voice pack is installed. Internet is needed for the optional 0.9 GB voice pack download needed by Studio AI, and for the Pro paywall, purchase and Restore Purchases. Release builds also use the network to send Firebase analytics and crash reports; see the [Privacy Policy](privacy/).
 
 **Do I need Pro to download the Studio AI voice pack?**
 No. Downloading and verifying the voice pack is free. Without Pro you can use Studio AI with the Nina voice at 1×; Pro unlocks the other seven voices and speed control from 0.5× to 3×.

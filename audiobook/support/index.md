@@ -5,7 +5,7 @@ description: "Help for Offline Audiobook on iPhone: EPUB, TXT and PDF import, St
 
 # Offline Audiobook Support
 
-**Last Updated:** December 23, 2026
+**Last Updated:** December 28, 2026
 
 Offline Audiobook reads your EPUB, TXT and text-layer PDF books aloud on iPhone with two on-device engines: iOS system voices (Standard) and an optional local AI voice pack (Studio AI).
 
@@ -52,7 +52,7 @@ Apple bills and manages any subscription. Manage or cancel it in iOS Settings �
 
 ### Does Offline Audiobook upload my books or need internet?
 
-No upload: your books, titles, reading progress and listening activity stay on the phone. Standard works offline with no download, and Studio AI works offline once its voice pack is installed. Internet is needed to download the optional Studio AI voice pack and to load the Pro paywall, buy Pro or restore a purchase through RevenueCat and the App Store. See the [Privacy Policy](../privacy/).
+No upload: your books, titles, reading progress and listening activity stay on the phone. Standard works offline with no download, and Studio AI works offline once its voice pack is installed. Internet is used to download the optional Studio AI voice pack, to load the Pro paywall, buy Pro or restore a purchase through RevenueCat and the App Store, and — in Release builds — to send limited Firebase Analytics and Crashlytics data, which never includes your books, titles, reading progress or listening activity. See the [Privacy Policy](../privacy/).
 
 ### Where is my library saved? What happens if I delete the app?
 
