@@ -49,7 +49,7 @@ Everything above belongs to Offline Audiobook's app container on your device. De
 
 - No account, email address or sign-in.
 - No advertising: the app contains no ads and no advertising SDK, the advertising identifier (IDFA) is not used, and there is no cross-app tracking.
-- No analytics or crash data that contains your books, book titles, reading progress, listening history, pronunciation dictionary entries, location, contacts or photos. Release builds send limited analytics and crash data to Google Firebase as described in Section 6.
+- No analytics or crash data that contains your books, book titles, book format, reading progress, listening history, pronunciation dictionary entries, location, contacts or photos. Release builds send limited analytics and crash data to Google Firebase as described in Section 6.
 - No upload of book files, book text, titles, reading progress, pronunciation dictionary entries, listening history or voice-pack requests containing book data.
 - No location data, contacts, photos or health data.
 
@@ -61,16 +61,17 @@ Release builds of Offline Audiobook use **Google Firebase** — Firebase Analyti
 
 **What Firebase collects:**
 
-- **Product interaction events** — app-level actions such as launching the app, importing a book (format and result), starting or changing playback, choosing a voice or speed, opening the paywall, starting a purchase or restore, and the result of those actions.
-- **Crash data and other diagnostic data** — crash stack traces, error logs, and the app or device state at the time of a crash or error, used to locate the cause.
-- **Device and app information** — device model, iOS version, app version, language and region, and an anonymous app instance identifier.
-- **Purchase events** — that a purchase or Restore Purchases flow was started or completed and its outcome. Payment details are handled by Apple; we never receive or store your card details.
+- **Product interaction events** — a fixed whitelist of app-level events with enum-only parameters: launching the app (`app_open`); initial setup becoming ready (`onboarding_complete`); the Pro paywall opening with its entry point (`paywall_shown`); `purchase_started`, `purchase_succeeded` and `purchase_failed` (plan and result or error category only, never an amount or price); `restore_attempted` and `restore_result`; `import_started`, `import_succeeded` and `import_failed` (whether the import came from a file, pasted text or a built-in sample, plus an error category on failure); opening the reading view (`reader_opened`); starting playback (`playback_started`); and setting the sleep timer (`sleep_timer_set`). Two rating-prompt event names (`rating_prompt_shown`, `rating_prompt_opened`) are reserved but are not sent in version 1.0.
+- **Crash data and other diagnostic data** — crash stack traces, error logs, the app or device state at the time of a crash or error, and Firebase installation and transport diagnostic metadata, used to locate the cause and improve stability.
+- **Device and app information** — device model, iOS version, app version, language and region, and an anonymous app instance identifier (Firebase Installation ID / Analytics App Instance ID).
 
-**What Firebase does not receive:** your book files or book text, book titles, reading progress or position, listening history, pronunciation dictionary entries, location, contacts or photos. These are never included in analytics events or crash reports.
+**Event limits:** parameters are fixed enum strings; free text is rejected by the app, and the app does not set a Firebase user ID or user properties. No event records book titles, book text, book format, reading progress, listening history, voice selection or playback speed. `playback_started` fires only when playback enters the playing state — there are no events for pause, chapter change, voice change or speed change. Import events record `mode` and error category only; the book format is never recorded. Purchase events record plan and outcome only; payment details are handled by Apple, and we never receive or store your card details.
 
-**No advertising or tracking:** Firebase is used only for analytics and crash reporting. It is not used for advertising, the app does not request App Tracking Transparency permission, it does not track you across other apps or websites, and the advertising identifier (IDFA) is not used.
+**What Firebase does not receive:** your book files or book text, book titles, book format, reading progress or position, listening history, pronunciation dictionary entries, location, contacts or photos. These are never included in analytics events or crash reports.
 
-**Your choices:** On iOS, Settings → Privacy & Security → Analytics & Improvements controls whether Apple shares its own analytics and crash data with app developers; it does not switch off the Firebase data described above. Offline Audiobook collects Firebase data only in Release builds. For questions or requests about analytics data, contact [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com?subject=Offline%20Audiobook%20Privacy%20Request).
+**No advertising or tracking:** Firebase is used only for analytics and crash reporting, and RevenueCat only for purchases and entitlement. Neither is used for advertising, the app does not request App Tracking Transparency permission, it does not track you across other apps or websites, and the advertising identifier (IDFA) is not used.
+
+**Your choices:** Version 1.0 has no in-app switch to turn Firebase analytics or crash collection off; you can email [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com?subject=Offline%20Audiobook%20Privacy%20Request) to ask about this data or make a privacy request. On iOS, Settings → Privacy & Security → Analytics & Improvements controls whether Apple shares its own analytics and crash data with app developers; it does not switch off Firebase. Firebase collection is active only in Release builds.
 
 Learn more about how Google handles this data:
 
@@ -81,7 +82,7 @@ Learn more about how Google handles this data:
 
 Offline Audiobook is free to download. Pro is sold through Apple In-App Purchases; the options can include an auto-renewing monthly subscription and a one-time lifetime purchase, and the options shown in the app at the time you buy apply. Payments are processed entirely by Apple; we never receive or store your payment card details.
 
-Entitlement is managed with **RevenueCat**. The app configures the RevenueCat SDK at launch and loads the paywall configuration, and it contacts RevenueCat and Apple when you open the paywall, buy, restore or refresh a purchase. Apple and RevenueCat may process purchase records, transaction information, entitlement and subscription status, a pseudonymous app user ID, IP address, and technical information about your device and the app (such as device model, OS version, app version and locale) to provide entitlement and Restore Purchases. RevenueCat never receives your books, book text, audio, listening progress or voice-pack downloads.
+Entitlement is managed with **RevenueCat**. The app configures the RevenueCat SDK at launch and loads the paywall configuration, and it contacts RevenueCat and Apple when you open the paywall, buy, restore or refresh a purchase. Apple and RevenueCat may process purchase records, transaction information, entitlement and subscription status, a pseudonymous app user ID, a device identifier (IDFV, the identifier for vendor), IP address, and technical information about your device and the app (such as device model, OS version, app version and locale) to provide entitlement and Restore Purchases. RevenueCat never receives your books, book text, audio, listening progress or voice-pack downloads.
 
 - [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/)
 - [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
@@ -90,8 +91,8 @@ If you contact support by email, we receive the message you write, your email ad
 
 ## 8. Your choices
 
+- Firebase analytics and crash collection has no in-app off switch in version 1.0; email [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com?subject=Offline%20Audiobook%20Privacy%20Request) to ask about this data or make a privacy request. iOS Settings → Privacy & Security → Analytics & Improvements manages Apple's own diagnostics sharing only.
 - Delete the app to remove its local storage, including your library, reading progress, settings and any installed voice pack.
-- Review the analytics and crash data described in Section 6, and manage Apple's own diagnostics sharing in iOS Settings → Privacy & Security → Analytics & Improvements.
 - Remove the Studio AI voice pack from Settings while keeping your library and reading progress.
 - Original book files remain in Files/iCloud Drive; manage them there.
 - Manage or cancel your subscription in iOS Settings → your name → Subscriptions, or at [apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions).

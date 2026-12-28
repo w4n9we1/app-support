@@ -52,7 +52,7 @@ Apple bills and manages any subscription. Manage or cancel it in iOS Settings �
 
 ### Does Offline Audiobook upload my books or need internet?
 
-No upload: your books, titles, reading progress and listening activity stay on the phone. Standard works offline with no download, and Studio AI works offline once its voice pack is installed. Internet is needed to download the optional Studio AI voice pack and to load the Pro paywall, buy Pro or restore a purchase through RevenueCat and the App Store. Release builds also send limited Firebase Analytics and Crashlytics data over the network; it never includes your books, titles, reading progress or listening activity. See the [Privacy Policy](../privacy/).
+No upload: your books, titles, reading progress and listening activity stay on the phone. Standard works offline with no download, and Studio AI works offline once its voice pack is installed. Internet is used to download the optional Studio AI voice pack, to load the Pro paywall, buy Pro or restore a purchase through RevenueCat and the App Store, and — in Release builds — to send limited Firebase Analytics and Crashlytics data, which never includes your books, titles, reading progress or listening activity. See the [Privacy Policy](../privacy/).
 
 ### Where is my library saved? What happens if I delete the app?
 

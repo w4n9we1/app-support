@@ -67,7 +67,7 @@ Pro is an in-app purchase sold through the App Store; the options and price are 
 ## Questions
 
 **Does Offline Audiobook need an internet connection?**
-No, not for reading or listening. Standard works with zero download, and Studio AI works offline once its voice pack is installed. Internet is needed for the optional 0.9 GB voice pack download needed by Studio AI, and for the Pro paywall, purchase and Restore Purchases.
+No, not for reading or listening. Standard works with zero download, and Studio AI works offline once its voice pack is installed. Internet is needed for the optional 0.9 GB voice pack download needed by Studio AI, and for the Pro paywall, purchase and Restore Purchases. Release builds also use the network to send Firebase analytics and crash reports; see the [Privacy Policy](privacy/).
 
 **Do I need Pro to download the Studio AI voice pack?**
 No. Downloading and verifying the voice pack is free. Without Pro you can use Studio AI with the Nina voice at 1×; Pro unlocks the other seven voices and speed control from 0.5× to 3×.
