@@ -1,16 +1,16 @@
 ---
 title: "Offline Audiobook Privacy Policy — On-Device Book Reading on iPhone"
-description: "How Offline Audiobook handles your books: EPUB, TXT and PDF text is read aloud on your iPhone and never uploaded. No account, no ads, no tracking."
+description: "How Offline Audiobook handles your books: EPUB, TXT and PDF text is read aloud on-device, never uploaded. No account, no ads, no cross-app tracking."
 ---
 
 # Offline Audiobook Privacy Policy
 
 **Effective date:** December 23, 2026
-**Last Updated:** December 23, 2026
+**Last Updated:** December 28, 2026
 
 Offline Audiobook is an iPhone app published by Lababacy (W4N9WE1). It reads your EPUB, TXT and text-layer PDF books aloud using on-device speech engines — iOS system voices (Standard) or an optional on-device AI voice pack (Studio AI). This policy describes what is processed, where it stays, and what leaves your phone.
 
-**Short version:** your books are never uploaded and there is no Offline Audiobook account or server for your reading data. Reading and speech synthesis run on your device. The only network connections are the optional Studio AI voice-pack download, and RevenueCat and Apple for the Pro paywall, purchases and Restore Purchases.
+**Short version:** your books are never uploaded and there is no Offline Audiobook account or server for your reading data. Reading and speech synthesis run on your device. Network connections are the optional Studio AI voice-pack download, RevenueCat and Apple for the Pro paywall, purchases and Restore Purchases, and — in Release builds only — Google Firebase for analytics and crash reporting.
 
 ## 1. Books are processed and stored on your device
 
@@ -48,14 +48,36 @@ Everything above belongs to Offline Audiobook's app container on your device. De
 ## 5. What we do not collect
 
 - No account, email address or sign-in.
-- No advertising: the app contains no ads and no advertising SDK, and the advertising identifier (IDFA) is not used.
-- No third-party analytics or crash-reporting SDK in this version.
+- No advertising: the app contains no ads and no advertising SDK, the advertising identifier (IDFA) is not used, and there is no cross-app tracking.
+- No analytics or crash data that contains your books, book titles, reading progress, listening history, pronunciation dictionary entries, location, contacts or photos. Release builds send limited analytics and crash data to Google Firebase as described in Section 6.
 - No upload of book files, book text, titles, reading progress, pronunciation dictionary entries, listening history or voice-pack requests containing book data.
 - No location data, contacts, photos or health data.
 
-Apple may collect optional crash reports and App Store analytics when you have enabled sharing with app developers in iOS settings; that is governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+Apple may also collect optional crash reports and App Store analytics when you have enabled sharing with app developers in iOS settings; that is governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
-## 6. Purchases and RevenueCat
+## 6. Analytics and crash reporting
+
+Release builds of Offline Audiobook use **Google Firebase** — Firebase Analytics and Firebase Crashlytics — to understand which features are used so we can improve the app, and to diagnose and fix crashes. Debug and Profile builds do not send analytics or crash data to Firebase; collection is active only in Release builds.
+
+**What Firebase collects:**
+
+- **Product interaction events** — app-level actions such as launching the app, importing a book (format and result), starting or changing playback, choosing a voice or speed, opening the paywall, starting a purchase or restore, and the result of those actions.
+- **Crash data and other diagnostic data** — crash stack traces, error logs, and the app or device state at the time of a crash or error, used to locate the cause.
+- **Device and app information** — device model, iOS version, app version, language and region, and an anonymous app instance identifier.
+- **Purchase events** — that a purchase or Restore Purchases flow was started or completed and its outcome. Payment details are handled by Apple; we never receive or store your card details.
+
+**What Firebase does not receive:** your book files or book text, book titles, reading progress or position, listening history, pronunciation dictionary entries, location, contacts or photos. These are never included in analytics events or crash reports.
+
+**No advertising or tracking:** Firebase is used only for analytics and crash reporting. It is not used for advertising, the app does not request App Tracking Transparency permission, it does not track you across other apps or websites, and the advertising identifier (IDFA) is not used.
+
+**Your choices:** On iOS, Settings → Privacy & Security → Analytics & Improvements controls whether Apple shares its own analytics and crash data with app developers; it does not switch off the Firebase data described above. Offline Audiobook collects Firebase data only in Release builds. For questions or requests about analytics data, contact [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com?subject=Offline%20Audiobook%20Privacy%20Request).
+
+Learn more about how Google handles this data:
+
+- [Google Privacy Policy](https://policies.google.com/privacy)
+- [Firebase Privacy and Security](https://firebase.google.com/support/privacy)
+
+## 7. Purchases and RevenueCat
 
 Offline Audiobook is free to download. Pro is sold through Apple In-App Purchases; the options can include an auto-renewing monthly subscription and a one-time lifetime purchase, and the options shown in the app at the time you buy apply. Payments are processed entirely by Apple; we never receive or store your payment card details.
 
@@ -66,23 +88,24 @@ Entitlement is managed with **RevenueCat**. The app configures the RevenueCat SD
 
 If you contact support by email, we receive the message you write, your email address and anything you attach. Support messages stay in the support mailbox until they are no longer needed. Please do not attach a book file unless you are comfortable sharing it.
 
-## 7. Your choices
+## 8. Your choices
 
 - Delete the app to remove its local storage, including your library, reading progress, settings and any installed voice pack.
+- Review the analytics and crash data described in Section 6, and manage Apple's own diagnostics sharing in iOS Settings → Privacy & Security → Analytics & Improvements.
 - Remove the Studio AI voice pack from Settings while keeping your library and reading progress.
 - Original book files remain in Files/iCloud Drive; manage them there.
 - Manage or cancel your subscription in iOS Settings → your name → Subscriptions, or at [apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions).
 - For privacy questions or to ask about an email you sent support, contact [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com?subject=Offline%20Audiobook%20Privacy%20Request).
 
-## 8. Children
+## 9. Children
 
 Offline Audiobook does not knowingly collect personal information from children. The app has no account, no ads, no chat and no user-generated content sharing.
 
-## 9. Changes to this policy
+## 10. Changes to this policy
 
 We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated date.
 
-## 10. Contact
+## 11. Contact
 
 Questions about this policy or the app:
 
