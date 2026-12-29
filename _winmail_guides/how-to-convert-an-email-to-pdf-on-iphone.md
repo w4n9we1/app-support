@@ -1,10 +1,10 @@
 ---
 layout: winmail
 title: "How to convert an email to PDF on iPhone"
-description: "Convert an EML, MSG, OFT, MHT or winmail.dat email to PDF on iPhone or iPad: sender, subject, body and an attachment table rendered on-device — first screen free."
+description: "Convert an EML, MSG, OFT, MHT or winmail.dat email to PDF on iPhone or iPad — sender, subject, body and attachment table rendered on-device; first screen free."
 canonical: "https://lababacy.com/winmail/guides/how-to-convert-an-email-to-pdf-on-iphone/"
 image: "/assets_og/og-winmail.png"
-date: "2026-12-16"
+date: "2026-12-16 00:05:00 +0800"
 seo:
   type: WebPage
 ---
@@ -97,22 +97,23 @@ Pro is a single one-time purchase and covers everything past that first screen: 
 ## Related
 
 - [Email to PDF — convert a message on iPhone](https://lababacy.com/winmail/formats/email-to-pdf/)
+- [How to save an email as a PDF with attachments intact](https://lababacy.com/winmail/guides/how-to-save-an-email-as-a-pdf-with-attachments/)
 - [winmail.dat to PDF — convert a TNEF message on iPhone](https://lababacy.com/winmail/formats/winmail-dat-to-pdf/)
 - [All formats Winmail Reader opens](https://lababacy.com/winmail/formats/)
 - [All guides](https://lababacy.com/winmail/guides/)
 - [Winmail Reader](https://lababacy.com/winmail/)
 - [Privacy policy](https://lababacy.com/winmail/privacy/)
 
-*Last updated: 2026-12-16*
+*Last updated: 2026-12-30*
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "How to convert an email to PDF on iPhone",
-  "description": "Convert an EML, MSG, OFT, MHT or winmail.dat email to PDF on iPhone or iPad: sender, subject, body and an attachment table rendered on-device — first screen free.",
+  "description": "Convert an EML, MSG, OFT, MHT or winmail.dat email to PDF on iPhone or iPad — sender, subject, body and attachment table rendered on-device; first screen free.",
   "datePublished": "2026-12-16",
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-30",
   "author": { "@type": "Organization", "name": "Lababacy" },
   "publisher": { "@type": "Organization", "name": "Lababacy" },
   "mainEntityOfPage": "https://lababacy.com/winmail/guides/how-to-convert-an-email-to-pdf-on-iphone/",
