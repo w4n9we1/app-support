@@ -30,7 +30,7 @@ Every feature is available in this version at no charge, with no advertisements:
 - Preview images, PDFs, text documents, audio and video on the device.
 - Scan damaged archives and recover the files that are salvageable.
 - Create ZIP and 7z archives with an adjustable compression level (1–9), optional AES-256 encryption and optional split volumes (25, 50 or 100 MB).
-- Choose where results go: the Library, On My iPhone or iCloud Drive, through the system Files picker.
+- Choose where results go: the Library (written directly into the app's Documents folder), or On My iPhone or iCloud Drive through the system Files picker.
 
 This version has no Pro tier, no subscription and no in-app purchase. There is no paywall or purchase button in the app.
 

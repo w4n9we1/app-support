@@ -25,7 +25,7 @@ A: Tap the archive, enter the password when asked. If the password is wrong, Unz
 A: Pick the first volume (`.zip`, `.001`, `.part1.rar`) and Unzip finds the rest and tells you how many volumes it expects. If a volume is missing, it names the one it needs — for example `backup.7z.004` — instead of failing mid-extraction. Re-download that part and try again; volumes from a different set cannot be mixed.
 
 **Q: Where did my extracted files go?**
-A: Check the destination in Settings → Extract to. Extraction goes to the Library by default, or to On My iPhone or iCloud Drive through the system Files picker; the result screen shows where the files were saved. If extraction fails or the device runs out of space, Unzip reports the failure in the app — free some space and try again.
+A: Check the destination in Settings → Extract to. Extraction goes to the Library (the app's Documents folder) by default, or to On My iPhone or iCloud Drive through the system Files picker; the result screen shows where the files were saved. If extraction fails or the device runs out of space, Unzip reports the failure in the app — free some space and try again.
 
 **Q: Does Unzip have a subscription or in-app purchase?**
 A: No. This version of Unzip does not show a paywall and does not sell a subscription or any in-app purchase. Every feature is available without payment, and there is no purchase, upgrade or restore button in the app. If a later version offers paid features, they will be shown in the App Store listing before you buy.
