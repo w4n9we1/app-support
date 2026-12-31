@@ -1,15 +1,15 @@
 ---
 title: "Open ZIP, RAR & 7Z Files on iPhone — Unzip"
-description: "Open ZIP, RAR5, 7Z, TAR, ISO, split and encrypted archives on iPhone and iPad — extracted on your device, never uploaded. Archives up to 500 MB unzip free."
+description: "Open ZIP, RAR5, 7Z, TAR, ISO, split and encrypted archives on iPhone and iPad — extracted on your device, never uploaded, with no ads and no in-app purchases."
 ---
 
 # Unzip — RAR, 7Z & ZIP File Opener for iPhone
 
-**Last Updated:** December 13, 2026
+**Last Updated:** December 31, 2026
 
 Unzip opens ZIP, ZIPX, RAR (including RAR5), 7Z, TAR, GZIP, BZIP2, XZ, ISO, CAB, LHA/LZH, CBZ and CBR archives on iPhone and iPad — including password-protected and split archives — and extracts every byte on your device.
 
-It is also an archive tool for the two things that usually stop an archive from opening: a filename encoding that turned into gibberish, and an archive that arrived damaged. Both are diagnosed and previewed before you decide anything.
+It also scans damaged archives and previews what is recoverable before you extract.
 
 - [Support & FAQ](support/)
 - [Privacy Policy](privacy/)
@@ -20,27 +20,32 @@ It is also an archive tool for the two things that usually stop an archive from 
 
 ZIP, ZIPX, RAR (including RAR5), 7Z, TAR, GZIP, BZIP2, XZ, ISO, CAB, LHA/LZH, CBZ and CBR — plus password-protected archives and split volumes.
 
-Every byte is processed on your device by a native engine (unrar, libarchive and 7-Zip, with LAME for audio conversion). There is no account, no server and no upload step: nothing is sent to us, because there is nowhere for it to go.
+Every byte is processed on your device by a native engine (unrar, libarchive and 7-Zip). There is no account, no server and no upload step: nothing is sent to us, because there is nowhere for it to go.
 
-## Free, and where Pro starts
+## What the app includes
 
-An ordinary archive up to 500 MB always opens for free, in any format, as often as you like — including encrypted archives, which play one interstitial ad per extraction in the free tier. Browsing inside an archive, searching file names, basic file management and reading files (images, PDF, text, documents) are free too.
+Every feature is available in this version at no charge, with no advertisements:
 
-Pro adds the rest: split and multi-part archives, selective extraction, archives larger than 500 MB, media playback, encrypted archive creation with AES-256, filename encoding repair, recovery of damaged archives, the converters (images to PDF, HEIC to JPG, video to MP3, PDF merge and split), Wi-Fi transfer from a computer, connecting your own cloud drive where your build supports it — and no ads anywhere.
+- Open, browse, search and selectively extract archives, including encrypted and split archives.
+- Preview images, PDFs, text documents, audio and video on the device.
+- Scan damaged archives and recover the files that are salvageable.
+- Create ZIP and 7z archives with an adjustable compression level (1–9), optional AES-256 encryption and optional split volumes (25, 50 or 100 MB).
+- Choose where results go: the Library (written directly into the app's Documents folder), or On My iPhone or iCloud Drive through the system Files picker.
+
+This version has no Pro tier, no subscription and no in-app purchase. There is no paywall or purchase button in the app.
 
 ## When an archive refuses to open
 
-Two failures account for most of them, and both are diagnosed before you pay for anything:
+Common failures are diagnosed before you extract anything:
 
-- **Gibberish file names.** An archive made on Windows in another code page shows up as `?????.txt`. Unzip detects the encoding and previews the repaired name list before you extract.
 - **A damaged archive.** A truncated download or a bad sector used to mean "start over". Unzip scans what is salvageable and previews the recoverable files — and what was lost — before you decide.
-
-Split archives are the third case: pick the first volume and Unzip finds the rest; if a volume is missing it names the one you need instead of failing silently.
+- **A password-protected archive.** Unzip asks for the password and says plainly when it is wrong; it does not crack, guess or bypass passwords.
+- **A split archive with a missing part.** Pick the first volume and Unzip finds the rest; if a volume is missing it names the one you need instead of failing silently.
 
 ## What it costs
 
-Pro is offered through the App Store, as an auto-renewable subscription and as a one-time purchase. The options, prices and any introductory offer are shown on the paywall and in the App Store listing at the time you buy. There is no countdown and nothing is pre-selected, and "Restore Purchases" is on the paywall.
+Unzip is free to use in this version: there is no paywall, no subscription and no in-app purchase, and every feature described above is available without payment. If a later version offers paid features, the options and prices will be shown in the App Store listing and in the app at that time.
 
-Unzip is a file tool, not a service that holds your data. If you delete the app, the files it imported go with it — keep your own copies of anything you cannot lose.
+Unzip is a file tool, not a service that holds your data. If you delete the app, the files it stored go with it — keep your own copies of anything you cannot lose.
 
 - [Support & FAQ](support/) · [Privacy Policy](privacy/) · [Terms of Use](terms/)
