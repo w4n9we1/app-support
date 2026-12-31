@@ -5,7 +5,7 @@ description: "Open ZIP, RAR5, 7Z, TAR, ISO, split and encrypted archives on iPho
 
 # Unzip — RAR, 7Z & ZIP File Opener for iPhone
 
-**Last Updated:** December 13, 2026
+**Last Updated:** December 31, 2026
 
 Unzip opens ZIP, ZIPX, RAR (including RAR5), 7Z, TAR, GZIP, BZIP2, XZ, ISO, CAB, LHA/LZH, CBZ and CBR archives on iPhone and iPad — including password-protected and split archives — and extracts every byte on your device.
 
@@ -24,9 +24,9 @@ Every byte is processed on your device by a native engine (unrar, libarchive and
 
 ## Free, and where Pro starts
 
-An ordinary archive up to 500 MB always opens for free, in any format, as often as you like — including encrypted archives, which play one interstitial ad per extraction in the free tier. Browsing inside an archive, searching file names, basic file management and reading files (images, PDF, text, documents) are free too.
+An ordinary archive up to 500 MB always opens for free, in any format, as often as you like — including encrypted archives. There are no advertisements. Browsing inside an archive, searching file names, basic file management and reading files (images, PDF, text, documents) are free too.
 
-Pro adds the rest: split and multi-part archives, selective extraction, archives larger than 500 MB, media playback, encrypted archive creation with AES-256, filename encoding repair, recovery of damaged archives, the converters (images to PDF, HEIC to JPG, video to MP3, PDF merge and split), Wi-Fi transfer from a computer, connecting your own cloud drive where your build supports it — and no ads anywhere.
+Pro adds the rest: split and multi-part archives, selective extraction, archives larger than 500 MB, media playback, encrypted archive creation with AES-256, filename encoding repair, recovery of damaged archives, the converters (images to PDF, HEIC to JPG, video to MP3, PDF merge and split), Wi-Fi transfer from a computer, and connecting your own cloud drive where your build supports it.
 
 ## When an archive refuses to open
 

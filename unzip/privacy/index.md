@@ -1,11 +1,11 @@
 ---
 title: "Unzip Privacy Policy — RAR, 7Z & ZIP File Opener"
-description: "How Unzip handles your files: archives are opened, extracted and repaired on your device and never uploaded. What the ad SDK, purchases and permissions actually do."
+description: "How Unzip handles your files: archives are opened, extracted and repaired on your device and never uploaded. What the consent gate, analytics, crash reports and the RevenueCat SDK actually do."
 ---
 
 # Unzip Privacy Policy
 
-**Last Updated:** December 13, 2026
+**Last Updated:** December 31, 2026
 
 Unzip is an iPhone and iPad app published by W4N9WE1. It opens, extracts, creates and repairs archive files on your device. This policy describes exactly what is processed, where it stays, and what leaves your phone.
 
@@ -19,7 +19,7 @@ To provide its features, Unzip stores the following in the app's own storage:
 - **Vault items** — files you move into the Vault are encrypted on the device with AES-GCM, and the key is kept in the iOS Keychain (see Section 5).
 - **Queue and history** — pending batch jobs, recent file references, and the last-used folder or view.
 - **Preferences** — settings such as whether `__MACOSX` and `.DS_Store` entries are filtered, your chosen view style, app-lock state and consent choices.
-- **Cached product information** — store prices loaded for the paywall.
+- **Cached product information** — offering and entitlement data read by the RevenueCat SDK.
 
 Everything above belongs to the app container on your device. Deleting an imported copy inside Unzip removes the app's copy and leaves the original wherever you picked it from. Deleting Unzip removes what it stored. Device backups may include app data according to your device and backup-provider settings.
 
@@ -46,15 +46,16 @@ If you use the system share sheet or "Open in", the file goes where you send it,
 
 ## 4. Advertising, consent and tracking
 
-The free tier shows advertising through Google AdMob: a banner on the archive browser, and a single interstitial after extracting an encrypted archive. Pro users see no ads, and no ad request is made for Pro users.
+This version of Unzip does not display advertising and does not start an advertising SDK. Unzip does include Google's User Messaging Platform (UMP) and uses Apple's App Tracking Transparency (ATT) framework, but only to ask for and record your consent for the analytics described in Section 6.
 
-To ask for ad consent where the law requires it (for example in the EEA, the UK and Switzerland), Unzip uses Google's User Messaging Platform (UMP) before the first ad request. After that consent step the app may ask for App Tracking Transparency permission; if you allow it, the advertising identifier may be used for personalized advertising and measurement. Your consent choices are remembered on the device, and you can change the tracking permission at any time in iOS Settings → Privacy & Security → Tracking.
+UMP is used to request consent information and, where the law requires it (for example in the EEA, the UK and Switzerland), to show a consent form. After the UMP step the app may ask for App Tracking Transparency permission. Analytics collection is enabled only when the UMP consent state allows it and ATT tracking authorization is granted; if either is missing or denied, analytics collection stays off and every feature of Unzip still works.
 
-Google may process device and app information, IP address (which can be used to estimate a coarse location), advertising identifiers, consent choices, and ad interaction data, depending on your region, your consent and your platform settings. Ad requests never include the names or contents of your files. Declining personalized advertising does not disable any file feature — at most it changes which ads you see. Unzip does not sell personal information.
+Tracking authorization governs whether iOS permits the app to use the advertising identifier (IDFA) for measurement and analytics. This version makes no ad requests and does not use the advertising identifier for third-party advertising. The App Store privacy label for this version declares tracking on that basis. Your choices are remembered on the device; you can change or revoke tracking authorization at any time in iOS Settings → Privacy & Security → Tracking. Where UMP requires a privacy options form, you can reopen it from the Library menu under "Privacy options".
+
+Google may process device and app information, IP address (which can be used to estimate a coarse location), consent choices and app interaction data in connection with UMP and Firebase Analytics, depending on your region, your consent and your platform settings. Neither UMP nor analytics includes the names or contents of your files. Declining does not disable any file feature. Unzip does not sell personal information.
 
 - [Google Privacy & Terms](https://policies.google.com/privacy)
 - [How Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites)
-- [Google advertising technologies](https://policies.google.com/technologies/ads)
 
 ## 5. App lock and Vault
 
@@ -62,13 +63,19 @@ The app lock asks for Face ID, Touch ID or your device passcode before showing a
 
 ## 6. Analytics and crash reports
 
-This build does not include a third-party analytics or crash-reporting SDK. If a future version adds Firebase Analytics or Crashlytics, it would record app-level actions (for example "archive opened", "extraction finished"), app version, device model, iOS version and a pseudonymous installation identifier, and would not record file names, file paths, archive contents or extracted content. This policy will be updated before such a version ships.
+This version includes Google Firebase Analytics and Firebase Crashlytics.
+
+**Firebase Analytics.** Collection is off until the consent gate in Section 4 is satisfied: the UMP consent state must allow it and ATT tracking authorization must be granted. Once enabled, Unzip records a fixed list of app-level events — for example app opened, onboarding steps, archive opened, extraction completed or failed, archive created, conversion completed, preview or reader opened, search completed, Wi-Fi transfer, Vault and app-lock actions, filename repair, archive rescue, import and compression, feedback and support-email actions, and review-prompt outcomes. Event parameters are limited to enumerated values and bucketed counts: page or gate, archive format, tool or kind, item-count bucket, source, and outcome or failure reason. Unzip also sets two enumerated user properties: `first_format` (the format of the first archive or file opened) and `plan` (free, or pro when a store entitlement is active). Firebase records app version, device model, iOS version, IP address and a pseudonymous Firebase installation identifier. Unzip never records file names, file paths, archive entry names, archive contents, extracted or converted content, search terms or an account identity (there is no account).
+
+**Firebase Crashlytics.** Crash reports are sent through Firebase Crashlytics whenever Firebase is configured, and include crash stack traces, app version, device model, iOS version and a Firebase installation identifier. Non-fatal error reports carry a short enumerated context label (for example `extract`, `selective_extract` or `batch_extract`) and never file names, paths or file contents. Crashlytics starts at launch and is not gated by the analytics consent switch or ATT permission, so crash reports can be sent even when analytics collection is off.
+
+**Withdrawing consent and contact.** To stop analytics collection, turn off tracking authorization in iOS Settings → Privacy & Security → Tracking, or change your UMP choices through Library → ⋯ → "Privacy options" where your region requires that form. Collection stops as soon as either consent is withdrawn. Events already sent are pseudonymous and not linked to an account. For questions or requests about this data, email [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com?subject=Unzip%20Privacy%20Request).
 
 ## 7. Purchases
 
-Unzip Pro is bought through the App Store. Apple processes the payment and the transaction; Unzip never receives or stores your payment card number or bank details.
+This version of Unzip does not show a paywall and does not sell a subscription or any in-app purchase. All features are available without payment, and there is no purchase, upgrade or "Restore Purchases" button in the app. Unzip never receives or stores your payment card number or bank details; any payment for downloading the app is handled by Apple.
 
-In this version your Pro state is kept on your device, and no purchase or entitlement information is sent to us. If a later version adds RevenueCat to validate entitlements and support Restore Purchases across devices, RevenueCat would receive a pseudonymous app user ID, product and transaction information, entitlement status and technical app and device information — never your files or their contents. This policy will be updated before that version ships.
+Unzip does include the RevenueCat SDK. It is initialized at launch and reads a pseudonymous app user ID, current offering (product and price) information and entitlement status from RevenueCat's servers to check whether a store entitlement is active. RevenueCat receives that pseudonymous app user ID and technical app and device information, never your files or their contents. This version presents no purchase screen and sends no purchase or restore actions. If a later version offers Pro, this policy will be updated before that version ships.
 
 - [Apple Privacy Policy](https://www.apple.com/legal/privacy/)
 - [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/)
@@ -80,7 +87,7 @@ If you email support, we receive the message you write, your email address and a
 ## 9. Retention and deletion
 
 - Files, Vault items, queue state and preferences remain on your device until you delete them or delete Unzip. Settings → Clear conversions removes converted output; other files are removed by deleting them in the library, or by deleting the app.
-- Purchases and entitlement records are retained by Apple under Apple's policies, because they are financial records.
+- Purchase and entitlement records, if any, are retained by Apple and RevenueCat under their own policies (Apple keeps App Store purchase records as financial records).
 - Anything you exported, shared, transferred to a computer or included in a device backup is controlled by you and by the destination you chose. We cannot delete it for you, and we cannot recover a file you deleted.
 
 To ask a question about data associated with your support email, write to [w4n9we1@gmail.com](mailto:w4n9we1@gmail.com?subject=Unzip%20Privacy%20Request). Data held only on your device cannot be deleted remotely by us.
@@ -91,7 +98,7 @@ Unzip is not directed to children under 13, or the minimum age required by local
 
 ## 11. International processing
 
-Google, Apple and any cloud provider you connect may process information in countries or regions other than where you live, under their own terms and safeguards. Unzip itself has no server and transfers no file content to us.
+Google, Apple, RevenueCat and any cloud provider you connect may process information in countries or regions other than where you live, under their own terms and safeguards. Unzip itself has no server and transfers no file content to us.
 
 ## 12. Changes to this policy
 

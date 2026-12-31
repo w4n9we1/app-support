@@ -5,7 +5,7 @@ description: "Terms for Unzip on iPhone and iPad: what the app is, what you are 
 
 # Unzip Terms of Use
 
-**Last Updated:** December 13, 2026
+**Last Updated:** December 31, 2026
 
 These Terms govern your use of Unzip, an iPhone and iPad app published by W4N9WE1. By downloading or using Unzip you agree to them to the extent permitted by applicable law. Apple's [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
@@ -25,9 +25,9 @@ You are responsible for:
 
 ## 3. Free tier and Pro
 
-The free tier opens ordinary archives up to 500 MB in any supported format, without a usage limit, and lets you browse inside them, search file names, manage files and read images, PDF, text and documents. Encrypted archives up to 500 MB also open in the free tier; a single interstitial advertisement is shown per extraction, and Pro removes it.
+The free tier opens ordinary archives up to 500 MB in any supported format, without a usage limit, and lets you browse inside them, search file names, manage files and read images, PDF, text and documents. Encrypted archives up to 500 MB also open in the free tier; no advertisement is shown.
 
-Pro is offered through the App Store as an **auto-renewable subscription** and as a **one-time purchase**. What each option unlocks is shown on the paywall: split and multi-part archives, selective extraction, archives over 500 MB, media playback, encrypted archive creation, filename-encoding repair, recovery of damaged archives, the converters, Wi-Fi transfer, connecting a cloud drive where the build supports it, and no ads.
+Pro is offered through the App Store as an **auto-renewable subscription** and as a **one-time purchase**. What each option unlocks is shown on the paywall: split and multi-part archives, selective extraction, archives over 500 MB, media playback, encrypted archive creation, filename-encoding repair, recovery of damaged archives, the converters, Wi-Fi transfer, and connecting a cloud drive where the build supports it.
 
 The options actually offered, their prices and any introductory offer are the ones displayed by the App Store at the time of purchase; prices vary by region. An auto-renewable subscription renews automatically for the same period unless it is cancelled at least 24 hours before the end of the current period, and payment is charged to your Apple ID. Manage or cancel it in your Apple ID subscription settings. Nothing is pre-selected.
 
@@ -41,7 +41,7 @@ Refunds are handled by Apple under Apple's policies, not by us. Request one at [
 
 ## 6. Advertising
 
-The free tier displays advertising supplied by Google. Pro removes advertising and stops ad requests. Ad availability is not guaranteed and is not a condition of any feature.
+This version of Unzip does not display advertising and does not start an advertising SDK. Unzip uses Google's User Messaging Platform (UMP) and Apple's App Tracking Transparency (ATT) permission only to obtain and record consent for analytics, as described in the [Privacy Policy](../privacy/). Declining either never disables a file feature.
 
 ## 7. Availability and changes
 
